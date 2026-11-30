@@ -22,14 +22,15 @@ msgid ""
 "Try Ubuntu Desktop 26.04 LTS from a USB stick on your computer without "
 "making any permanent changes."
 msgstr ""
+"使用 U 盘试用 Ubuntu Desktop 26.04 LTS，且不对您的计算机造成任何永久性修改。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:8
 msgid "Topics: Introduction"
-msgstr ""
+msgstr "主题：简介"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:12
 msgid "Try Ubuntu Desktop"
-msgstr ""
+msgstr "试用 Ubuntu Desktop"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:14
 msgid ""
@@ -37,27 +38,29 @@ msgid ""
 "without making any permanent changes. Ubuntu Desktop will run from a USB "
 "drive and your data will be safe."
 msgstr ""
+"在本教程中，您将在计算机上试用 Ubuntu Desktop 26.04 LTS，且不会造成任何永久性"
+"更改。Ubuntu Desktop 将在 U 盘运行，您的数据将得到妥善保护。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:17
 msgid "What you’ll need:"
-msgstr ""
+msgstr "你需要："
 
 #: ../../../tutorial/try-ubuntu-desktop.md:19
 msgid "A laptop or PC."
-msgstr ""
+msgstr "一台笔记本电脑或台式电脑。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:21
 msgid "A flash drive, 8GB or above recommended."
-msgstr ""
+msgstr "一块 U 盘，建议 8 GB 及以上。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:24
 msgid "Will Ubuntu work on my computer?"
-msgstr ""
+msgstr "Ubuntu 能在我的电脑上运行吗？"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:26
 msgid ""
 "You can test Ubuntu from a USB drive on any computer to see if it works."
-msgstr ""
+msgstr "您可以在任何电脑上使用 U 盘试用 Ubuntu，以确认其是否能正常运行。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:28
 msgid ""
@@ -65,6 +68,9 @@ msgid ""
 "(https://ubuntu.com/certified?q=&category=Laptop&category=Desktop&limit=20) "
 "page. These devices have been tested and confirmed to work well with Ubuntu."
 msgstr ""
+"您还可以尝试在 [Ubuntu 认证硬件](https://ubuntu.com/certified?"
+"q=&category=Laptop&category=Desktop&limit=20) 页面上查找您的计算机。这些设备"
+"已经过测试，并确认与 Ubuntu 兼容性良好。"
 
 #: ../../../reuse/apple-silicon-disclaimer.txt:2
 msgid ""
@@ -74,12 +80,18 @@ msgid ""
 "hardware support might be limited and depends on your specific machine. For "
 "example, Ubuntu Asahi 25.10 only runs on systems with M1 and M2 CPUs."
 msgstr ""
+"如果您想在 **Apple Silicon** 硬件（例如搭载 M1 及更高版本处理器的最新款 Mac）"
+"上运行 Ubuntu，请参考 [Ubuntu Asahi](https://ubuntuasahi.org/) 社区项目，该项"
+"目不受 Canonical 官方支持。硬件支持可能有限，且取决于您的具体机型。例如，"
+"Ubuntu Asahi 25.10 仅可在搭载 M1 和 M2 处理器的系统上运行。"
 
 #: ../../../reuse/apple-silicon-disclaimer.txt:4
 msgid ""
 "You can also install Ubuntu in a virtual machine on top of your current "
 "system using [Multipass](https://documentation.ubuntu.com/multipass/)."
 msgstr ""
+"您还可以使用 [Multipass](https://documentation.ubuntu.com/multipass/) 在当前"
+"系统上通过虚拟机安装 Ubuntu。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:33
 msgid ""
@@ -87,6 +99,8 @@ msgid ""
 "than x86 (including **ARM** or **RISC-V** boards, such as **Raspberry Pi**), "
 "see {external+hw:doc}`index`."
 msgstr ""
+"有关在非 x86 架构平台上安装 Ubuntu 的指南（包括 **ARM** 或 **RISC-V** 开发"
+"板，例如 **树莓派**），请参阅 {external+hw:doc}`index`。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:36
 msgid ""
@@ -98,7 +112,7 @@ msgstr ""
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:2
 msgid "Download an Ubuntu image"
-msgstr ""
+msgstr "下载 Ubuntu 安装镜像"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:4
 msgid ""
@@ -107,6 +121,9 @@ msgid ""
 "PC. The downloaded file is called `ubuntu-26.04-desktop-amd64.iso` or "
 "similar."
 msgstr ""
+"从 [下载 Ubuntu Desktop](https://ubuntu.com/download/desktop) 页面获取 "
+"Ubuntu 安装镜像。将其保存到电脑上一个容易记住的位置。下载的文件名为 "
+"`ubuntu-26.04-desktop-amd64.iso` 或类似名称。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:6
 msgid ""
