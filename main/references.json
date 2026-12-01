@@ -16,9 +16,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-10-16 12:56:01 +0200",
-        "hash" : "971a2aabc789c118b0c8936e9add9d159b9161e4",
-        "title" : "Merge pull request #198 from ubuntu/landing-pages"
+        "date" : "2026-11-27 17:17:19 +0100",
+        "hash" : "6bfe29babc0d7d5c280ad2d8e68cc11050e00e99",
+        "title" : "Merge pull request #225 from ubuntu/remove-rst2html"
       }
     },
     "zh_TW" : 
@@ -26,9 +26,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-10-16 12:56:01 +0200",
-        "hash" : "971a2aabc789c118b0c8936e9add9d159b9161e4",
-        "title" : "Merge pull request #198 from ubuntu/landing-pages"
+        "date" : "2026-11-27 17:17:19 +0100",
+        "hash" : "6bfe29babc0d7d5c280ad2d8e68cc11050e00e99",
+        "title" : "Merge pull request #225 from ubuntu/remove-rst2html"
       }
     }
   },
