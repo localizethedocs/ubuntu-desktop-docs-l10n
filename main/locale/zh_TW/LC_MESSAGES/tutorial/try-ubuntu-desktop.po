@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -44,7 +44,7 @@ msgstr ""
 
 #: ../../../tutorial/try-ubuntu-desktop.md:19
 msgid "A laptop or PC."
-msgstr ""
+msgstr "一台筆記型電腦或個人電腦。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:21
 msgid "A flash drive, 8GB or above recommended."
@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../../../tutorial/try-ubuntu-desktop.md:24
 msgid "Will Ubuntu work on my computer?"
-msgstr ""
+msgstr "Ubuntu 能在我的電腦上執行嗎？"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:26
 msgid ""
@@ -610,7 +610,7 @@ msgstr ""
 
 #: ../../../tutorial/try-ubuntu-desktop.md:47
 msgid "Choose your language."
-msgstr ""
+msgstr "選擇您的語言。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:49
 msgid ""
@@ -743,7 +743,7 @@ msgstr ""
 
 #: ../../../tutorial/try-ubuntu-desktop.md:93
 msgid "Click the power button."
-msgstr ""
+msgstr "點擊電源按鈕。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:95
 msgid "Select {guilabel}`Restart` and confirm."

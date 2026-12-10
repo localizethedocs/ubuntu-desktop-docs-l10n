@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -69,7 +69,7 @@ msgstr ""
 
 #: ../../../tutorial/install-ubuntu-desktop.md:30
 msgid "Will Ubuntu work on my computer?"
-msgstr ""
+msgstr "Ubuntu 能在我的電腦上執行嗎？"
 
 #: ../../../tutorial/install-ubuntu-desktop.md:32
 msgid ""
@@ -78,6 +78,9 @@ msgid ""
 "q=&category=Laptop&category=Desktop&limit=20) page. These devices have been "
 "tested and confirmed to work well with Ubuntu."
 msgstr ""
+"您也可以到 [Ubuntu 認證硬體](https://ubuntu.com/certified?"
+"q=&category=Laptop&category=Desktop&limit=20)頁面查詢您的電腦。這些裝置都經過"
+"測試，確認能與 Ubuntu 良好相容。"
 
 #: ../../../tutorial/install-ubuntu-desktop.md:34
 msgid ""
@@ -656,7 +659,7 @@ msgstr ""
 
 #: ../../../tutorial/install-ubuntu-desktop.md:65
 msgid "Choose your language."
-msgstr ""
+msgstr "選擇您的語言。"
 
 #: ../../../tutorial/install-ubuntu-desktop.md:67
 msgid ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,157 +19,163 @@ msgstr ""
 
 #: ../../../how-to/index.md:2
 msgid "How-to guides"
-msgstr ""
+msgstr "操作指南"
 
 #: ../../../how-to/index.md:4
 msgid ""
 "These guides accompany you through the complete Ubuntu Desktop operations "
 "lifecycle."
-msgstr ""
+msgstr "这些指南将伴随您完成整个 Ubuntu Desktop 操作生命周期。"
 
 #: ../../../how-to/index.md:6
 msgid "Installation"
-msgstr ""
+msgstr "安装"
 
 #: ../../../how-to/index.md:8
 msgid ""
 "The Ubuntu installation presents many choices, such as disk layout and "
 "encryption. When dual-booting with Windows, special configuration is needed."
 msgstr ""
+"Ubuntu 安装提供了许多选择，例如磁盘布局和加密。当使用Windows双重启动时，需要"
+"特殊配置。"
 
 #: ../../../how-to/index.md:10
 msgid ""
 "For the basic installation tutorial, refer to {ref}`install-ubuntu-desktop`."
-msgstr ""
+msgstr "有关基础安装教程，请参考 {ref}`install-ubuntu-desktop`。"
 
 #: ../../../how-to/index.md:21
 msgid "Accessibility"
-msgstr ""
+msgstr "无障碍环境"
 
 #: ../../../how-to/index.md:23
 msgid ""
 "You can enable several accessibility features to help with different types "
 "of impairment."
-msgstr ""
+msgstr "您可以启用若干辅助功能来帮助不同类型的损害。"
 
 #: ../../../how-to/index.md:32
 msgid "{ref}`find-the-accessibility-menu`"
-msgstr ""
+msgstr "{ref}`find-the-accessibility-menu`"
 
 #: ../../../how-to/index.md:33
 msgid "{ref}`accessibility-visual`"
-msgstr ""
+msgstr "{ref}`accessibility-visual`"
 
 #: ../../../how-to/index.md:34
 msgid "{ref}`accessibility-hearing`"
-msgstr ""
+msgstr "{ref}`accessibility-hearing`"
 
 #: ../../../how-to/index.md:35
 msgid "{ref}`accessibility-mobility`"
-msgstr ""
+msgstr "{ref}`accessibility-mobility`"
 
 #: ../../../how-to/index.md:37
 msgid "Software"
-msgstr ""
+msgstr "软件"
 
 #: ../../../how-to/index.md:39
 msgid ""
 "You can install applications and other software that comes from Ubuntu or "
 "third-party sources. You can also update or uninstall software."
 msgstr ""
+"您可以安装来自Ubuntu或第三方来源的应用程序和其他软件。您也可以更新或卸载软"
+"件。"
 
 #: ../../../how-to/index.md:48
 msgid "{ref}`install-an-application`"
-msgstr ""
+msgstr "{ref}`install-an-application`"
 
 #: ../../../how-to/index.md:49
 msgid "{ref}`remove-an-application`"
-msgstr ""
+msgstr "{ref}`remove-an-application`"
 
 #: ../../../how-to/index.md:50
 msgid "{ref}`install-languages`"
-msgstr ""
+msgstr "{ref}`install-languages`"
 
 #: ../../../how-to/index.md:51
 msgid "{ref}`add-a-software-repository`"
-msgstr ""
+msgstr "{ref}`add-a-software-repository`"
 
 #: ../../../how-to/index.md:53
 msgid "Graphics"
-msgstr ""
+msgstr "图形"
 
 #: ../../../how-to/index.md:55
 msgid ""
 "You can configure your graphics card (GPU), install drivers and monitor your "
 "GPU's performance. You can also capture your screen."
 msgstr ""
+"您可以配置您的显卡 (GPU)，安装驱动程序并监控您的 GPU 性能。您也可以进行屏幕录"
+"制。"
 
 #: ../../../how-to/index.md:65
 msgid "{ref}`install-nvidia-drivers`"
-msgstr ""
+msgstr "{ref}`install-nvidia-drivers`"
 
 #: ../../../how-to/index.md:66
 msgid "{ref}`build-your-own-nvidia-modules-using-the-dkms-package`"
-msgstr ""
+msgstr "{ref}`build-your-own-nvidia-modules-using-the-dkms-package`"
 
 #: ../../../how-to/index.md:67
 msgid "{ref}`troubleshoot-your-nvidia-gpu-and-drivers`"
-msgstr ""
+msgstr "{ref}`troubleshoot-your-nvidia-gpu-and-drivers`"
 
 #: ../../../how-to/index.md:68
 msgid "{ref}`record-the-screen`"
-msgstr ""
+msgstr "{ref}`record-the-screen`"
 
 #: ../../../how-to/index.md:70
 msgid "Security"
-msgstr ""
+msgstr "安全"
 
 #: ../../../how-to/index.md:72
 msgid ""
 "You can configure user authentication, disk encryption and other security "
 "aspects of your system."
-msgstr ""
+msgstr "您可以配置用户身份验证、磁盘加密以及系统的其他安全方面。"
 
 #: ../../../how-to/index.md:83
 msgid "Screen sharing"
-msgstr ""
+msgstr "屏幕共享"
 
 #: ../../../how-to/index.md:85
 msgid ""
 "You can share your screen or connect to a screen shared from a different "
 "system."
-msgstr ""
+msgstr "您可以共享屏幕，也可以连接到从其他系统共享的屏幕。"
 
 #: ../../../how-to/index.md:94
 msgid "Customization"
-msgstr ""
+msgstr "自定义"
 
 #: ../../../how-to/index.md:96
 msgid "You can customize your user interface."
-msgstr ""
+msgstr "您可以自定义用户界面。"
 
 #: ../../../how-to/index.md:105
 msgid "Updates and support"
-msgstr ""
+msgstr "更新和支持"
 
 #: ../../../how-to/index.md:107
 msgid ""
 "You can update your system, upgrade it to a new release, or change its "
 "upgrade path."
-msgstr ""
+msgstr "您可以更新系统、将其升级到新版本或更改其升级路径。"
 
 #: ../../../how-to/index.md:116
 msgid "Troubleshooting"
-msgstr ""
+msgstr "故障排除"
 
 #: ../../../how-to/index.md:118
 msgid "You can troubleshoot and fix common problems with Ubuntu Desktop."
-msgstr ""
+msgstr "您可以排查并修复 Ubuntu Desktop 的常见问题。"
 
 #: ../../../how-to/index.md:127
 msgid "{ref}`troubleshoot-bluetooth`"
-msgstr ""
+msgstr "{ref}`troubleshoot-bluetooth`"
 
 #: ../../../how-to/index.md:128
 msgid "{ref}`improve-screen-reader-usability`"
-msgstr ""
+msgstr "{ref}`improve-screen-reader-usability`"

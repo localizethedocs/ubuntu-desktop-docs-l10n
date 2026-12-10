@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -101,7 +101,7 @@ msgstr ""
 
 #: ../../../explanation/accessibility-stack.md:35
 msgid "GTK4 and Gtk.Accessible"
-msgstr ""
+msgstr "GTK4 與 Gtk.Accessible"
 
 #: ../../../explanation/accessibility-stack.md:37
 msgid ""

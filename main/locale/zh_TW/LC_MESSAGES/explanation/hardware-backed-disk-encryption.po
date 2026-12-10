@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -234,7 +234,7 @@ msgstr ""
 
 #: ../../../explanation/hardware-backed-disk-encryption.md:86
 msgid "Encryption PIN and passphrase"
-msgstr ""
+msgstr "加密 PIN 碼與密語"
 
 #: ../../../explanation/hardware-backed-disk-encryption.md:88
 msgid ""
@@ -258,7 +258,7 @@ msgstr ""
 
 #: ../../../explanation/hardware-backed-disk-encryption.md:94
 msgid "PIN and passphrase protection"
-msgstr ""
+msgstr "PIN 碼與密語保護"
 
 #: ../../../explanation/hardware-backed-disk-encryption.md:96
 msgid ""
@@ -290,7 +290,7 @@ msgstr ""
 
 #: ../../../explanation/hardware-backed-disk-encryption.md:104
 msgid "Additional passphrase protection"
-msgstr ""
+msgstr "其他密語保護"
 
 #: ../../../explanation/hardware-backed-disk-encryption.md:106
 msgid ""

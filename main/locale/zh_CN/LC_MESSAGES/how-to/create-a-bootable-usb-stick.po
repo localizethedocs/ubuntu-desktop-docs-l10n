@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,14 +22,16 @@ msgid ""
 "Turn a USB stick into Ubuntu installation media from Ubuntu, Windows or "
 "macOS so you can try or install Ubuntu."
 msgstr ""
+"将 U 盘制作成 Ubuntu 安装介质，可在 Ubuntu、Windows 或 macOS 上进行，以便你试"
+"用或安装 Ubuntu。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:7
 msgid "Topics: Installation Windows macOS"
-msgstr ""
+msgstr "主题：安装 Windows macOS"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:11
 msgid "Create a bootable USB stick"
-msgstr ""
+msgstr "创建一个可启动 U 盘"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:13
 msgid ""
@@ -38,48 +40,53 @@ msgid ""
 "a specialized application to rewrite your USB stick with Ubuntu. Select an "
 "application depending on the system that you're currently using."
 msgstr ""
+"你可以将 U 盘（USB 闪存盘）制作成 Ubuntu 安装介质。这与将文件复制到 U 盘上不"
+"同。你需要使用专门的应用程序将 Ubuntu 重写到U盘中。请根据你当前使用的系统选择"
+"相应的应用程序。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:15
 msgid "With a bootable Ubuntu USB stick, you can:"
-msgstr ""
+msgstr "使用可启动的 Ubuntu U 盘，你可以："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:17
 msgid "Install or upgrade Ubuntu."
-msgstr ""
+msgstr "安装或升级 Ubuntu。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:18
 msgid ""
 "Test out the Ubuntu Desktop experience without touching your PC "
 "configuration."
-msgstr ""
+msgstr "在不改动你 PC 配置的情况下体验 Ubuntu Desktop。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:19
 msgid "Boot into Ubuntu on a borrowed machine."
-msgstr ""
+msgstr "在借用的机器上启动并进入 Ubuntu。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:20
 msgid "Use tools from the USB stick to repair or fix a broken configuration."
-msgstr ""
+msgstr "使用 U 盘中的工具来修复损坏的配置。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:22
 msgid "You need:"
-msgstr ""
+msgstr "您需要："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:24
 msgid "An 8GB USB stick or larger."
-msgstr ""
+msgstr "一个 8GB 或更大容量的 U 盘。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:27
 msgid ""
 "Back up your files on the USB stick. This process will overwrite and destroy "
 "all data stored there."
-msgstr ""
+msgstr "备份 U 盘中的文件。此过程将覆盖并销毁存储在该 U 盘上的所有数据。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:30
 msgid ""
 "An Ubuntu image file. See [Download Ubuntu Desktop](https://ubuntu.com/"
 "download/desktop)."
 msgstr ""
+"一个 Ubuntu 镜像文件。参见[下载 Ubuntu Desktop](https://ubuntu.com/download/"
+"desktop)。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:32
 msgid ""
@@ -87,14 +94,16 @@ msgid ""
 "a directory called *Downloads*. Don't download the ISO image directly to the "
 "USB stick."
 msgstr ""
+"注意浏览器保存下载文件的位置。通常是一个名为 *Downloads* 的目录。不要将 ISO "
+"镜像直接下载到 U 盘中。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:34
 msgid "Proceed only when the download has successfully finished."
-msgstr ""
+msgstr "仅在下载成功完成后才继续操作。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:37
 msgid "On Ubuntu and other Linux distributions"
-msgstr ""
+msgstr "在 Ubuntu 及其他 Linux 发行版上"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:39
 msgid ""
@@ -103,10 +112,12 @@ msgid ""
 "different image writer applications. Choose the first one that's available "
 "on your system."
 msgstr ""
+"Ubuntu Desktop 默认自带“磁盘”应用程序，你可以用它来写入镜像。其他 Linux 发行"
+"版提供多种不同的镜像写入应用程序。请选择你的系统上可用的第一个应用程序。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:41
 msgid "Using Disks"
-msgstr ""
+msgstr "使用“磁盘”应用程序"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:43
 msgid ""
@@ -114,12 +125,16 @@ msgid ""
 "Linux distributions that use the GNOME desktop environment. We recommend "
 "choosing it if it's available on your system."
 msgstr ""
+"“磁盘”应用程序默认安装在 Ubuntu Desktop 以及大多数使用 GNOME 桌面环境的 "
+"Linux 发行版上。如果你的系统上有该应用程序，我们建议选择它。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:45
 msgid ""
 "Disks can also write images of any other operating system, including Linux "
 "distributions or Microsoft Windows."
 msgstr ""
+"“磁盘”应用程序也可以写入任何其他操作系统的镜像，包括 Linux 发行版或 "
+"Microsoft Windows。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:47
 msgid ""
@@ -129,30 +144,35 @@ msgid ""
 "guide.\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"docs/reuse/usb-using-gnome-disks.txt 文件在实时系统教程、安装教程和可启动 U "
+"盘操作指南之间重复使用。\n"
+"-->\n"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:2
 msgid ""
 "Open the Disks application. You can find it in the applications menu or by "
 "searching for \"Disks\"."
 msgstr ""
+"打开“磁盘”应用程序。你可以在应用程序菜单中找到它，或通过搜索“磁盘”来找到它。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:4
 msgid "Insert your USB stick. It appears in the sidebar. Select it there."
-msgstr ""
+msgstr "插入 U 盘。它会显示在侧边栏中。在那里选中它。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:7
 msgid ""
 "Make sure to select the USB stick and **not** the disk with your running "
 "system. Both are listed."
-msgstr ""
+msgstr "请确保选中 U 盘，而**不是**运行当前系统的磁盘。两者都会列出。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:10
 msgid "![A USB stick selected in Disks](/images/usb-in-gnome-disks.png)"
-msgstr ""
+msgstr "![在“磁盘”应用程序中选中的 U 盘](/images/usb-in-gnome-disks.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:10
 msgid "A USB stick selected in Disks"
-msgstr ""
+msgstr "在“磁盘”应用程序中选中 U 盘"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:73
 #: ../../../how-to/create-a-bootable-usb-stick.md:119
@@ -160,74 +180,78 @@ msgstr ""
 msgid ""
 "Close all applications that access files or folders on the USB stick, "
 "including the file browser."
-msgstr ""
+msgstr "关闭所有访问 U 盘中文件或文件夹的应用程序，包括文件浏览器。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:14
 msgid ""
 "In the Disks window header, click {guilabel}`Drive Options` ({guilabel}`⋮`) "
 "and select {guilabel}`Restore Disk Image…`"
 msgstr ""
+"在“磁盘”窗口标题栏中，点击 {guilabel}`驱动器选项`（{guilabel}`⋮`），然后选择 "
+"{guilabel}`恢复磁盘镜像…`"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:16
 msgid "![Restore Disk Image in the menu](/images/restore-disk-image-menu.png)"
-msgstr ""
+msgstr "![菜单中的“恢复磁盘镜像”](/images/restore-disk-image-menu.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:16
 msgid "Restore Disk Image in the menu"
-msgstr ""
+msgstr "菜单中的“恢复磁盘镜像”"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:18
 msgid ""
 "Next to {guilabel}`Image to Restore`, select the downloaded Ubuntu image "
 "file."
-msgstr ""
+msgstr "在 {guilabel}`要恢复的镜像` 旁边，选择已下载的 Ubuntu 镜像文件。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:20
 msgid ""
 "Click {guilabel}`Start Restoring…` and confirm. The application asks for "
 "your password."
-msgstr ""
+msgstr "点击 {guilabel}`开始恢复…` 并确认。该应用程序会要求你输入密码。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:22
 msgid "![The Restore Disk Image dialog](/images/restore-disk-image-dialog.png)"
-msgstr ""
+msgstr "![“恢复磁盘镜像”对话框](/images/restore-disk-image-dialog.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:22
 msgid "The Restore Disk Image dialog"
-msgstr ""
+msgstr "“恢复磁盘镜像”对话框"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:24
 msgid "A progress bar appears while Disks is writing the image."
-msgstr ""
+msgstr "“磁盘”应用程序写入镜像时，会出现进度条。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:26
 msgid ""
 "![Disks writing the image to USB](/images/gnome-disks-restoring-image.png)"
 msgstr ""
+"![“磁盘”应用程序正在将镜像写入 U 盘](/images/gnome-disks-restoring-image.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:26
 msgid "Disks writing the image to USB"
-msgstr ""
+msgstr "“磁盘”应用程序正在将镜像写入 U 盘"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:28
 msgid ""
 "When the progress bar finishes, click {guilabel}`Eject this disk` ({guilabel}"
 "`⏏`)."
-msgstr ""
+msgstr "当进度条完成后，点击 {guilabel}`弹出此磁盘`（{guilabel}`⏏`）。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:30
 msgid ""
 "![Writing finished. Partitions are listed on the USB](/images/gnome-disks-"
 "finished-writing.png)"
 msgstr ""
+"![写入完成。U 盘上会列出各个分区](/images/gnome-disks-finished-writing.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:30
 msgid "Writing finished. Partitions are listed on the USB"
-msgstr ""
+msgstr "写入完成。U 盘上会列出各个分区"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:53
 msgid "Using Startup Disk Creator"
-msgstr ""
+msgstr "使用“启动盘创建器”"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:55
 msgid ""
@@ -239,12 +263,21 @@ msgid ""
 "| Author | Canonical Web Team <webteam@canonical.com> |\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"原始教程：https://discourse.ubuntu.com/t/create-a-bootable-usb-stick-on-"
+"ubuntu/14011/\n"
+"| 摘要 | 使用您的 Ubuntu Desktop 创建可启动 U 盘，用于在任何配备 USB 的 PC 上"
+"运行和安装 Ubuntu。 |\n"
+"| 作者 | Canonical Web Team <webteam@canonical.com> |\n"
+"-->\n"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:61
 msgid ""
 "The Startup Disk Creator application is part of the extended Ubuntu Desktop "
 "installation. You can use it to write an Ubuntu image to a USB stick."
 msgstr ""
+"“启动盘创建器”应用程序是 Ubuntu Desktop 扩展安装的一部分。你可以用它来将 "
+"Ubuntu 镜像写入 U 盘。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:64
 msgid ""
@@ -253,12 +286,15 @@ msgid ""
 "derived distributions. It might not work correctly with other Linux "
 "distributions and different operating systems."
 msgstr ""
+"“启动盘创建器”适用于 Ubuntu 镜像以及基于 Ubuntu 的其他发行版镜像，例如 "
+"Kubuntu、Xubuntu 等风味版本或衍生发行版。它可能无法正确处理其他 Linux 发行版"
+"和不同的操作系统。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:67
 #: ../../../how-to/create-a-bootable-usb-stick.md:151
 #: ../../../how-to/create-a-bootable-usb-stick.md:344
 msgid "Insert your USB stick."
-msgstr ""
+msgstr "插入您的 U 盘。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:69
 msgid ""
@@ -266,35 +302,38 @@ msgid ""
 " If Ubuntu asks you what to do with it, select {guilabel}`Do nothing`.\n"
 " -->\n"
 msgstr ""
+" <!--\n"
+" 如果 Ubuntu 询问您如何处理它，请选择 {guilabel}`不执行任何操作`。\n"
+" -->\n"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:75
 msgid "Search your applications for *Startup Disk Creator*."
-msgstr ""
+msgstr "在您的应用程序中搜索 *启动盘创建器*。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:77
 msgid "![Launch Startup Disk Creator](/images/launch-startup-disk-creator.png)"
-msgstr ""
+msgstr "![启动“启动盘创建器”](/images/launch-startup-disk-creator.png)"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:77
 msgid "Launch Startup Disk Creator"
-msgstr ""
+msgstr "启动“启动盘创建器”"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:79
 msgid "If the application isn't available, install it in the App Center."
-msgstr ""
+msgstr "如果该应用程序不可用，请在应用中心安装它。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:81
 msgid "Alternatively, you can install it on the command line:"
-msgstr ""
+msgstr "或者，您也可以在命令行中安装它："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:91
 msgid "Open Startup Disk Creator."
-msgstr ""
+msgstr "打开“启动盘创建器”。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:93
 msgid ""
 "Check the {guilabel}`Source disc image` and {guilabel}`Disk to use` fields."
-msgstr ""
+msgstr "检查 {guilabel}`源光盘镜像` 和 {guilabel}`要使用的磁盘` 字段。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:95
 msgid ""
@@ -302,38 +341,43 @@ msgid ""
 "detected. If not, use the {guilabel}`Other` button to locate your image file "
 "and select the USB device that you want to use from the list of devices."
 msgstr ""
+"您的 Ubuntu 镜像和正确的 USB 设备很可能已被检测到。如果没有，请使用 "
+"{guilabel}`其他` 按钮找到您的镜像文件，并从设备列表中选择您要使用的 USB 设"
+"备。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:97
 msgid ""
 "![The Make Startup Disk window with Ubuntu 24.04 and a USB drive](/images/"
 "startup-disk-creator.png)"
 msgstr ""
+"![“制作启动盘”窗口，其中显示 Ubuntu 24.04 和一个 USB 驱动器](/images/startup-"
+"disk-creator.png)"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:97
 msgid "The Make Startup Disk window with Ubuntu 24.04 and a USB drive"
-msgstr ""
+msgstr "“制作启动盘”窗口，其中显示 Ubuntu 24.04 和一个 USB 驱动器"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:99
 msgid ""
 "Click {guilabel}`Make Startup Disk` and confirm that this is the correct USB "
 "device."
-msgstr ""
+msgstr "点击 {guilabel}`制作启动盘`，并确认这是正确的 USB 设备。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:101
 msgid "Any data currently stored on this device will be **destroyed**."
-msgstr ""
+msgstr "当前存储在此设备上的任何数据都将被**销毁**。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:103
 msgid "The write process starts and a progress bar appears."
-msgstr ""
+msgstr "写入过程开始，并出现进度条。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:105
 msgid "When finished, the application announces \"Installation Complete\"."
-msgstr ""
+msgstr "完成后，该应用程序会提示“安装完成”。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:107
 msgid "Using KDE ISO Image Writer"
-msgstr ""
+msgstr "使用 KDE ISO 镜像写入器"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:109
 msgid ""
@@ -341,6 +385,8 @@ msgid ""
 "use it on distributions like Kubuntu. It's available for Ubuntu and Kubuntu "
 "26.04 LTS and later."
 msgstr ""
+"KDE ISO 镜像写入器是 KDE Plasma 桌面环境的一部分。您可以在 Kubuntu 等发行版上"
+"使用它。它适用于 Ubuntu 和 Kubuntu 26.04 LTS 及更高版本。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:111
 msgid ""
@@ -348,6 +394,9 @@ msgid ""
 "find the Ubuntu release that you're writing on your USB stick, such as "
 "[Ubuntu 26.04 LTS (Resolute Raccoon)](https://releases.ubuntu.com/resolute/)."
 msgstr ""
+"访问 [releases.ubuntu.com](https://releases.ubuntu.com/) 网站，找到您要写入 "
+"U 盘的 Ubuntu 发行版，例如 [Ubuntu 26.04 LTS (Resolute Raccoon)](https://"
+"releases.ubuntu.com/resolute/)。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:113
 msgid ""
@@ -355,69 +404,81 @@ msgid ""
 "selector, make sure not to attach the `.txt` suffix to the `SHA256SUMS` "
 "file. Place the files in the same directory as the Ubuntu image."
 msgstr ""
+"下载 `SHA256SUMS` 和 `SHA256SUMS.gpg` 校验和文件。在文件选择器中，请确保不要"
+"给 `SHA256SUMS` 文件附加 `.txt` 后缀。将这些文件放在与 Ubuntu 镜像相同的目录"
+"中。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:115
 msgid "KDE ISO Image Writer uses these files to verify the Ubuntu image."
-msgstr ""
+msgstr "KDE ISO 镜像写入器会使用这些文件来校验 Ubuntu 镜像。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:117
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:34
 msgid "Insert the USB stick."
-msgstr ""
+msgstr "插入 U 盘。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:121
 msgid ""
 "Install KDE ISO Image Writer in the Discover app store or on the command "
 "line:"
-msgstr ""
+msgstr "在 Discover 应用商店或命令行中安装 KDE ISO 镜像写入器："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:131
 msgid "Open KDE ISO Image Writer."
-msgstr ""
+msgstr "打开 KDE ISO 镜像写入器。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:133
 msgid ""
 "In the {guilabel}`ISO image` field, select the downloaded Ubuntu image. KDE "
 "ISO Image Writer starts verifying the image according to the checksum files."
 msgstr ""
+"在 {guilabel}`ISO 镜像` 字段中，选择已下载的 Ubuntu 镜像。KDE ISO 镜像写入器"
+"会根据校验和文件开始校验该镜像。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:135
 msgid ""
 "In the {guilabel}`USB drive` field, make sure that the correct USB stick is "
 "selected."
-msgstr ""
+msgstr "在 {guilabel}`USB 驱动器` 字段中，确保已选中正确的 U 盘。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:137
 msgid ""
 "![KDE ISO Image Writer with a selected USB drive and a verified ISO image. "
 "It says \"The ISO image is valid\"](/images/kde-iso-image-writer.png)"
 msgstr ""
+"![KDE ISO 镜像写入器，已选中 USB 驱动器并验证了 ISO 镜像。界面显示“The ISO "
+"image is valid”](/images/kde-iso-image-writer.png)"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:137
 msgid ""
 "KDE ISO Image Writer with a selected USB drive and a verified ISO image. It "
 "says \"The ISO image is valid\""
 msgstr ""
+"KDE ISO 镜像写入器，已选中 USB 驱动器并验证了 ISO 镜像。界面显示“The ISO "
+"image is valid”"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:139
 msgid ""
 "Click {guilabel}`Create` to start writing the Ubuntu image to USB. Confirm "
 "with your password."
 msgstr ""
+"点击 {guilabel}`创建` 开始将 Ubuntu 镜像写入 USB。使用您的密码进行确认。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:141
 msgid "When KDE ISO Image Writer finishes writing, click {guilabel}`Close`."
-msgstr ""
+msgstr "当 KDE ISO 镜像写入器完成写入后，点击 {guilabel}`关闭`。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:143
 msgid "Using the Linux command line"
-msgstr ""
+msgstr "使用 Linux 命令行"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:145
 msgid ""
 "The `dd` image writer is available on all Linux systems. You can use it even "
 "on minimal systems without any graphical environment."
 msgstr ""
+"`dd` 镜像写入器在所有 Linux 系统上都可用。即使是在没有任何图形环境的最小化系"
+"统上，您也可以使用它。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:148
 #: ../../../how-to/create-a-bootable-usb-stick.md:310
@@ -425,6 +486,8 @@ msgid ""
 "The `dd` tool is designed for advanced users. If you specify the wrong "
 "options, disk or file names, you might destroy your running system."
 msgstr ""
+"`dd` 工具专为高级用户设计。如果您指定了错误的选项、磁盘或文件名，可能会破坏您"
+"正在运行的系统。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:153
 #: ../../../how-to/create-a-bootable-usb-stick.md:363
@@ -432,10 +495,11 @@ msgid ""
 "Make sure that the USB stick is large enough for the Ubuntu image. If it's "
 "too small, the image writer might silently fail."
 msgstr ""
+"请确保 U 盘容量足够容纳 Ubuntu 镜像。如果容量太小，镜像写入器可能会静默失败。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:155
 msgid "List storage devices on your system:"
-msgstr ""
+msgstr "列出您系统上的存储设备："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:-1
 msgid ""
@@ -443,44 +507,48 @@ msgid ""
 "    HCTL       TYPE VENDOR   MODEL          REV SERIAL               TRAN\n"
 "sda 0:0:0:0    disk SanDisk  Ultra USB 3.0 1.00 4C530000010118116183 usb"
 msgstr ""
+"NAME\n"
+"    HCTL       TYPE VENDOR   MODEL          REV SERIAL               TRAN\n"
+"sda 0:0:0:0    disk SanDisk  Ultra USB 3.0 1.00 4C530000010118116183 usb"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:169
 msgid ""
 "In this example, one USB stick is connected. Note down its device name at "
 "the start of the line, such as `sda` here."
 msgstr ""
+"在此示例中，连接了一个 U 盘。请记下该行开头的设备名称，例如这里的 `sda`。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:171
 msgid "Unmount all file systems on the USB stick:"
-msgstr ""
+msgstr "卸载 U 盘上的所有文件系统："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:181
 msgid "Replace `sda` with the USB device name."
-msgstr ""
+msgstr "将 `sda` 替换为 USB 设备名称。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:183
 #: ../../../how-to/create-a-bootable-usb-stick.md:379
 msgid "Write the Ubuntu image to the USB stick:"
-msgstr ""
+msgstr "将 Ubuntu 镜像写入 U 盘："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:193
 #: ../../../how-to/create-a-bootable-usb-stick.md:393
 msgid "Double-check the file paths in this command:"
-msgstr ""
+msgstr "请仔细核对此命令中的文件路径："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:195
 #: ../../../how-to/create-a-bootable-usb-stick.md:395
 msgid ""
 "The `if` argument specifies the \"input file\", or the path to the **Ubuntu "
 "image**."
-msgstr ""
+msgstr "`if` 参数指定“输入文件”，即 **Ubuntu 镜像**的路径。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:197
 #: ../../../how-to/create-a-bootable-usb-stick.md:397
 msgid ""
 "The `of` argument specifies the \"output file\", or the path to the **USB "
 "device**. Make sure that this is the correct device."
-msgstr ""
+msgstr "`of` 参数指定“输出文件”，即 **USB 设备**的路径。请确保这是正确的设备。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:199
 msgid ""

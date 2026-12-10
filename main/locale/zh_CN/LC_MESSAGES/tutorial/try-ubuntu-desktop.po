@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -136,7 +136,7 @@ msgstr ""
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:9
 msgid "Create a bootable USB stick"
-msgstr ""
+msgstr "创建一个可启动 U 盘"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:11
 msgid ""
@@ -167,99 +167,108 @@ msgid ""
 "guide.\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"docs/reuse/usb-using-gnome-disks.txt 文件在实时系统教程、安装教程和可启动 U "
+"盘操作指南之间重复使用。\n"
+"-->\n"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:2
 msgid ""
 "Open the Disks application. You can find it in the applications menu or by "
 "searching for \"Disks\"."
 msgstr ""
+"打开“磁盘”应用程序。你可以在应用程序菜单中找到它，或通过搜索“磁盘”来找到它。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:4
 msgid "Insert your USB stick. It appears in the sidebar. Select it there."
-msgstr ""
+msgstr "插入 U 盘。它会显示在侧边栏中。在那里选中它。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:7
 msgid ""
 "Make sure to select the USB stick and **not** the disk with your running "
 "system. Both are listed."
-msgstr ""
+msgstr "请确保选中 U 盘，而**不是**运行当前系统的磁盘。两者都会列出。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:10
 msgid "![A USB stick selected in Disks](/images/usb-in-gnome-disks.png)"
-msgstr ""
+msgstr "![在“磁盘”应用程序中选中的 U 盘](/images/usb-in-gnome-disks.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:10
 msgid "A USB stick selected in Disks"
-msgstr ""
+msgstr "在“磁盘”应用程序中选中 U 盘"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:12
 msgid ""
 "Close all applications that access files or folders on the USB stick, "
 "including the file browser."
-msgstr ""
+msgstr "关闭所有访问 U 盘中文件或文件夹的应用程序，包括文件浏览器。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:14
 msgid ""
 "In the Disks window header, click {guilabel}`Drive Options` ({guilabel}`⋮`) "
 "and select {guilabel}`Restore Disk Image…`"
 msgstr ""
+"在“磁盘”窗口标题栏中，点击 {guilabel}`驱动器选项`（{guilabel}`⋮`），然后选择 "
+"{guilabel}`恢复磁盘镜像…`"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:16
 msgid "![Restore Disk Image in the menu](/images/restore-disk-image-menu.png)"
-msgstr ""
+msgstr "![菜单中的“恢复磁盘镜像”](/images/restore-disk-image-menu.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:16
 msgid "Restore Disk Image in the menu"
-msgstr ""
+msgstr "菜单中的“恢复磁盘镜像”"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:18
 msgid ""
 "Next to {guilabel}`Image to Restore`, select the downloaded Ubuntu image "
 "file."
-msgstr ""
+msgstr "在 {guilabel}`要恢复的镜像` 旁边，选择已下载的 Ubuntu 镜像文件。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:20
 msgid ""
 "Click {guilabel}`Start Restoring…` and confirm. The application asks for "
 "your password."
-msgstr ""
+msgstr "点击 {guilabel}`开始恢复…` 并确认。该应用程序会要求你输入密码。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:22
 msgid "![The Restore Disk Image dialog](/images/restore-disk-image-dialog.png)"
-msgstr ""
+msgstr "![“恢复磁盘镜像”对话框](/images/restore-disk-image-dialog.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:22
 msgid "The Restore Disk Image dialog"
-msgstr ""
+msgstr "“恢复磁盘镜像”对话框"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:24
 msgid "A progress bar appears while Disks is writing the image."
-msgstr ""
+msgstr "“磁盘”应用程序写入镜像时，会出现进度条。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:26
 msgid ""
 "![Disks writing the image to USB](/images/gnome-disks-restoring-image.png)"
 msgstr ""
+"![“磁盘”应用程序正在将镜像写入 U 盘](/images/gnome-disks-restoring-image.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:26
 msgid "Disks writing the image to USB"
-msgstr ""
+msgstr "“磁盘”应用程序正在将镜像写入 U 盘"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:28
 msgid ""
 "When the progress bar finishes, click {guilabel}`Eject this disk` ({guilabel}"
 "`⏏`)."
-msgstr ""
+msgstr "当进度条完成后，点击 {guilabel}`弹出此磁盘`（{guilabel}`⏏`）。"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:30
 msgid ""
 "![Writing finished. Partitions are listed on the USB](/images/gnome-disks-"
 "finished-writing.png)"
 msgstr ""
+"![写入完成。U 盘上会列出各个分区](/images/gnome-disks-finished-writing.png)"
 
 #: ../../../reuse/usb-using-gnome-disks.txt:30
 msgid "Writing finished. Partitions are listed on the USB"
-msgstr ""
+msgstr "写入完成。U 盘上会列出各个分区"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:0
 msgid "On Windows"
@@ -493,7 +502,7 @@ msgstr ""
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:34
 msgid "Insert the USB stick."
-msgstr ""
+msgstr "插入 U 盘。"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:36
 msgid ""

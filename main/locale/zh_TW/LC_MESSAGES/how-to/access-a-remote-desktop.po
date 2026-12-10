@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 04:18+0000\n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -134,7 +134,7 @@ msgstr ""
 
 #: ../../../how-to/access-a-remote-desktop.md:80
 msgid "Protocol"
-msgstr ""
+msgstr "協定"
 
 #: ../../../how-to/access-a-remote-desktop.md:81
 msgid ""
@@ -150,7 +150,7 @@ msgstr ""
 
 #: ../../../how-to/access-a-remote-desktop.md:85
 msgid "Server"
-msgstr ""
+msgstr "伺服器"
 
 #: ../../../how-to/access-a-remote-desktop.md:86
 msgid ""
@@ -176,7 +176,7 @@ msgstr ""
 
 #: ../../../how-to/access-a-remote-desktop.md:93
 msgid "Password"
-msgstr ""
+msgstr "密碼"
 
 #: ../../../how-to/access-a-remote-desktop.md:94
 msgid ""
