@@ -556,10 +556,12 @@ msgid ""
 "performance, `conv=fsync` ensures that all data is written when the command "
 "finishes, and `status=progress` shows progress information."
 msgstr ""
+"其余参数是可选的：`bs=4M` 可提高写入性能，`conv=fsync` 可确保命令结束时所有数"
+"据都已写入，`status=progress` 可显示进度信息。"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:201
 msgid "The `dd` tool reports when the writing is finished:"
-msgstr ""
+msgstr "`dd` 工具会在写入完成时进行报告："
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:-1
 msgid ""
@@ -570,6 +572,12 @@ msgid ""
 "1512+1 records out\n"
 "6345887744 bytes (6.3 GB, 5.9 GiB) copied, 286.923 s, 22.1 MB/s"
 msgstr ""
+"6337593344 bytes (6.3 GB, 5.9 GiB) copied, 143 s, 44.3 MB/s6345887744 bytes "
+"(6.3 GB, 5.9 GiB) copied, 143.302 s, 44.3 MB/s\n"
+"\n"
+"1512+1 records in\n"
+"1512+1 records out\n"
+"6345887744 bytes (6.3 GB, 5.9 GiB) copied, 286.923 s, 22.1 MB/s"
 
 #: ../../../how-to/create-a-bootable-usb-stick.md:217
 msgid ""
