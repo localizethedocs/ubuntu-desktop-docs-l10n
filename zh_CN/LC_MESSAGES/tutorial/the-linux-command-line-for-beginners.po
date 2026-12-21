@@ -1,0 +1,2542 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026
+# This file is distributed under the same license as the Ubuntu Desktop package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ubuntu Desktop main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:0
+msgid ""
+"Learn to navigate and manage files, chain commands with pipes, and use sudo "
+"safely in the Linux terminal through hands-on exercises."
+msgstr ""
+"通过动手练习，学习在 Linux 终端中浏览和管理文件、使用管道串联命令，以及安全地"
+"使用 sudo。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:9
+msgid "The Linux command line for beginners"
+msgstr "Linux 命令行入门"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:11
+msgid ""
+"<!--\n"
+"Originally a Tutorial: https://discourse.ubuntu.com/t/the-linux-command-line-"
+"for-beginners/14304\n"
+"Editor: Thomas Bille\n"
+"Original author: [peppertop](https://github.com/peppertop)\n"
+"-->\n"
+msgstr ""
+"<!--\n"
+"Originally a Tutorial: https://discourse.ubuntu.com/t/the-linux-command-line-"
+"for-beginners/14304\n"
+"Editor: Thomas Bille\n"
+"Original author: [peppertop](https://github.com/peppertop)\n"
+"-->\n"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:17
+msgid ""
+"The Linux command line is a text interface to your computer. Often referred "
+"to as the shell, terminal, console, prompt or various other names, it can "
+"give the appearance of being complex and confusing to use. Yet the ability "
+"to copy and paste commands from a website, combined with the power and "
+"flexibility the command line offers, means that using it may be essential "
+"when trying to follow instructions online, including many on this very "
+"website."
+msgstr ""
+"Linux 命令行是您计算机上的文本界面。它常被称为 shell、终端、控制台、提示符或"
+"其他各种名称，使用起来可能显得复杂而令人困惑。不过，能够从网站复制粘贴命令，"
+"再加上命令行所提供的强大功能和灵活性，意味着在尝试遵循网上的操作说明时，包括"
+"本网站上的许多说明，使用它可能是必不可少的。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:19
+msgid ""
+"Let's walk through some practical exercises to become familiar with a few "
+"basic commands and concepts. We'll assume no prior knowledge, but by the end "
+"we hope you'll feel a bit more comfortable the next time you're faced with "
+"some instructions that begin \"Open a terminal\"."
+msgstr ""
+"让我们通过一些动手练习来熟悉几个基本命令和概念。我们假设您没有任何基础知识，"
+"但希望到最后，当您再次面对以“打开终端”开头的说明时，会感到从容一些。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:21
+msgid "What we'll explore"
+msgstr "我们将要探索的内容"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:23
+msgid "How to access the command line from your own computer"
+msgstr "如何从您自己的计算机访问命令行"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:24
+msgid "How to perform some basic file manipulation"
+msgstr "如何执行一些基本的文件操作"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:25
+msgid "A few other useful commands"
+msgstr "其他几个有用的命令"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:26
+msgid "How to chain commands together to make more powerful tools"
+msgstr "如何将命令串联起来，构建更强大的工具"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:27
+msgid "The best way to use administrator powers"
+msgstr "使用管理员权限的最佳方式"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:29
+msgid ""
+"For a brief history lesson, go to {ref}`why-we-use-the-terminal-on-linux`."
+msgstr ""
+"如需了解一段简明的历史，请参阅 {ref}`why-we-use-the-terminal-on-linux`。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:31
+msgid "What you'll need"
+msgstr "您需要准备的内容"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:33
+msgid "A computer running Ubuntu or some other version of Linux"
+msgstr "一台运行 Ubuntu 或其他 Linux 版本的计算机"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:35
+msgid ""
+"Every Linux system includes a command line of one sort or another. This "
+"tutorial includes some specific steps for Ubuntu Desktop but most of the "
+"content should work regardless of your Linux distribution."
+msgstr ""
+"每个 Linux 系统都包含某种形式的命令行。本教程包含了一些针对 Ubuntu Desktop 的"
+"特定步骤，但大部分内容无论您使用哪种 Linux 发行版都适用。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:38
+msgid "Opening a terminal"
+msgstr "打开终端"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:40
+msgid ""
+"On an Ubuntu Desktop system, you can find a launcher for the terminal by "
+"clicking on the activities button in the upper left corner of the screen, "
+"then typing the first few letters of \"terminal\", \"command\", \"prompt\" "
+"or \"shell\". Yes, the developers have set up the launcher with all the most "
+"common synonyms, so you should have no problems finding it."
+msgstr ""
+"在 Ubuntu Desktop 系统上，您可以通过点击屏幕左上角的活动按钮，然后输"
+"入“terminal”、“command”、“prompt”或“shell”的前几个字母来找到终端启动器。没"
+"错，开发者已经用所有最常见的同义词配置好了启动器，因此您应该不会找不到它。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:42
+msgid "![Terminal launcher in Ubuntu 26.04](/images/ptyxis-26-04-launch.png)"
+msgstr "![Ubuntu 26.04 中的终端启动器](/images/ptyxis-26-04-launch.png)"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:42
+msgid "Terminal launcher in Ubuntu 26.04"
+msgstr "Ubuntu 26.04 中的终端启动器"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:44
+msgid ""
+"Other versions of Linux, or other flavors of Ubuntu, will usually have a "
+"terminal launcher located in the same place as your other application "
+"launchers. It might be hidden away in a submenu or you might have to search "
+"for it from within your launcher, but it's likely to be there somewhere."
+msgstr ""
+"其他 Linux 版本或其他 Ubuntu 衍生版通常也会将终端启动器放在与其他应用程序启动"
+"器相同的位置。它可能隐藏在子菜单中，或者您可能需要在启动器内搜索它，但它很可"
+"能就在某处。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:46
+msgid ""
+"If you can't find a launcher, or if you just want a faster way to bring up "
+"the terminal, most Linux systems use the same default keyboard shortcut to "
+"start it: {kbd}`Ctrl-Alt-T`."
+msgstr ""
+"如果您找不到启动器，或者只是想用更快的方式调出终端，大多数 Linux 系统都使用相"
+"同的默认快捷键来启动它：{kbd}`Ctrl-Alt-T`。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:48
+msgid ""
+"However you launch your terminal, you should end up with a rather dull "
+"looking window with an odd bit of text at the top, much like the image "
+"below. Depending on your Linux system the colors may not be the same, and "
+"the text will likely say something different, but the general layout of a "
+"window with a large (mostly empty) text area should be similar."
+msgstr ""
+"无论您如何启动终端，最终都会得到一个外观相当单调的窗口，顶部还有一小段奇怪的"
+"文字，就像下图这样。取决于您的 Linux 系统，颜色可能并不相同，文字内容也可能有"
+"所不同，但窗口的整体布局，以及一个大面积（大部分为空）的文本区域，应该都大同"
+"小异。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:50
+msgid "![A new terminal window in Ubuntu 26.04](/images/ptyxis-26-04.png)"
+msgstr "![Ubuntu 26.04 中新建的终端窗口](/images/ptyxis-26-04.png)"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:50
+msgid "A new terminal window in Ubuntu 26.04"
+msgstr "Ubuntu 26.04 中新建的终端窗口"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:52
+msgid ""
+"Let's run our first command. Click the mouse into the window to make sure "
+"that's where your keystrokes will go, then type the `pwd` command, *all in "
+"lower case*. Press the {kbd}`Enter` or {kbd}`Return` key to run it."
+msgstr ""
+"让我们运行第一条命令。用鼠标点击窗口内部，确保您的按键输入会发送到这里，然后"
+"输入 `pwd` 命令，*全部使用小写字母*。按 {kbd}`Enter` 或 {kbd}`Return` 键运行"
+"它。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:63
+msgid ""
+"You should see a directory path printed out (probably something like `/home/"
+"YOUR_USERNAME`), then another copy of that odd bit of text:"
+msgstr ""
+"您应该会看到打印出一个目录路径（大概是 `/home/YOUR_USERNAME` 之类的内容），然"
+"后又是那段奇怪文字的副本："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "/home/user"
+msgstr "/home/user"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:83
+msgid ""
+"There are a couple of basics to understand here, before we get into the "
+"detail of what the command actually did. First is that when you type a "
+"command it appears on the same line as the odd text. That text is there to "
+"tell you the computer is ready to accept a command, it's the computer's way "
+"of prompting you. In fact it's usually referred to as the **prompt**, and "
+"you might sometimes see instructions that say \"bring up a prompt\", \"open "
+"a command prompt\", \"at the bash prompt\" or similar. They're all just "
+"different ways of asking you to open a terminal."
+msgstr ""
+"在我们深入了解这条命令实际做了什么之前，这里有几项基础知识需要理解。首先，当"
+"您输入命令时，它会与那段奇怪的文字出现在同一行。那段文字的作用是告诉您计算机"
+"已准备好接受命令，这是计算机提示您的方式。实际上，它通常被称为**提示符**，您"
+"有时可能会看到“调出提示符”、“打开命令提示符”、“在 bash 提示符下”之类或类似的"
+"说明。它们都只是要求您打开终端的不同的说法。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:85
+msgid ""
+"The terminal is sometimes called the **shell**. In fact, when you look at "
+"the terminal window, you can see two different programs running at the same "
+"time. One is the graphical window with buttons and menus. The other one is "
+"what produces the text inside the window. This is called the *shell*. It "
+"understands your commands, performs all the actions and replies back to you "
+"with the result."
+msgstr ""
+"终端有时也被称为 **shell**。实际上，当您查看终端窗口时，您会看到两个不同的程"
+"序在同时运行。一个是带有按钮和菜单的图形窗口。另一个则负责在窗口内生成文本。"
+"它被称为 *shell*。它理解您的命令，执行所有操作，并将结果回复给您。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:87
+msgid ""
+"On the subject of synonyms, another way of looking at the prompt is to say "
+"that there's a line in the terminal into which you type commands. A command "
+"line, if you will. Again, if you see mention of \"command line\", including "
+"in the title of this very tutorial, it's just another way of talking about a "
+"shell running in a terminal."
+msgstr ""
+"说到同义词，看待提示符的另一种方式是：终端中有一行供您输入命令。也可以说是一"
+"条命令行。同样，如果您看到“命令行”的说法，包括本教程的标题，它也只是在谈论终"
+"端中运行着的 shell 的另一种方式。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:89
+msgid ""
+"The second thing to understand is that when you run a command, any output it "
+"produces will usually be printed directly in the terminal, then you'll be "
+"shown another prompt once it's finished. Some commands can output a lot of "
+"text, others will operate silently and won't output anything at all. Don't "
+"be alarmed if you run a command and another prompt immediately appears, as "
+"that usually means the command succeeded. In the 1970s, early programmers "
+"decided that if everything went okay, they may as well save a few precious "
+"bytes of data transfer on their slow networks by not saying anything at all."
+msgstr ""
+"需要理解的第二点是，当您运行命令时，它所产生的任何输出通常会直接打印在终端"
+"中，完成后会再显示一个提示符。有些命令可能输出大量文本，另一些则静默运行，完"
+"全不输出任何内容。如果您运行了命令后提示符立刻出现，请不要惊慌，这通常意味着"
+"命令执行成功。在 20 世纪 70 年代，早期的程序员认为，如果一切顺利，不如干脆什"
+"么都不输出，从而在缓慢的网络上节省几个宝贵的数据传输字节。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:91
+msgid "The importance of case"
+msgstr "大小写的重要性"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:94
+msgid ""
+"Be extra careful with case when typing in the command line. Typing `PWD` "
+"instead of `pwd` will produce an error, but sometimes the wrong case can "
+"result in a command appearing to run, but not doing what you expected. We'll "
+"look at case a little more on the next page but, for now, just make sure to "
+"type all the following lines in exactly the case that's shown."
+msgstr ""
+"在命令行中输入时，请格外注意大小写。输入 `PWD` 而不是 `pwd` 会产生错误，但有"
+"时错误的大小写会导致命令看似运行了，却没有执行您预期的操作。我们会在下一页进"
+"一步讨论大小写问题，但现在，请确保完全按照所示的大小写输入下面所有行。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:97
+msgid "A sense of location"
+msgstr "了解所在位置"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:99
+msgid ""
+"Now to the command itself. `pwd` is an abbreviation of '**p**rint "
+"**w**orking **d**irectory'. All it does is print out the shell's current "
+"working directory. But what's a **working directory**?"
+msgstr ""
+"现在来说说命令本身。`pwd` 是 '**p**rint **w**orking **d**irectory'（打印工作"
+"目录）的缩写。它所做的就是打印出 shell 当前的工作目录。但什么是**工作目录**"
+"呢？"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:101
+msgid ""
+"One important concept to understand is that the shell has a notion of a "
+"default location in which any file operations will take place. This is its "
+"working directory. If you try to create new files or directories, view "
+"existing files, or even delete them, the shell will assume you're looking "
+"for them in the current working directory unless you take steps to specify "
+"otherwise. So it's quite important to keep an idea of what directory the "
+"shell is \"in\" at any given time, after all, deleting files from the wrong "
+"directory could be disastrous. If you're ever in any doubt, the `pwd` "
+"command will tell you exactly what the current working directory is."
+msgstr ""
+"有一个重要概念需要理解：shell 有一个默认位置的概念，任何文件操作都在其中进"
+"行。这就是它的工作目录。如果您尝试创建新文件或目录、查看现有文件，甚至删除它"
+"们，除非您采取措施另行指定，否则 shell 会假定您是在当前工作目录中查找它们。因"
+"此，随时清楚 shell 处在哪个目录中相当重要，毕竟，从错误的目录中删除文件可能会"
+"造成灾难性后果。如果您有任何疑问，`pwd` 命令会确切告诉您当前的工作目录是什"
+"么。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:103
+msgid ""
+"You can change the working directory using the `cd` command, an abbreviation "
+"for '**c**hange **d**irectory'. Try typing the following:"
+msgstr ""
+"您可以使用 `cd` 命令更改工作目录，它是 '**c**hange **d**irectory'（切换目录）"
+"的缩写。试着输入以下内容："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "/"
+msgstr "/"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:123
+msgid ""
+"The directory separator is a forward slash (`/`), not the backslash that you "
+"may be used to from Windows or DOS systems (`\\`)."
+msgstr ""
+"目录分隔符是正斜杠（`/`），而不是您可能从 Windows 或 DOS 系统习惯的反斜杠"
+"（`\\`）。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:126
+msgid ""
+"Now your working directory is `/`. If you're coming from a Windows "
+"background you're probably used to each drive having its own letter, with "
+"your main hard drive typically being `C:`. Unix-like systems don't split up "
+"the drives like that. Instead they have a single unified file system, and "
+"individual drives can be attached (\"mounted\") to whatever location in the "
+"file system makes most sense. The `/` directory, often referred to as the "
+"**root** directory, is the base of that unified file system. From there "
+"everything else branches out to form a tree of directories and "
+"subdirectories."
+msgstr ""
+"现在您的工作目录是 `/`。如果您有 Windows 背景，可能已经习惯每个驱动器都有自己"
+"的盘符，主硬盘通常是 `C:`。类 Unix 系统不会这样拆分驱动器。相反，它们有一个统"
+"一的文件系统，各个驱动器可以附加（“挂载”）到文件系统中最合理的位置。`/` 目录"
+"（通常称为**根**目录）就是这个统一文件系统的根基。其他一切都在此基础上分叉，"
+"形成目录和子目录组成的树状结构。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:128
+msgid "Too many roots"
+msgstr "多个“root”的含义"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:131
+msgid ""
+"Although the `/` directory is sometimes referred to as the *root* directory, "
+"the word \"root\" has another meaning. *root* is also the name that has been "
+"used for the superuser since the early days of Unix."
+msgstr ""
+"尽管 `/` 目录有时被称为 *root* 目录，但“root”一词还有另一种含义。自 Unix 早期"
+"以来，*root* 也一直是超级用户的名称。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:133
+msgid ""
+"The superuser, as the name suggests, has more powers than a normal user, so "
+"can easily wreak havoc with a badly typed command. We'll look at the "
+"superuser account more in {ref}`the-command-line-and-the-superuser`."
+msgstr ""
+"顾名思义，超级用户拥有比普通用户更多的权限，因此一条输入错误的命令就可能轻易"
+"造成严重破坏。我们将在 {ref}`the-command-line-and-the-superuser` 中进一步了解"
+"超级用户账户。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:135
+msgid ""
+"For now you only have to know that the word \"root\" has multiple meanings "
+"in the Linux world, so context is important."
+msgstr ""
+"目前您只需知道，在 Linux 世界中“root”一词有多种含义，因此上下文很重要。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:138
+msgid ""
+"From the root directory, the following command will move you into the "
+"\"home\" directory (which is an immediate subdirectory of `/`):"
+msgstr "在根目录下，以下命令会将您移动到“home”目录（它是 `/` 的直接子目录）："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "/home"
+msgstr "/home"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:157
+msgid ""
+"To go up to the parent directory, in this case back to `/`, use the special "
+"syntax of two dots (`..`) when changing directory. Note the space between "
+"`cd` and `..`: unlike in DOS, you can't just type `cd..` as one command."
+msgstr ""
+"要向上进入父目录（在本例中是回到 `/`），请在切换目录时使用两个点（`..`）的特"
+"殊语法。请注意 `cd` 和 `..` 之间的空格：与 DOS 不同，您不能只输入 `cd..` 作为"
+"一条命令。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:176
+msgid ""
+"Typing `cd` on its own is a quick shortcut to get back to your home "
+"directory:"
+msgstr "单独输入 `cd` 是返回主目录的快捷方式："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:195
+msgid ""
+"You can also use `..` more than once if you have to move up through multiple "
+"levels of parent directories:"
+msgstr "如果您需要向上穿过多个层级的父目录，也可以多次使用 `..`："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:214
+msgid ""
+"Notice that in the previous example we described a route to take through the "
+"directories. The path we used means \"starting from the working directory, "
+"move to the parent, and from that new location, move to the parent again\". "
+"So if we wanted to go straight from our home directory to the `etc` "
+"directory (which is directly inside the root of the file system), we could "
+"use this approach:"
+msgstr ""
+"请注意，在上一个示例中，我们描述了一条穿越目录的路径。我们使用的路径含义是“从"
+"工作目录出发，移动到父目录，然后从这个新位置再次移动到父目录”。因此，如果我们"
+"想直接从主目录前往 `etc` 目录（它直接位于文件系统的根目录内），可以使用这种方"
+"法："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "/etc"
+msgstr "/etc"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:249
+msgid "Relative and absolute paths"
+msgstr "相对路径与绝对路径"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:251
+msgid ""
+"Most of the examples we've looked at so far use **relative** paths. That is, "
+"the place you end up at depends on your current working directory. Consider "
+"trying to `cd` into the `etc` folder. If you're already in the root "
+"directory that will work fine:"
+msgstr ""
+"到目前为止，我们看过的大多数示例都使用**相对**路径。也就是说，您最终到达的位"
+"置取决于当前的工作目录。假设您想 `cd` 进入 `etc` 文件夹。如果您已经在根目录"
+"中，那就可以正常工作："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "etc"
+msgstr "etc"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:277
+msgid "But what if you're in your home directory?"
+msgstr "但如果您在主目录中呢？"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "bash: cd: etc: No such file or directory"
+msgstr "bash: cd: etc: No such file or directory"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:305
+msgid ""
+"You'll see an error. Changing directory by specifying the directory name, or "
+"using `..` will have different effects depending on where you start from. "
+"The path only makes sense *relative* to your working directory."
+msgstr ""
+"您会看到一个错误。通过指定目录名或使用 `..` 来切换目录，其效果会因您的起始位"
+"置而异。该路径只有*相对于*您的工作目录才有意义。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:307
+msgid ""
+"But we have seen two commands that are **absolute**. No matter what your "
+"current working directory is, they'll have the same effect. The first is "
+"when you run `cd` on its own to go straight to your home directory. The "
+"second is when you used `cd /` to switch to the root directory. In fact any "
+"path that starts with a forward slash is an *absolute* path. You can think "
+"of it as saying \"switch to the root directory, then follow the route from "
+"there\". That gives us a much easier way to switch to the `etc` directory, "
+"no matter where we currently are in the file system:"
+msgstr ""
+"但我们已经见过两条**绝对**路径命令。无论您当前的工作目录是什么，它们的效果都"
+"相同。第一条是单独运行 `cd` 直接前往主目录。第二条是使用 `cd /` 切换到根目"
+"录。实际上，任何以正斜杠开头的路径都是*绝对*路径。您可以把它理解为“切换到根目"
+"录，然后从那里沿着路线走”。这样我们就有了一个更简单的方法来切换到 `etc` 目"
+"录，无论我们当前在文件系统中的哪个位置："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:326
+msgid ""
+"It also gives us another way to get back to your home directory, and even to "
+"the folders within it. Suppose you want to go straight to your `Desktop` "
+"folder from anywhere on the disk (note the upper-case `D`). In the following "
+"command you'll need to replace `user` with your own username. The `whoami` "
+"command will remind you of your username, in case you're not sure:"
+msgstr ""
+"它还提供了另一种返回主目录的方法，甚至可以进入其中的文件夹。假设您想从磁盘上"
+"的任何位置直接前往 `Desktop` 文件夹（注意大写 `D`）。在下面的命令中，您需要"
+"将 `user` 替换为您自己的用户名。`whoami` 命令可以提醒您自己的用户名，以防您不"
+"确定："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "user"
+msgstr "user"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:338
+msgid "Now go to your `Desktop` directory using the absolute path:"
+msgstr "现在使用绝对路径前往您的 `Desktop` 目录："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:349
+msgid ""
+"If your system language isn't English, this directory also gets "
+"**translated**. For example, on a French system, you may want to go to `/"
+"home/user/Bureau` instead."
+msgstr ""
+"如果您的系统语言不是英语，这个目录也会被**翻译**。例如，在法语系统上，您可能"
+"想改为进入 `/home/user/Bureau`。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "/home/user/Desktop"
+msgstr "/home/user/Desktop"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:362
+msgid ""
+"There's one other handy shortcut which works as an absolute path. As you've "
+"seen, using `/` at the start of your path means \"starting from the root "
+"directory\". Using the tilde character (`~`) at the start of your path "
+"similarly means \"starting from my home directory\"."
+msgstr ""
+"还有一个方便的快捷方式，它的作用相当于绝对路径。正如您所见，在路径开头使用 `/"
+"` 表示“从根目录开始”。在路径开头使用波浪号（`~`）同样表示“从我的主目录开始”。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:397
+msgid ""
+"Now that odd text in the prompt might make a bit of sense. Have you noticed "
+"it changing as you move around the file system? On a Ubuntu system it shows "
+"your username, your computer's network name and the current working "
+"directory. But if you're somewhere inside your home directory, it will use "
+"`~` as an abbreviation. Let's wander around the file system a little, and "
+"keep an eye on the prompt as you do so:"
+msgstr ""
+"现在，提示符中那段奇怪的文字可能就有点意思了。您有没有注意到当您在文件系统中"
+"移动时它会发生变化？在 Ubuntu 系统上，它会显示您的用户名、计算机的网络名称以"
+"及当前工作目录。但如果您身处主目录中的某个位置，它会使用 `~` 作为缩写。让我们"
+"在文件系统中稍微逛一逛，并留意提示符的变化："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:449
+msgid ""
+"You must be bored with just moving around the file system by now, but a good "
+"understanding of absolute and relative paths will be invaluable as we move "
+"on to create some new folders and files!"
+msgstr ""
+"您现在一定已经厌倦了只是在文件系统中转来转去，但在我们继续创建一些新文件夹和"
+"文件时，充分理解绝对路径和相对路径将会非常宝贵！"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:452
+msgid "Creating folders and files"
+msgstr "创建文件夹和文件"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:454
+msgid ""
+"In this section we're going to create some real files to work with. To avoid "
+"accidentally trampling over any of your real files, we're going to start by "
+"creating a new directory, well away from your home folder, which will serve "
+"as a safer environment in which to experiment:"
+msgstr ""
+"在本节中，我们将创建一些真实的文件来进行操作。为了避免意外覆盖您的真实文件，"
+"我们首先会在远离主文件夹的地方创建一个新目录，作为一个更安全的实验环境："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:471
+msgid ""
+"Notice the use of an absolute path, to make sure that we create the "
+"`tutorial` directory inside `/tmp`. Without the forward slash at the start "
+"the `mkdir` command would try to find a `tmp` directory inside the current "
+"working directory, then try to create a `tutorial` directory inside that. If "
+"it couldn't find a `tmp` directory the command would fail."
+msgstr ""
+"请注意这里使用了绝对路径，以确保我们在 `/tmp` 内创建 `tutorial` 目录。如果开"
+"头没有正斜杠，`mkdir` 命令会尝试在当前工作目录中查找 `tmp` 目录，然后尝试在其"
+"中创建 `tutorial` 目录。如果找不到 `tmp` 目录，命令就会失败。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:473
+msgid ""
+"In case you hadn't guessed, `mkdir` is short for '**m**a**k**e "
+"**dir**ectory'. Now that we're safely inside our test area (double check "
+"with `pwd` if you're not certain), let's create a few subdirectories:"
+msgstr ""
+"如果您还没猜到，`mkdir` 是 '**m**a**k**e **dir**ectory'（创建目录）的缩写。现"
+"在我们已经安全地进入了测试区域（如果不确定，可以用 `pwd` 再检查一下），让我们"
+"创建几个子目录："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:483
+msgid ""
+"There's something a little different about that command. So far we've only "
+"seen commands that work on their own (`cd`, `pwd`) or that have a single "
+"item afterwards (`cd /`, `cd ~/Desktop`). But this time we've added three "
+"things after the `mkdir` command. Those things are referred to as "
+"**parameters** or **arguments**, and different commands can accept different "
+"numbers of arguments. The `mkdir` command expects at least one argument, "
+"whereas the `cd` command can work with zero or one, but no more. See what "
+"happens when you try to pass the wrong number of parameters to a command:"
+msgstr ""
+"那条命令有一点不太一样。到目前为止，我们只见过单独工作的命令（`cd`、`pwd`），"
+"或者后面跟一个项目的命令（`cd /`、`cd ~/Desktop`）。但这一次我们在 `mkdir` 命"
+"令后面加了三个东西。这些东西被称为**参数**或**实参**，不同的命令可以接受不同"
+"数量的参数。`mkdir` 命令至少需要一个参数，而 `cd` 命令可以使用零个或一个参"
+"数，但不能更多。看看当您向命令传递错误数量的参数时会发生什么："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"mkdir: missing operand\n"
+"Try 'mkdir --help' for more information."
+msgstr ""
+"mkdir: missing operand\n"
+"Try 'mkdir --help' for more information."
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "bash: cd: too many arguments"
+msgstr "bash: cd: too many arguments"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:505
+msgid ""
+"Back to our new directories. The command above will have created three new "
+"subdirectories inside our folder. Let's take a look at them with the `ls` "
+"(**l**i**s**t) command:"
+msgstr ""
+"回到我们的新目录。上面的命令将在我们的文件夹中创建三个新的子目录。让我们用 "
+"`ls`（**l**i**s**t，列出）命令来看看它们："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "dir1 dir2 dir3"
+msgstr "dir1 dir2 dir3"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:517
+msgid ""
+"Notice that `mkdir` created all the folders in one directory. It *didn't* "
+"create `dir3` inside `dir2` inside `dir1`, or any other nested structure. "
+"But sometimes it's handy to be able to do exactly that, and `mkdir` does "
+"have a way:"
+msgstr ""
+"请注意，`mkdir` 在一个目录中创建了所有文件夹。它*并没有*把 `dir3` 创建在 "
+"`dir1` 内的 `dir2` 内，也没有创建任何其他嵌套结构。但有时能够做到这一点很方"
+"便，而 `mkdir` 确实有一种办法："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "dir1  dir2  dir3  dir4"
+msgstr "dir1  dir2  dir3  dir4"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:536
+msgid ""
+"This time you'll see that only `dir4` has been added to the list, because "
+"`dir5` is inside it, and `dir6` is inside that. Later, we'll install a "
+"useful tool to visualize the structure, but you've already got enough "
+"knowledge to confirm it:"
+msgstr ""
+"这一次您会看到列表中只新增了 `dir4`，因为 `dir5` 在它里面，而 `dir6` 又在 "
+"`dir5` 里面。稍后，我们将安装一个有用的工具来可视化这个结构，但您现在已有足够"
+"的知识来确认这一点："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "dir5"
+msgstr "dir5"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "dir6"
+msgstr "dir6"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:578
+msgid ""
+"The `-p` that we used is called an **option** or a **switch** (in this case "
+"it means \"create the **p**arent directories, too\"). Options are used to "
+"modify the way in which a command operates, allowing a single command to "
+"behave in a variety of different ways. Unfortunately, due to quirks of "
+"history and human nature, options can take different forms in different "
+"commands. You'll often see them as single characters preceded by a hyphen "
+"(as in this case), or as longer words preceded by two hyphens. The single "
+"character form allows for multiple options to be combined, though not all "
+"commands will accept that. And to confuse matters further, some commands "
+"don't clearly identify their options at all, whether or not something is an "
+"option is dictated purely by the order of the arguments! You don't need to "
+"worry about all the possibilities, just know that options exist and they can "
+"take several different forms. For example the following all mean exactly the "
+"same thing. Don't type these in, they're just here for demonstrative "
+"purposes:"
+msgstr ""
+"我们使用的 `-p` 被称为**选项**或**开关**（在本例中，它的意思是“同时创建**父**"
+"目录”）。选项用于修改命令的运行方式，使单条命令能够以各种不同的方式行事。遗憾"
+"的是，由于历史和人性方面的一些怪癖，选项在不同的命令中可能采取不同的形式。您"
+"经常会看到它们是以连字符开头的单个字符（就像本例这样），或是以两个连字符开头"
+"的较长单词。单字符形式允许将多个选项组合在一起，不过并非所有命令都接受这种写"
+"法。更让人困惑的是，有些命令根本不明确标识它们的选项，某个东西是不是选项完全"
+"由参数顺序决定！您不必担心所有可能性，只需知道选项存在，并且可以采取多种不同"
+"形式。例如，以下命令的含义完全相同。请不要输入它们，这里只是为了演示："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:609
+msgid ""
+"Now we know how to create multiple directories just by passing them as "
+"separate arguments to the `mkdir` command. But suppose we want to create a "
+"directory with a space in the name? Let's give it a go:"
+msgstr ""
+"现在我们知道了如何通过将多个目录作为单独的参数传递给 `mkdir` 命令来创建多个目"
+"录。但假设我们想创建一个名称中带空格的目录呢？让我们试一试："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "another  dir1  dir2  dir3  dir4  folder"
+msgstr "another  dir1  dir2  dir3  dir4  folder"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:628
+msgid ""
+"You probably didn't even need to type that one in to guess what would "
+"happen: two new folders, one called `another` and the other called `folder`. "
+"If you want to work with spaces in directory or file names, you need to "
+"**escape** them. Don't worry, nobody's breaking out of prison; *escaping* is "
+"a computing term that refers to using special codes to tell the computer to "
+"treat particular characters differently to normal. Enter the following "
+"commands to try out different ways to create folders with spaces in the name:"
+msgstr ""
+"您可能甚至不需要输入那条命令就能猜到会发生什么：创建两个新文件夹，一个叫 "
+"`another`，另一个叫 `folder`。如果您想在目录或文件名中使用空格，就需要对它们"
+"进行**转义**。别担心，没有人要越狱；*转义*（escaping）是一个计算机术语，指的"
+"是使用特殊代码告诉计算机以不同于常规的方式处理某些字符。输入以下命令，尝试用"
+"不同方式创建名称中带空格的文件夹："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another   dir2   dir4    'folder 1'  'folder 3'  'folder 5'\n"
+"dir1      dir3   folder  'folder 2'  'folder 4'  'folder 6'"
+msgstr ""
+"another   dir2   dir4    'folder 1'  'folder 3'  'folder 5'\n"
+"dir1      dir3   folder  'folder 2'  'folder 4'  'folder 6'"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:676
+msgid ""
+"Although the command line *can* be used to work with files and folders with "
+"spaces in their names, the need to escape them with quote marks or "
+"backslashes makes things a little more difficult. You can often tell a "
+"person who uses the command line a lot just from their file names: they'll "
+"tend to stick to letters and numbers, and use underscores (`_`) or hyphens "
+"(`-`) instead of spaces."
+msgstr ""
+"尽管命令行*可以*用来处理名称中带空格的文件和文件夹，但需要用引号或反斜杠转义"
+"会让事情稍微麻烦一些。您常常仅凭文件名就能看出一个人是否经常使用命令行：他们"
+"往往会坚持使用字母和数字，并用下划线（`_`）或连字符（`-`）代替空格。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:679
+msgid "Creating files using redirection"
+msgstr "使用重定向创建文件"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:681
+msgid ""
+"Our demonstration folder is starting to look rather full of directories, but "
+"is somewhat lacking in files. Let's remedy that by redirecting the output "
+"from a command so that, instead of being printed to the screen, it ends up "
+"in a new file. First, remind yourself what the `ls` command is currently "
+"showing:"
+msgstr ""
+"我们的演示文件夹现在看起来已经满是目录了，但文件有些不足。我们来弥补一下：将"
+"命令的输出重定向，使其不再打印到屏幕上，而是写入一个新文件。首先，回想一下 "
+"`ls` 命令当前显示的内容："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:694
+msgid ""
+"Suppose we wanted to capture the output of that command as a text file that "
+"we can look at or manipulate further. All we need to do is to add the "
+"greater-than character (`>`) to the end of our command line, followed by the "
+"name of the file to write to:"
+msgstr ""
+"假设我们想把该命令的输出捕获为一个文本文件，以便查看或进一步处理。我们只需在"
+"命令行末尾加上大于号（`>`），后面跟上要写入的文件名："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:704
+msgid ""
+"This time there's nothing printed to the screen, because the output is being "
+"redirected to our file instead. If you just run `ls` on its own you should "
+"see that the `output.txt` file has been created. We can use the `cat` "
+"command to look at its content:"
+msgstr ""
+"这一次屏幕上没有打印任何内容，因为输出被重定向到了我们的文件。如果您单独运行 "
+"`ls`，应该会看到 `output.txt` 文件已经创建。我们可以使用 `cat` 命令查看它的内"
+"容："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another\n"
+"dir1\n"
+"dir2\n"
+"dir3\n"
+"dir4\n"
+"folder\n"
+"folder 1\n"
+"folder 2\n"
+"folder 3\n"
+"folder 4\n"
+"folder 5\n"
+"folder 6\n"
+"output.txt"
+msgstr ""
+"another\n"
+"dir1\n"
+"dir2\n"
+"dir3\n"
+"dir4\n"
+"folder\n"
+"folder 1\n"
+"folder 2\n"
+"folder 3\n"
+"folder 4\n"
+"folder 5\n"
+"folder 6\n"
+"output.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:728
+msgid ""
+"Okay, so it's not *exactly* what was displayed on the screen previously, but "
+"it contains all the same data, and it's in a more useful format for further "
+"processing."
+msgstr ""
+"好吧，它并不*完全*是之前屏幕上显示的内容，但它包含完全相同的数据，而且格式对"
+"于进一步处理更有用。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:730
+msgid "Cancelling a command"
+msgstr "取消命令"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:732
+msgid ""
+"If you make a mistake in the command and run `cat` with no arguments, you "
+"might catch yourself in a little trap:"
+msgstr ""
+"如果您在命令中出了错，不带任何参数运行 `cat`，可能会让自己陷入一个小陷阱："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"hello\n"
+"hello\n"
+"quit\n"
+"quit\n"
+"Please close this app!\n"
+"Please close this app!"
+msgstr ""
+"hello\n"
+"hello\n"
+"quit\n"
+"quit\n"
+"Please close this app!\n"
+"Please close this app!"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:749
+msgid ""
+"What's happening there? The `cat` program keeps running, and whatever you "
+"type in gets thrown back at you. It turns out that `cat` has a special "
+"interactive mode. Right now, though, we just want to stop it and proceed "
+"with our lesson."
+msgstr ""
+"那里发生了什么？`cat` 程序持续运行，您输入的任何内容都会被原样抛回给您。原来 "
+"`cat` 有一种特殊的交互模式。不过现在，我们只想停止它，继续我们的课程。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:751
+msgid ""
+"Whenever you want to cancel a running command, you can press {kbd}`Ctrl-C`. "
+"A strange piece of text appears, representing your keyboard shortcut, and "
+"the command is gone:"
+msgstr ""
+"每当您想取消正在运行的命令时，都可以按 {kbd}`Ctrl-C`。这时会出现一段奇怪的文"
+"字，代表您的快捷键，然后命令就消失了："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "^C"
+msgstr "^C"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:764
+msgid "Copy-pasting"
+msgstr "复制粘贴"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:766
+msgid ""
+"Now you're probably thinking: if {kbd}`Ctrl-C` cancels commands, how do I "
+"**copy and paste**? Well, the {kbd}`Ctrl-V` shortcut also has a special "
+"meaning in the terminal, and both of these were standardized long before "
+"copy-pasting arrived. Because of that, you have to add {kbd}`Shift` in the "
+"terminal."
+msgstr ""
+"现在您可能在想：如果 {kbd}`Ctrl-C` 取消命令，那我该如何**复制粘贴**呢？其实，"
+"{kbd}`Ctrl-V` 快捷键在终端中也有特殊含义，而且这两个快捷键在复制粘贴出现之前"
+"很久就已经标准化了。因此，您必须在终端中加上 {kbd}`Shift`。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:768
+msgid ""
+"Try highlighting the content of your terminal with your mouse. Then press "
+"{kbd}`Ctrl-Shift-C`. That text is now in your clipboard. Go to your favorite "
+"text editor application and paste the text with {kbd}`Ctrl-V`. No {kbd}"
+"`Shift` there because it's a regular graphical application."
+msgstr ""
+"试着用鼠标在终端中高亮选中内容。然后按 {kbd}`Ctrl-Shift-C`。那段文本现在已在"
+"您的剪贴板中。转到您最喜欢的文本编辑器应用程序，用 {kbd}`Ctrl-V` 粘贴文本。那"
+"里不用加 {kbd}`Shift`，因为它是一个普通的图形应用程序。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:770
+msgid ""
+"Move your mouse over one of the terminal blocks in this tutorial. You'll "
+"notice that a *Copy* button appears in the upper right corner. You can copy "
+"that command. To paste it into your terminal, you'll have to press {kbd}"
+"`Ctrl-Shift-V`. However, don't overuse it! You'll learn more if you type the "
+"commands yourself."
+msgstr ""
+"将鼠标移到本教程中的某个终端块上。您会注意到右上角出现一个 *Copy*（复制）按"
+"钮。您可以复制该命令。要将其粘贴到终端中，您必须按 {kbd}`Ctrl-Shift-V`。不"
+"过，请不要过度使用！自己输入命令能学到更多。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:773
+msgid "Adding text to a file"
+msgstr "向文件添加文本"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:775
+msgid "Back to creating text files. Let's look at another command, `echo`:"
+msgstr "回到创建文本文件的话题。让我们看看另一个命令 `echo`："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "This is a test"
+msgstr "This is a test"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:787
+msgid ""
+"Yes, `echo` just prints its arguments back out again (hence the name). But "
+"combine it with a redirect, and you've got a way to easily create small test "
+"files:"
+msgstr ""
+"是的，`echo` 只是把它的参数原样打印出来（因此得名）。但把它与重定向结合起来，"
+"您就有了一种轻松创建小型测试文件的方法："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another   dir3    'folder 1'  'folder 4'   output.txt   test_3.txt\n"
+"dir1      dir4    'folder 2'  'folder 5'   test_1.txt\n"
+"dir2      folder  'folder 3'  'folder 6'   test_2.txt"
+msgstr ""
+"another   dir3    'folder 1'  'folder 4'   output.txt   test_3.txt\n"
+"dir1      dir4    'folder 2'  'folder 5'   test_1.txt\n"
+"dir2      folder  'folder 3'  'folder 6'   test_2.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:823
+msgid "Linking text together"
+msgstr "将文本连接在一起"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:825
+msgid ""
+"You should `cat` each of these files to check their contents. But `cat` is "
+"more than just a file viewer -- its name comes from 'con**cat**enate', "
+"meaning \"to link together\". If you pass more than one filename to `cat`, "
+"it will output each of them, one after the other, as a single block of text:"
+msgstr ""
+"您应该对每个文件运行 `cat` 来检查它们的内容。但 `cat` 不仅仅是一个文件查看器"
+"——它的名字来自 'con**cat**enate'（连接），意思是“链接在一起”。如果您向 `cat` "
+"传递多个文件名，它会将它们逐个输出，作为一个文本块："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"This is a test\n"
+"This is a second test\n"
+"This is a third test"
+msgstr ""
+"This is a test\n"
+"This is a second test\n"
+"This is a third test"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:839
+msgid ""
+"When you want to pass multiple file names to a single command, there are "
+"some useful shortcuts that can save you a lot of typing if the files have "
+"similar names. A question mark (`?`) can be used to indicate \"any single "
+"character\" within the file name. An asterisk (`*`) can be used to indicate "
+"\"zero or more characters\". These are sometimes referred to as \"wildcard\" "
+"characters. A couple of examples might help, the following commands all do "
+"the same thing:"
+msgstr ""
+"当您想向单条命令传递多个文件名时，如果这些文件名称相似，有一些有用的快捷方式"
+"可以省去大量输入。问号（`?`）可用于表示文件名中的“任意单个字符”。星号（`*`）"
+"可用于表示“零个或多个字符”。它们有时被称为“通配符”字符。举几个例子可能有帮"
+"助，以下命令的作用完全相同："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:863
+msgid "More escaping required"
+msgstr "还需要更多转义"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:866
+msgid ""
+"As you might have guessed, this capability also means that you need to "
+"escape file names with `?` or `*` characters in them, too. It's usually "
+"better to avoid any punctuation in file names if you want to manipulate them "
+"from the command line."
+msgstr ""
+"您可能已经猜到，这种能力也意味着您需要对名称中包含 `?` 或 `*` 字符的文件名进"
+"行转义。如果您想从命令行操作文件，最好避免在文件名中使用任何标点符号。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:869
+msgid ""
+"If you look at the output of `ls`, you'll notice that the only files or "
+"folders that start with `t` are the three test files we've just created, so "
+"you could even simplify that last command even further to `cat t*`, meaning "
+"\"concatenate all the files whose names start with a `t` and are followed by "
+"zero or more other characters\". Let's use this capability to join all our "
+"files together into a single new file, then view it:"
+msgstr ""
+"如果您查看 `ls` 的输出，会注意到唯一以 `t` 开头的文件或文件夹就是我们刚刚创建"
+"的三个测试文件，因此您甚至可以将最后那条命令进一步简化为 `cat t*`，意思是“连"
+"接所有以 `t` 开头、后跟零个或多个其他字符的文件”。让我们利用这个能力将所有文"
+"件合并成一个新文件，然后查看它："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:890
+msgid ""
+"What do you think will happen if we run those two commands a second time? "
+"Will the computer complain, because the file already exists? Will it append "
+"the text to the file, so it contains two copies? Or will it replace it "
+"entirely? Give it a try to see what happens, but to avoid typing the "
+"commands again you can use the {kbd}`Up` and {kbd}`Down` keys to move back "
+"and forth through the history of commands you've used. Press the {kbd}`Up` a "
+"couple of times to get to the first `cat` and press {kbd}`Enter` to run it, "
+"then do the same again to get to the second."
+msgstr ""
+"您认为如果我们再次运行这两条命令会发生什么？计算机会因为文件已存在而报错吗？"
+"它会把文本追加到文件中，使其包含两份副本吗？还是会完全替换它？请试一试，看看"
+"会发生什么。不过，为了避免再次输入命令，您可以使用 {kbd}`Up` 和 {kbd}`Down` "
+"键在使用过的命令历史中来回移动。按几次 {kbd}`Up` 来到第一条 `cat` 命令，按 "
+"{kbd}`Enter` 运行它，然后再重复一次来到第二条。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:892
+msgid ""
+"As you can see, the file looks the same. That's not because it's been left "
+"untouched, but because the shell erases all the content of the file before "
+"it writes the output of your `cat` command into it. Because of this, you "
+"should be extra careful when using redirection to make sure that you don't "
+"accidentally overwrite a file you need. If you do want to append to, rather "
+"than replace, the content of the files, double up on the greater-than "
+"character:"
+msgstr ""
+"如您所见，文件看起来没什么变化。这并不是因为它没有被改动，而是因为 shell 在"
+"将 `cat` 命令的输出写入文件之前会先清除文件的全部内容。因此，在使用重定向时要"
+"格外小心，确保不要意外覆盖您需要的文件。如果您想追加而不是替换文件内容，请把"
+"大于号写两次："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"This is a test\n"
+"This is a second test\n"
+"This is a third test\n"
+"This is a test\n"
+"This is a second test\n"
+"This is a third test\n"
+"I've appended a line!"
+msgstr ""
+"This is a test\n"
+"This is a second test\n"
+"This is a third test\n"
+"This is a test\n"
+"This is a second test\n"
+"This is a third test\n"
+"I've appended a line!"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:924
+msgid ""
+"Repeat the first `cat` a few more times, using the {kbd}`Up` for "
+"convenience, and perhaps add a few more arbitrary `echo` commands, until "
+"your text document is so large that it won't all fit in the terminal at once "
+"when you use `cat` to display it. In order to see the whole file, we now "
+"need to use a different program, called a **pager** (because it displays "
+"your file one \"page\" at a time). The standard pager of old was called "
+"`more`, because it puts a line of text at the bottom of each page that says "
+"`--More--` to indicate that you haven't read everything yet. These days "
+"there's a far better pager that you should use instead: because it replaces "
+"`more`, the programmers decided to call it `less`."
+msgstr ""
+"使用 {kbd}`Up` 键来方便地重复执行第一条 `cat` 命令几次，或许再添加几条随意的 "
+"`echo` 命令，直到您的文本文档变得非常大，以至于用 `cat` 显示时无法一次全部显"
+"示在终端中。为了查看整个文件，我们现在需要使用另一个程序，称为**分页器**（因"
+"为它一次显示文件的一“页”）。过去的标准分页器叫作 `more`，因为它会在每页底部显"
+"示一行 `--More--` 文字，表示您还没有读完。如今有一个好得多的分页器可供您使"
+"用：由于它取代了 `more`，程序员们决定把它叫做 `less`。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:934
+msgid ""
+"When viewing a file through `less`, you can use the {kbd}`Up`, {kbd}`Down`, "
+"{kbd}`PageUp`, {kbd}`PageDown`, {kbd}`Home` and {kbd}`End` keys to move "
+"through your file. Give them a try to see the difference between them. When "
+"you've finished viewing your file, press {kbd}`q` to **q**uit `less` and "
+"return to the command line."
+msgstr ""
+"使用 `less` 查看文件时，您可以使用 {kbd}`Up`、{kbd}`Down`、{kbd}`PageUp`、"
+"{kbd}`PageDown`、{kbd}`Home` 和 {kbd}`End` 键在文件中移动。试一试，看看它们之"
+"间的区别。查看完文件后，按 {kbd}`q` **退**出 `less`，返回命令行。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:937
+msgid "A note about case"
+msgstr "关于大小写的说明"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:939
+msgid ""
+"Unix systems are case-sensitive, that is, they consider `A.txt` and `a.txt` "
+"to be two different files. If you were to run the following lines, you would "
+"end up with three files:"
+msgstr ""
+"Unix 系统区分大小写，也就是说，它们认为 `A.txt` 和 `a.txt` 是两个不同的文件。"
+"如果您运行以下各行，最终会得到三个文件："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:963
+msgid ""
+"Generally you should try to avoid creating files and folders whose name only "
+"varies by case. Not only will it help to avoid confusion, but it will also "
+"prevent problems when working with different operating systems. Windows, for "
+"example, is case-*insensitive*, so it would treat all three of the file "
+"names above as being a single file, potentially causing data loss or other "
+"problems."
+msgstr ""
+"通常您应该尽量避免创建名称仅大小写不同的文件和文件夹。这不仅有助于避免混淆，"
+"还能防止在不同操作系统上工作时出现问题。例如，Windows 是大小写*不敏感*的，因"
+"此它会把上面三个文件名都视为同一个文件，可能导致数据丢失或其他问题。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:965
+msgid ""
+"You might be tempted to just hit the {kbd}`CapsLock` key and use upper case "
+"for all your file names. But the vast majority of shell commands are lower "
+"case, so you would end up frequently having to turn it on and off as you "
+"type. Most seasoned command line users tend to stick primarily to lower case "
+"names for their files and directories so that they rarely have to worry "
+"about file name clashes, or which case to use for each letter in the name."
+msgstr ""
+"您可能想干脆按下 {kbd}`CapsLock` 键，让所有文件名都使用大写。但绝大多数 "
+"shell 命令都是小写的，因此您在输入时会频繁地开关它。大多数经验丰富的命令行用"
+"户倾向于让文件名和目录名主要使用小写，这样他们几乎不必担心文件名冲突，也不必"
+"纠结名称中每个字母该用大写还是小写。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:967
+msgid "Good naming practice"
+msgstr "良好的命名习惯"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:970
+msgid ""
+"When you consider both case sensitivity and escaping, a good rule of thumb "
+"is to keep your file names all lower case, with only letters, numbers, "
+"underscores and hyphens. For files there's usually also a dot and a few "
+"characters on the end to indicate the type of file it is (referred to as the "
+"\"file extension\"). This guideline may seem restrictive, but if you end up "
+"using the command line with any frequency you'll be glad you stuck to this "
+"pattern."
+msgstr ""
+"当您同时考虑大小写敏感性和转义时，一条好的经验法则是：让文件名全部使用小写，"
+"只包含字母、数字、下划线和连字符。对于文件，通常末尾还会有一个点和几个字符来"
+"表明文件类型（称为“文件扩展名”）。这条准则可能看起来有些限制，但如果您最终经"
+"常使用命令行，您会庆幸自己坚持了这种模式。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:974
+msgid "Moving and manipulating files"
+msgstr "移动和操作文件"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:976
+msgid ""
+"Now that we've got a few files, let's look at the sort of day-to-day tasks "
+"you might need to perform on them. In practice you'll still most likely use "
+"a graphical program when you want to move, rename or delete one or two "
+"files, but knowing how to do this using the command line can be useful for "
+"bulk changes, or when the files are spread among different folders. Plus, "
+"you'll learn a few more things about the command line along the way."
+msgstr ""
+"现在我们已经有了一些文件，让我们看看您可能需要对其执行的那类日常任务。在实践"
+"中，当您想移动、重命名或删除一两个文件时，您很可能仍会使用图形程序，但了解如"
+"何通过命令行完成这些操作，对于批量更改或文件分散在不同文件夹中的情况会很有"
+"用。此外，您还会在此过程中学到更多命令行的知识。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:978
+msgid ""
+"Let's begin by putting our `combined.txt` file into our `dir1` directory, "
+"using the `mv` (**m**o**v**e) command:"
+msgstr ""
+"让我们首先使用 `mv`（**m**o**v**e，移动）命令将 `combined.txt` 文件放入 "
+"`dir1` 目录："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:988
+msgid ""
+"You can confirm that the job has been done by using `ls` to see that the "
+"file is missing from the working directory, then `cd dir1` to change into "
+"`dir1`, `ls` to see that it's in there, then `cd ..` to move the working "
+"directory back again. Or you could save a lot of typing by passing a path "
+"directly to the `ls` command to get straight to the confirmation you're "
+"looking for:"
+msgstr ""
+"您可以通过以下方式确认任务已完成：使用 `ls` 查看该文件已不在工作目录中，然后 "
+"`cd dir1` 切换到 `dir1`，`ls` 查看它在那里，然后 `cd ..` 将工作目录移回原处。"
+"或者，您可以直接将路径传递给 `ls` 命令，省去大量输入，直接得到您想要的确认结"
+"果："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "combined.txt"
+msgstr "combined.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1000
+msgid ""
+"Now suppose it turns out that file shouldn't be in `dir1` after all. Let's "
+"move it back to the working directory. We could `cd` into `dir1` then use "
+"`mv combined.txt ..` to say \"move `combined.txt` into the parent "
+"directory\". But we can use another path shortcut to avoid changing "
+"directory at all. In the same way that two dots (`..`) represents the parent "
+"directory, so a single dot (`.`) can be used to represent the current "
+"working directory. Because we know there's only one file in `dir1`, we can "
+"also just use `*` to match any filename in that directory, saving ourselves "
+"a few more keystrokes. Our command to move the file back into the working "
+"directory therefore becomes this (note the space before the dot, there are "
+"*two* parameters being passed to `mv`):"
+msgstr ""
+"现在假设该文件终究不该放在 `dir1` 中。让我们把它移回工作目录。我们可以 `cd` "
+"进入 `dir1`，然后使用 `mv combined.txt ..` 表示“将 `combined.txt` 移到父目"
+"录”。但我们可以使用另一个路径快捷方式，完全不必切换目录。正如两个点（`..`）代"
+"表父目录一样，单个点（`.`）可以用来代表当前工作目录。因为我们知道 `dir1` 中只"
+"有一个文件，所以也可以直接用 `*` 匹配该目录中的任何文件名，再省几次按键。因"
+"此，将文件移回工作目录的命令就变成了这样（注意点前面的空格，这里向 `mv` 传递"
+"了*两个*参数）："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1010
+msgid ""
+"The `mv` command also lets us move more than one file at a time. If you pass "
+"more than two arguments, the last one is taken to be the destination "
+"directory and the others are considered to be files (or directories) to "
+"move. Let's use a single command to move `combined.txt`, all our "
+"`test_n.txt` files and `dir3` into `dir2`. There's a bit more going on here, "
+"but if you look at each argument at a time, you should be able to work out "
+"what's happening:"
+msgstr ""
+"`mv` 命令还允许我们一次移动多个文件。如果您传递两个以上的参数，最后一个会被视"
+"为目标目录，其余则被视为要移动的文件（或目录）。让我们用一条命令将 "
+"`combined.txt`、所有 `test_n.txt` 文件和 `dir3` 移动到 `dir2` 中。这里涉及的"
+"内容稍多一点，但如果您逐个查看每个参数，应该能弄清楚发生了什么："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another   dir2   folder     'folder 2'  'folder 4'  'folder 6'\n"
+"dir1      dir4  'folder 1'  'folder 3'  'folder 5'   output.txt"
+msgstr ""
+"another   dir2   folder     'folder 2'  'folder 4'  'folder 6'\n"
+"dir1      dir4  'folder 1'  'folder 3'  'folder 5'   output.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "combined.txt  dir3  test_1.txt  test_2.txt  test_3.txt"
+msgstr "combined.txt  dir3  test_1.txt  test_2.txt  test_3.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1039
+msgid ""
+"With `combined.txt` now moved into `dir2`, what happens if we decide that "
+"it's in the wrong place again? Instead of `dir2` it should have been put in "
+"`dir6`, which is the one that's inside `dir5`, which is in `dir4`. With what "
+"we now know about paths, that's no problem either:"
+msgstr ""
+"现在 `combined.txt` 已移到 `dir2` 中，如果我们又觉得它放错地方了怎么办？它不"
+"该放在 `dir2`，而应放在 `dir6` 中，也就是 `dir4` 里 `dir5` 里面的那个目录。凭"
+"借我们现在掌握的路径知识，这也不成问题："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "dir3  test_1.txt  test_2.txt  test_3.txt"
+msgstr "dir3  test_1.txt  test_2.txt  test_3.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1067
+msgid ""
+"Notice how our `mv` command let us move the file from one directory into "
+"another, even though our working directory is something completely "
+"different. This is a powerful property of the command line: no matter where "
+"in the file system you are, it's still possible to operate on files and "
+"folders in totally different locations."
+msgstr ""
+"请注意，我们的 `mv` 命令让我们将文件从一个目录移动到另一个目录，即使我们的工"
+"作目录完全是另一个地方。这是命令行的一个强大特性：无论您身处文件系统中的哪个"
+"位置，都可以操作完全不同位置的文件和文件夹。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1069
+msgid ""
+"Since we seem to be using (and moving) that file a lot, perhaps we should "
+"keep a **copy** of it in our working directory. Much as the `mv` command "
+"moves files, so the `cp` command **c**o**p**ies them (again, note the space "
+"before the dot):"
+msgstr ""
+"既然我们似乎经常使用（和移动）那个文件，也许我们应该在工作目录中保留一份**副"
+"本**。正如 `mv` 命令移动文件一样，`cp` 命令**复**制文件（同样，注意点前面的空"
+"格）："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another        dir2    'folder 1'  'folder 4'   output.txt\n"
+"combined.txt   dir4    'folder 2'  'folder 5'\n"
+"dir1           folder  'folder 3'  'folder 6'"
+msgstr ""
+"another        dir2    'folder 1'  'folder 4'   output.txt\n"
+"combined.txt   dir4    'folder 2'  'folder 5'\n"
+"dir1           folder  'folder 3'  'folder 6'"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1099
+msgid ""
+"Great! Now let's create another copy of the file, in our working directory "
+"but with a different name. We can use the `cp` command again, but instead of "
+"giving it a directory path as the last argument, we'll give it a new file "
+"name instead:"
+msgstr ""
+"很好！现在让我们再创建该文件的一个副本，放在工作目录中，但使用不同的名称。我"
+"们可以再次使用 `cp` 命令，不过这次不是把目录路径作为最后一个参数，而是给它一"
+"个新文件名："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another               dir1   folder     'folder 3'  'folder 6'\n"
+"backup_combined.txt   dir2  'folder 1'  'folder 4'   output.txt\n"
+"combined.txt          dir4  'folder 2'  'folder 5'"
+msgstr ""
+"another               dir1   folder     'folder 3'  'folder 6'\n"
+"backup_combined.txt   dir2  'folder 1'  'folder 4'   output.txt\n"
+"combined.txt          dir4  'folder 2'  'folder 5'"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1120
+msgid ""
+"That's good, but perhaps the choice of backup name could be better. Why not "
+"**rename** it so that it will always appear next to the original file in a "
+"sorted list. The traditional Unix command line handles a rename as though "
+"you're *moving* the file from one name to another, so our old friend `mv` is "
+"the command to use. In this case you just specify two arguments: the file "
+"you want to rename, and the new name you wish to use."
+msgstr ""
+"这还不错，但备份名称也许可以取得更好。为什么不**重命名**它，使其在排序列表中"
+"始终紧挨着原始文件呢？传统的 Unix 命令行将重命名视为将文件从一个名称*移动*到"
+"另一个名称，因此我们的老朋友 `mv` 就是该用的命令。在这种情况下，您只需指定两"
+"个参数：要重命名的文件，以及您希望使用的新名称。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another               dir1   folder     'folder 3'  'folder 6'\n"
+"combined_backup.txt   dir2  'folder 1'  'folder 4'   output.txt\n"
+"combined.txt          dir4  'folder 2'  'folder 5'"
+msgstr ""
+"another               dir1   folder     'folder 3'  'folder 6'\n"
+"combined_backup.txt   dir2  'folder 1'  'folder 4'   output.txt\n"
+"combined.txt          dir4  'folder 2'  'folder 5'"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1141
+msgid ""
+"This also works on directories, giving us a way to sort out those difficult "
+"ones with spaces in the name that we created earlier. To avoid re-typing "
+"each command after the first, use the {kbd}`UpArrow` key to pull up the "
+"previous command in the history. You can then edit the command before you "
+"run it by moving the cursor left and right with the arrow keys, and removing "
+"the character to the left with {kbd}`Backspace` or the one the cursor is on "
+"with {kbd}`Delete`. Finally, type the new character in place, and press {kbd}"
+"`Enter` or {kbd}`Return` to run the command once you're finished. Make sure "
+"you change both appearances of the number in each of these lines."
+msgstr ""
+"这也适用于目录，让我们能够整理之前创建的那些名称中带空格的棘手目录。为了避免"
+"在第一条命令之后重新输入每条命令，请使用 {kbd}`UpArrow` 键调出历史记录中的上"
+"一条命令。然后，您可以在运行之前编辑命令：用箭头键左右移动光标，用 {kbd}"
+"`Backspace` 删除左侧的字符，或用 {kbd}`Delete` 删除光标所在的字符。最后，在相"
+"应位置输入新字符，完成后按 {kbd}`Enter` 或 {kbd}`Return` 运行命令。请确保更改"
+"这些行中每次出现的数字。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"another              dir1  folder    folder_3  folder_6\n"
+"combined_backup.txt  dir2  folder_1  folder_4  output.txt\n"
+"combined.txt         dir4  folder_2  folder_5"
+msgstr ""
+"another              dir1  folder    folder_3  folder_6\n"
+"combined_backup.txt  dir2  folder_1  folder_4  output.txt\n"
+"combined.txt         dir4  folder_2  folder_5"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1198
+msgid "Deleting files and folders"
+msgstr "删除文件和文件夹"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1201
+msgid ""
+"In this next section, we're going to start deleting files and folders. To "
+"make absolutely certain that you don't accidentally delete anything in your "
+"home folder, use the `pwd` command to double-check that you're still in the "
+"`/tmp/tutorial` directory before proceeding."
+msgstr ""
+"在下一节中，我们将开始删除文件和文件夹。为了绝对确保您不会意外删除主文件夹中"
+"的任何内容，请使用 `pwd` 命令再次确认您仍在 `/tmp/tutorial` 目录中，然后再继"
+"续。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1204
+msgid ""
+"Now we know how to move, copy and rename files and directories. Given that "
+"these are just test files, however, perhaps we don't really need three "
+"different copies of `combined.txt` after all. Let's tidy up a bit, using the "
+"`rm` (**r**e**m**ove) command:"
+msgstr ""
+"现在我们知道如何移动、复制和重命名文件和目录了。不过，鉴于这些只是测试文件，"
+"我们也许并不真的需要 `combined.txt` 的三个不同副本。让我们用 `rm`"
+"（**r**e**m**ove，删除）命令稍作清理："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1214
+msgid "Perhaps we should remove some of those excess directories as well:"
+msgstr "也许我们还应该删除一些多余的目录："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"rm: cannot remove 'folder_1': Is a directory\n"
+"rm: cannot remove 'folder_2': Is a directory\n"
+"rm: cannot remove 'folder_3': Is a directory\n"
+"rm: cannot remove 'folder_4': Is a directory\n"
+"rm: cannot remove 'folder_5': Is a directory\n"
+"rm: cannot remove 'folder_6': Is a directory"
+msgstr ""
+"rm: cannot remove 'folder_1': Is a directory\n"
+"rm: cannot remove 'folder_2': Is a directory\n"
+"rm: cannot remove 'folder_3': Is a directory\n"
+"rm: cannot remove 'folder_4': Is a directory\n"
+"rm: cannot remove 'folder_5': Is a directory\n"
+"rm: cannot remove 'folder_6': Is a directory"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1231
+msgid ""
+"What happened there? Well, it turns out that `rm` does have one little "
+"safety net. Sure, you can use it to delete every single file in a directory "
+"with a single command, accidentally wiping out thousands of files in an "
+"instant, with no means to recover them. But it won't let you delete a "
+"directory. I *suppose* that does help prevent you accidentally deleting "
+"thousands *more* files, but it does seem a little petty for such a "
+"destructive command to balk at removing an empty directory. Luckily there's "
+"an `rmdir` (**r**e**m**ove **dir**ectory) command that will do the job for "
+"us instead:"
+msgstr ""
+"那里发生了什么？原来 `rm` 确实有一张小小的安全网。当然，您可以用它在一条命令"
+"中删除目录中的每一个文件，瞬间抹掉成千上万个文件且无法恢复。但它不会让您删除"
+"目录。我*想*这确实有助于防止您意外再删除成千上万个文件，但对于这样一条破坏性"
+"如此之强的命令来说，连删除空目录都推三阻四，似乎有点小家子气。幸运的是，有一"
+"个 `rmdir`（**r**e**m**ove **dir**ectory，删除目录）命令可以代劳："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "rmdir: failed to remove 'folder_6': Directory not empty"
+msgstr "rmdir: failed to remove 'folder_6': Directory not empty"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1243
+msgid ""
+"Well that's a little better, but there's still an error. If you run `ls`, "
+"you'll see that most of the folders have gone, but `folder_6` is still "
+"hanging around. As you may recall, `folder_6` still has a `folder 7` inside "
+"it, and `rmdir` will only delete empty folders. Again, it's a small safety "
+"net to prevent you from accidentally deleting a folder full of files when "
+"you didn't mean to."
+msgstr ""
+"这下好一些了，但仍然有错误。如果您运行 `ls`，会看到大多数文件夹都已消失，但 "
+"`folder_6` 仍然还在。您可能记得，`folder_6` 里面还有一个 `folder 7`，而 "
+"`rmdir` 只会删除空文件夹。这同样是一张小小的安全网，防止您在本不打算删除的情"
+"况下意外删除一个装满文件的文件夹。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1245
+msgid ""
+"In this case, however, we *do* mean to. The addition of options to our `rm` "
+"or `rmdir` commands will let us perform dangerous actions without the aid of "
+"a safety net! In the case of `rmdir`, we can add a `-p` switch to tell it to "
+"also remove the parent directories. Think of it as the counterpoint to "
+"`mkdir -p`. So if you were to run `rmdir -p dir1/dir2/dir3`, it would first "
+"delete `dir3`, then `dir2`, then finally delete `dir1`. It still follows the "
+"normal `rmdir` rules of only deleting empty directories though, so if there "
+"was also a file in `dir1`, for example, only `dir3` and `dir2` would get "
+"removed."
+msgstr ""
+"然而在这种情况下，我们*确实*是想删除它。给 `rm` 或 `rmdir` 命令添加选项，就能"
+"让我们在没有安全网保护的情况下执行危险操作！对于 `rmdir`，我们可以添加 `-p` "
+"开关，让它同时删除父目录。可以把它看作 `mkdir -p` 的对应操作。因此，如果您运"
+"行 `rmdir -p dir1/dir2/dir3`，它会先删除 `dir3`，然后删除 `dir2`，最后删除 "
+"`dir1`。不过，它仍遵循 `rmdir` 只删除空目录的常规规则，所以例如如果 `dir1` 中"
+"还有一个文件，那么只会删除 `dir3` 和 `dir2`。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1247
+msgid ""
+"A more common approach, when you're really, *really* sure you want to delete "
+"a whole directory and anything within it, is to tell `rm` to work "
+"**recursively** by using the `-r` switch, in which case it will happily "
+"delete folders as well as files. With that in mind, here's the command to "
+"get rid of that pesky `folder_6` and the subdirectory within it:"
+msgstr ""
+"一种更常见的做法是，当您真的、*真的*确定要删除整个目录及其中的所有内容时，使"
+"用 `-r` 开关告诉 `rm` 以**递归**方式工作，这样它就会很乐意地同时删除文件夹和"
+"文件。考虑到这一点，下面是删除那个讨厌的 `folder_6` 及其内部子目录的命令："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "another  combined.txt  dir1  dir2  dir4  folder  output.txt"
+msgstr "another  combined.txt  dir1  dir2  dir4  folder  output.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1266
+msgid ""
+"Remember: although `rm -r` is quick and convenient, it's also dangerous. "
+"It's safest to explicitly delete files to clear out a directory, then "
+"`cd ..` to the parent before using `rmdir` to remove it."
+msgstr ""
+"请记住：尽管 `rm -r` 快捷方便，但也很危险。最安全的做法是显式删除文件以清空目"
+"录，然后用 `cd ..` 切换到父目录，再使用 `rmdir` 将其删除。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1270
+msgid ""
+"Unlike graphical interfaces, `rm` doesn't move files to a folder called "
+"\"**trash**\" or similar. Instead it deletes them totally, utterly and "
+"irrevocably. You need to be ultra careful with the parameters you use with "
+"`rm` to make sure you're only deleting the file(s) you intend to."
+msgstr ""
+"与图形界面不同，`rm` 不会把文件移到名为“**回收站**”之类的文件夹中。相反，它会"
+"完全、彻底且不可逆地删除它们。您需要格外小心与 `rm` 一起使用的参数，确保只删"
+"除您打算删除的文件。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1272
+msgid ""
+"You should take particular care when using wildcards, as it's easy to "
+"accidentally delete more files than you intended. An errant space character "
+"in your command can change it completely: `rm t*` means \"delete all the "
+"files starting with `t`\", whereas `rm t *` means \"delete the file `t` as "
+"well as any file whose name consists of zero or more characters, which would "
+"be everything in the directory!"
+msgstr ""
+"使用通配符时要特别小心，因为很容易意外删除比预期更多的文件。命令中一个多余的"
+"空格字符就可能完全改变其含义：`rm t*` 表示“删除所有以 `t` 开头的文件”，而 "
+"`rm t *` 表示“删除文件 `t` 以及任何名称由零个或多个字符组成的文件，也就是该目"
+"录中的所有内容！”"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1274
+msgid ""
+"If you're at all uncertain use the `-i` (**i**nteractive) option to `rm`, "
+"which will prompt you to confirm the deletion of each file; enter `Y` to "
+"delete it, `N` to keep it, and press {kbd}`Ctrl-C` to stop the operation "
+"entirely."
+msgstr ""
+"如果您有任何不确定，请使用 `rm` 的 `-i`（**i**nteractive，交互式）选项，它会"
+"提示您确认每个文件的删除；输入 `Y` 删除，输入 `N` 保留，按 {kbd}`Ctrl-C` 完全"
+"停止操作。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1278
+msgid "A bit of plumbing"
+msgstr "一些管道知识"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1280
+msgid ""
+"Today's computers and phones have the sort of graphical and audio "
+"capabilities that our 70s terminal users couldn't even begin to imagine. Yet "
+"still text prevails as a means to organize and categorize files. Whether "
+"it's the file name itself, GPS coordinates embedded in photos you take on "
+"your phone, or the metadata stored in an audio file, text still plays a "
+"vital role in every aspect of computing. It's fortunate for us that the "
+"Linux command line includes some powerful tools for manipulating text "
+"content, and ways to join those tools together to create something more "
+"capable still."
+msgstr ""
+"如今的计算机和手机拥有我们 70 年代的终端用户根本无法想象的图形和音频能力。然"
+"而，文本仍然是组织和分类文件的一种手段。无论是文件名本身、手机拍摄照片中嵌入"
+"的 GPS 坐标，还是音频文件中存储的元数据，文本在计算的方方面面仍然扮演着至关重"
+"要的角色。幸运的是，Linux 命令行包含一些强大的文本内容处理工具，以及将这些工"
+"具连接起来、构建出功能更强大工具的方法。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1282
+msgid ""
+"Let's start with a simple question. How many lines are there in your "
+"`combined.txt` file? The `wc` (**w**ord **c**ount) command can tell us that, "
+"using the `-l` switch to tell it we only want the line count (it can also do "
+"character counts and, as the name suggests, word counts):"
+msgstr ""
+"让我们从一个简单的问题开始。您的 `combined.txt` 文件中有多少行？`wc`"
+"（**w**ord **c**ount，单词计数）命令可以告诉我们，使用 `-l` 开关表示我们只需"
+"要行数（它也可以计算字符数，以及顾名思义计算单词数）："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "7 combined.txt"
+msgstr "7 combined.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1294
+msgid ""
+"Similarly, if you wanted to know how many files and folders are in your home "
+"directory, and then tidy up after yourself, you could do this:"
+msgstr ""
+"同样地，如果您想知道主目录中有多少个文件和文件夹，然后顺手清理一下，可以这样"
+"做："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "9 file_list.txt"
+msgstr "9 file_list.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1320
+msgid ""
+"That method works, but creating a temporary file to hold the output from "
+"`ls` only to delete it two lines later seems a little excessive. Fortunately "
+"the Unix command line provides a shortcut that avoids you having to create a "
+"temporary file, by taking the output from one command (referred to as "
+"**standard output** or STDOUT) and feeding it directly in as the input to "
+"another command (**standard input** or STDIN). It's as though you've "
+"connected a pipe between one command's output and the next command's input, "
+"so much so that this process is actually referred to as **piping** the data "
+"from one command to another. Here's how to pipe the output of our `ls` "
+"command into `wc`:"
+msgstr ""
+"这种方法可行，但为了保存 `ls` 的输出而创建一个临时文件，然后仅仅两行之后就把"
+"它删掉，似乎有点小题大做。幸运的是，Unix 命令行提供了一个快捷方式，让您无需创"
+"建临时文件：将一条命令的输出（称为**标准输出**或 STDOUT）直接作为另一条命令的"
+"输入（**标准输入**或 STDIN）。这就像是您在一条命令的输出和下一条命令的输入之"
+"间连接了一根管道，以至于这个过程实际上被称为将数据从一条命令**管道传递**"
+"（piping）到另一条命令。以下是将 `ls` 命令的输出通过管道传递给 `wc` 的方法："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "9"
+msgstr "9"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1332
+msgid ""
+"Notice that there's no temporary file created, and no file name needed. "
+"Pipes operate entirely in memory, and most Unix command line tools will "
+"expect to receive input from a pipe if you don't specify a file for them to "
+"work on. Looking at the line above, you can see that it's two commands, `ls "
+"~` (list the contents of the home directory) and `wc -l` (count the lines), "
+"separated by a vertical bar character (`|`). This process of piping one "
+"command into another is so commonly used that the character itself is often "
+"referred to as the *pipe* character, so if you see that term you now know it "
+"just means the vertical bar."
+msgstr ""
+"请注意，这里没有创建临时文件，也不需要指定文件名。管道完全在内存中运行，如果"
+"您没有为大多数 Unix 命令行工具指定要操作的文件，它们会期望从管道接收输入。看"
+"看上面那一行，您可以看到它是两条命令，`ls ~`（列出主目录的内容）和 `wc -l`"
+"（统计行数），由一个竖线字符（`|`）分隔。这种将一条命令通过管道传递给另一条命"
+"令的过程非常常用，因此这个字符本身常被称为 *pipe*（管道）字符，所以如果您看到"
+"这个术语，现在就知道它指的就是竖线。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1334
+msgid ""
+"Note that the spaces around the pipe character aren't important, we've used "
+"them for clarity, but the following command works just as well, this time "
+"for telling us how many items are in the `/etc` directory:"
+msgstr ""
+"请注意，管道字符两侧的空格并不重要，我们加空格是为了清晰，但以下命令同样有"
+"效，这次是告诉我们 `/etc` 目录中有多少个项目："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "268"
+msgstr "268"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1346
+msgid ""
+"Phew! That's quite a few files. If we wanted to list them all it would "
+"clearly fill up more than a single screen. As we discovered earlier, when a "
+"command produces a lot of output, it's better to use `less` to view it, and "
+"that advice still applies when using a pipe (remember, press `q` to quit):"
+msgstr ""
+"呼！文件可真不少。如果我们想把它们全部列出来，显然会超过一屏。正如我们之前所"
+"发现的，当一条命令产生大量输出时，最好使用 `less` 来查看，而这条建议在使用管"
+"道时同样适用（记得按 `q` 退出）："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1356
+msgid ""
+"Going back to our own files, we know how to get the number of lines in "
+"`combined.txt`, but given that it was created by concatenating the same "
+"files multiple times, I wonder how many unique lines there are? Unix has a "
+"command, `uniq`, that will only output unique lines in the file. So we need "
+"to `cat` the file out and pipe it through `uniq`. But all we want is a line "
+"count, so we need to use `wc` as well. Fortunately the command line doesn't "
+"limit you to a single pipe at a time, so we can continue to chain as many "
+"commands as we need:"
+msgstr ""
+"回到我们自己的文件，我们知道如何获取 `combined.txt` 的行数，但考虑到它是通过"
+"多次连接相同文件而创建的，我想知道其中有多少个不重复的行？Unix 有一个命令 "
+"`uniq`，它只会输出文件中的不重复行。因此我们需要用 `cat` 把文件内容输出并通过"
+"管道传给 `uniq`。但我们只想要行数，所以还需要使用 `wc`。幸运的是，命令行不会"
+"限制您一次只能使用一个管道，因此我们可以按需要继续串联任意多条命令："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "7"
+msgstr "7"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1368
+msgid ""
+"That line probably resulted in a count that's pretty close to the total "
+"number of lines in the file, if not exactly the same. Surely that can't be "
+"right? Lop off the last pipe to see the output of the command for a better "
+"idea of what's happening. If your file is very long, you might want to pipe "
+"it through `less` to make it easier to inspect:"
+msgstr ""
+"那一行得到的结果可能与文件中的总行数相当接近，甚至完全一样。这肯定不对吧？去"
+"掉最后一个管道，看看命令的输出，以便更好地理解发生了什么。如果您的文件很长，"
+"您可能想通过管道传给 `less`，以便更容易查看："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1386
+msgid ""
+"It appears that very few, if any, of our duplicate lines are being removed. "
+"To understand why, we need to look at the **documentation** for the `uniq` "
+"command. Most command line tools come with a brief (and sometimes not-so-"
+"brief) instruction manual, accessed through the `man` (**man**ual) command. "
+"The output is automatically piped through your pager, which will typically "
+"be `less`, so you can move back and forth through the output, then press `q` "
+"when you're finished:"
+msgstr ""
+"看来我们的重复行中只有很少几行（如果有的话）被删除了。要理解原因，我们需要查"
+"看 `uniq` 命令的**文档**。大多数命令行工具都附带一份简短（有时并不那么简短）"
+"的使用手册，可通过 `man`（**man**ual，手册）命令访问。其输出会自动通过管道传"
+"给您的分页器（通常是 `less`），因此您可以在输出中来回移动，完成后按 `q`："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"UNIQ(1)                  User Commands                  UNIQ(1)\n"
+"\n"
+"NAME\n"
+"       uniq - report or omit repeated lines\n"
+"\n"
+"SYNOPSIS\n"
+"       uniq [OPTION]... [INPUT [OUTPUT]]\n"
+"\n"
+"DESCRIPTION\n"
+"       Filter  adjacent  matching lines from INPUT (or standard\n"
+"       input), writing to OUTPUT (or standard output).\n"
+"\n"
+"       With no options, matching lines are merged to the  first\n"
+"       occurrence.\n"
+"..."
+msgstr ""
+"UNIQ(1)                  User Commands                  UNIQ(1)\n"
+"\n"
+"NAME\n"
+"       uniq - report or omit repeated lines\n"
+"\n"
+"SYNOPSIS\n"
+"       uniq [OPTION]... [INPUT [OUTPUT]]\n"
+"\n"
+"DESCRIPTION\n"
+"       Filter  adjacent  matching lines from INPUT (or standard\n"
+"       input), writing to OUTPUT (or standard output).\n"
+"\n"
+"       With no options, matching lines are merged to the  first\n"
+"       occurrence.\n"
+"..."
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1412
+msgid ""
+"Because this type of documentation is accessed via the `man` command, you'll "
+"hear it referred to as a \"man page\", as in \"check the man page for more "
+"details\". The format of man pages is often terse, think of them more as a "
+"quick overview of a command than a full tutorial. They're often highly "
+"technical, but you can usually skip most of the content and just look for "
+"the details of the option or argument you're using."
+msgstr ""
+"由于这类文档是通过 `man` 命令访问的，您会听到它被称为“man 手册页”（man "
+"page），例如“查看 man 手册页了解更多详情”。man 手册页的格式通常很简洁，可以将"
+"其视为命令的快速概览，而不是完整的教程。它们通常非常技术化，但您通常可以跳过"
+"大部分内容，只查找您正在使用的选项或参数的详细信息。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1414
+msgid ""
+"The `uniq` man page is a typical example in that it starts with a brief one-"
+"line description of the command, moves on to a synopsis of how to use it, "
+"then has a detailed description of each option or parameter. But whilst man "
+"pages are invaluable, they can also be impenetrable. They're best used when "
+"you need a reminder of a particular switch or parameter, rather than as a "
+"general resource for learning how to use the command line. Nevertheless, the "
+"first line of the *DESCRIPTION* section for `man uniq` does answer the "
+"question as to why duplicate lines haven't been removed: it only works on "
+"*adjacent* matching lines."
+msgstr ""
+"`uniq` 的 man 手册页就是一个典型例子：它以一行简短的命令描述开头，接着是如何"
+"使用的概要，然后详细描述每个选项或参数。但尽管 man 手册页非常宝贵，它们也可能"
+"晦涩难懂。最好在您需要回忆某个特定开关或参数时使用它们，而不是把它们当作学习"
+"如何使用命令行的通用资源。尽管如此，`man uniq` 的 *DESCRIPTION*（描述）部分第"
+"一行确实回答了为什么重复行没有被删除的问题：它只对*相邻*的匹配行有效。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1416
+msgid ""
+"The question, then, is how to rearrange the lines in our file so that "
+"duplicate entries are on adjacent lines. If we were to **sort** the contents "
+"of the file alphabetically, that would do the trick. Unix offers a `sort` "
+"command to do exactly that. A quick check of `man sort` shows that we can "
+"pass a file name directly to the command, so let's see what it does to our "
+"file:"
+msgstr ""
+"那么问题来了，如何重新排列文件中的行，使重复项位于相邻行？如果我们按字母顺序"
+"对文件内容进行**排序**，就能达到目的。Unix 提供了一个 `sort` 命令正是用来做这"
+"件事的。快速查看 `man sort` 可以看到，我们可以直接将文件名传递给该命令，那就"
+"看看它会对我们的文件做什么："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"I've appended a line!\n"
+"This is a second test\n"
+"This is a second test\n"
+"This is a test\n"
+"This is a test\n"
+"This is a third test\n"
+"This is a third test"
+msgstr ""
+"I've appended a line!\n"
+"This is a second test\n"
+"This is a second test\n"
+"This is a test\n"
+"This is a test\n"
+"This is a third test\n"
+"This is a third test"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1434
+msgid ""
+"The lines have been reordered, and it's now suitable for piping straight "
+"into `uniq`. We can finally complete our task of counting the unique lines "
+"in the file:"
+msgstr ""
+"各行已经重新排序，现在适合直接通过管道传给 `uniq`。我们终于可以完成统计文件中"
+"不重复行数的任务了："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "4"
+msgstr "4"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1446
+msgid ""
+"As you can see, the ability to pipe data from one command to another, "
+"building up long chains to manipulate your data, is a powerful tool, as well "
+"as reducing the need for temporary files, and saving you a *lot* of typing. "
+"For this reason you'll see it used quite often in command lines. A long "
+"chain of commands might look intimidating at first, but remember that you "
+"can break even the longest chain down into individual commands (and look at "
+"their man pages) to get a better understanding of what it's doing."
+msgstr ""
+"如您所见，将数据从一条命令通过管道传给另一条命令、构建起长长的命令链来操作数"
+"据，是一种强大的工具，它还能减少对临时文件的需求，并为您节省*大量*输入。因"
+"此，您会看到它在命令行中相当常用。一长串命令乍看之下可能令人生畏，但请记住，"
+"即使是最长的命令链也可以拆分成单条命令（并查看它们的 man 手册页），以便更好地"
+"理解它在做什么。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1448
+msgid "Many manuals"
+msgstr "更多手册"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1451
+msgid ""
+"Most Linux command line tools include a man page. Try taking a brief look at "
+"the pages for some of the commands you've already encountered: `man ls`, "
+"`man cp`, `man rmdir` and so on. There's even a man page for the man program "
+"itself, which is accessed using `man man`, of course."
+msgstr ""
+"大多数 Linux 命令行工具都包含 man 手册页。试着简要看一下您已经遇到过的某些命"
+"令的手册页：`man ls`、`man cp`、`man rmdir` 等等。甚至 man 程序本身也有 man "
+"手册页，当然，是用 `man man` 访问的。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1456
+msgid "The command line and the superuser"
+msgstr "命令行与超级用户"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1458
+msgid ""
+"One good reason for learning some command line basics is that instructions "
+"online will often favor the use of shell commands over a graphical "
+"interface. Where those instructions require changes to your machine that go "
+"beyond modifying a few files in your home directory, you'll inevitably be "
+"faced with commands that need to be run as the machine's administrator (or "
+"**superuser** in Unix parlance). Before you start running arbitrary commands "
+"that you find in some dark corner of the internet, it's worth understanding "
+"the implications of running as an administrator, and how to spot those "
+"instructions that require it, so you can better gauge whether they're safe "
+"to run or not."
+msgstr ""
+"学习一些命令行基础的一个很好的理由是，网上的说明往往更倾向于使用 shell 命令而"
+"不是图形界面。当这些说明要求对您的机器所做的更改超出修改主目录中几个文件的范"
+"围时，您不可避免地会遇到需要以机器管理员（在 Unix 行话中称为**超级用户**）身"
+"份运行的命令。在您开始运行从互联网某个阴暗角落找到的任意命令之前，值得了解以"
+"管理员身份运行的后果，以及如何识别那些需要管理员权限的说明，以便更好地判断它"
+"们是否安全可运行。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1460
+msgid "The old-school approach"
+msgstr "老派做法"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1462
+msgid ""
+"The superuser is, as the name suggests, a user with super powers. In older "
+"systems, it was a real user, with a real username (almost always **root**) "
+"that you could log in as if you had the password. As for those super powers: "
+"*root* can modify or delete any file in any directory on the system, "
+"regardless of who owns them; *root* can rewrite firewall rules or start "
+"network services that could potentially open the machine up to an attack; "
+"*root* can shut down the machine even if other people are still using it. In "
+"short, *root* can do just about *anything*, skipping easily round the "
+"safeguards that are usually put in place to stop users from overstepping "
+"their bounds."
+msgstr ""
+"顾名思义，超级用户就是拥有超级权限的用户。在较旧的系统中，它是一个真实的用"
+"户，拥有真实的用户名（几乎总是 **root**），只要您知道密码就可以登录。至于那些"
+"超级权限：*root* 可以修改或删除系统上任何目录中的任何文件，无论这些文件属于"
+"谁；*root* 可以重写防火墙规则，或启动可能使机器面临攻击风险的网络服务；即使其"
+"他人仍在使用，*root* 也可以关闭机器。简而言之，*root* 几乎可以做*任何事*，能"
+"轻而易举地绕过通常用来防止用户越界的安全保障。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1464
+msgid ""
+"Of course a person logged in as *root* is just as capable of making mistakes "
+"as anyone else. The annals of computing history are filled with tales of a "
+"mistyped command deleting the entire file system or killing a vital server. "
+"Then there's the possibility of a malicious attack: if a user is logged in "
+"as *root* and leaves their desk then it's not too tricky for a disgruntled "
+"colleague to hop on their machine and wreak havoc. Despite that, human "
+"nature being what it is, many administrators over the years have been guilty "
+"of using *root* as their main, or only, account."
+msgstr ""
+"当然，以 *root* 身份登录的人和其他任何人一样也会犯错。计算历史的编年史中充满"
+"了输错命令而导致整个文件系统被删除或杀死关键服务器的故事。此外还存在恶意攻击"
+"的可能性：如果用户以 *root* 身份登录后离开座位，心怀不满的同事想趁机上机捣乱"
+"并不太难。尽管如此，人性就是如此，多年来许多管理员都曾因将 *root* 用作主要甚"
+"至唯一账户而犯错。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1466
+msgid "Don't use the root account"
+msgstr "不要使用 root 账户"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1469
+msgid ""
+"If anyone asks you to enable the *root* account, or log in as *root*, be "
+"very suspicious of their intentions."
+msgstr ""
+"如果有人要求您启用 *root* 账户，或以 *root* 身份登录，请非常怀疑他们的意图。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1473
+msgid "A security improvement"
+msgstr "一项安全性改进"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1475
+msgid ""
+"In an effort to reduce these problems, many Linux distributions started to "
+"encourage the use of the `su` command. This is variously described as being "
+"short for '**s**uper**u**ser' or '**s**witch **u**ser', and allows you to "
+"change to another user on the machine without having to log out and in "
+"again. When used with no arguments, it assumes you want to change to the "
+"*root* user (hence the first interpretation of the name), but you can pass a "
+"username to it in order to switch to a specific user account (the second "
+"interpretation). By encouraging use of `su`, the aim was to persuade "
+"administrators to spend most of their time using a normal account, only "
+"switch to the superuser account when they needed to, and then use the `exit` "
+"command (or {kbd}`Ctrl-D` shortcut) as soon as possible to return to their "
+"user-level account."
+msgstr ""
+"为了减少这些问题，许多 Linux 发行版开始鼓励使用 `su` 命令。它的名称被解释为 "
+"'**s**uper**u**ser'（超级用户）或 '**s**witch **u**ser'（切换用户）的缩写，允"
+"许您切换到机器上的另一个用户，而无需注销并重新登录。不带参数使用时，它假定您"
+"想切换到 *root* 用户（因此有了名称的第一种解释），但您可以向它传递用户名，以"
+"便切换到特定的用户账户（第二种解释）。通过鼓励使用 `su`，目的是说服管理员将大"
+"部分时间用于普通账户，只在需要时才切换到超级用户账户，然后尽快使用 `exit` 命"
+"令（或 {kbd}`Ctrl-D` 快捷键）回到用户级账户。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1477
+msgid ""
+"By minimizing the amount of time spent logged in as *root*, the use of `su` "
+"reduces the window of opportunity in which to make a catastrophic mistake. "
+"Despite that, human nature being what it is, many administrators have been "
+"guilty of leaving long-running terminals open in which they've used `su` to "
+"switch to the *root* account. In that respect, `su` was only a small step "
+"forward for security."
+msgstr ""
+"通过尽量减少以 *root* 身份登录的时间，使用 `su` 缩小了犯下灾难性错误的时机窗"
+"口。尽管如此，人性就是如此，许多管理员都曾因长期保持打开的终端而犯错，他们在"
+"其中使用 `su` 切换到了 *root* 账户。在这方面，`su` 对安全性的提升只是很小的一"
+"步。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1479
+msgid "Don't use `su`"
+msgstr "不要使用 `su`"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1482
+msgid ""
+"If anyone asks you to use `su`, be wary. If you're using Ubuntu, the *root* "
+"account is disabled by default, so `su` with no parameters won't work. But "
+"it's still not worth taking the risk, in case the account has been enabled "
+"without you realizing. If you are asked to use `su` with a username then (if "
+"you have the password) you will have access to all the files of that user, "
+"and could accidentally delete or modify them."
+msgstr ""
+"如果有人要求您使用 `su`，请保持警惕。如果您使用的是 Ubuntu，*root* 账户默认是"
+"禁用的，因此不带参数的 `su` 不会起作用。但即便如此，也不值得冒险，以防该账户"
+"已在您不知情的情况下被启用。如果被要求使用带用户名的 `su`，那么（如果您知道密"
+"码）您将有权访问该用户的所有文件，可能会意外删除或修改它们。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1486
+msgid "The modern solution"
+msgstr "现代解决方案"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1488
+msgid ""
+"When using `su`, your entire terminal session is switched to the other user. "
+"Commands that don't need *root* access, something as mundane as `pwd` or "
+"`ls`, would be run under the auspices of the superuser, increasing the risk "
+"of a bug in the program causing major problems. Worse still, if you lose "
+"track of which user you're currently operating as, you might issue a command "
+"that is fairly benign when run as a user, but which could destroy the entire "
+"system if run as *root*."
+msgstr ""
+"使用 `su` 时，您的整个终端会话都会切换到另一个用户。不需要 *root* 权限的命"
+"令，例如 `pwd` 或 `ls` 这样普通的命令，也会在超级用户的名义下运行，增加了程序"
+"中的错误导致重大问题的风险。更糟的是，如果您搞不清当前是以哪个用户身份操作，"
+"您可能会发出某条命令——以普通用户身份运行时相当无害，但以 *root* 身份运行却可"
+"能摧毁整个系统。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1490
+msgid ""
+"Better to disable the *root* account entirely and then, instead of allowing "
+"long-lived terminal sessions with dangerous powers, require the user to "
+"specifically request superuser rights on a per-command basis. The key to "
+"this approach is a command called `sudo` (as in \"**s**witch **u**ser and "
+"**do** this command\")."
+msgstr ""
+"更好的做法是完全禁用 *root* 账户，然后不允许拥有危险权限的长期终端会话，而是"
+"要求用户对每条命令单独申请超级用户权限。这种方法的关键是一个叫做 `sudo` 的命"
+"令（取自 '**s**witch **u**ser and **do** this command'，即切换用户并执行此命"
+"令）。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1492
+msgid ""
+"`sudo` is used to prefix a command that has to be run with superuser "
+"privileges. A configuration file is used to define which users can use "
+"`sudo`, and which commands they can run. When running a command like this, "
+"the user is prompted for *their own* password, which is then cached for a "
+"period of time (defaulting to 15 minutes), so if they need to run multiple "
+"superuser-level commands they don't keep getting continually asked to type "
+"it in."
+msgstr ""
+"`sudo` 用于为必须以超级用户权限运行的命令添加前缀。通过配置文件定义哪些用户可"
+"以使用 `sudo`，以及他们可以运行哪些命令。运行此类命令时，系统会提示用户输入*"
+"自己的*密码，然后该密码会被缓存一段时间（默认为 15 分钟），这样如果他们需要运"
+"行多条超级用户级命令，就不会持续被要求输入密码。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1494
+msgid ""
+"On a Ubuntu system, the first user created when the system is installed is "
+"considered to be the superuser. When adding a new user, there is an option "
+"to create them as an administrator, in which case they will also be able to "
+"run superuser commands with `sudo`."
+msgstr ""
+"在 Ubuntu 系统上，安装系统时创建的第一个用户被视为超级用户。添加新用户时，有"
+"一个选项可以将其创建为管理员，在这种情况下，他们也能使用 `sudo` 运行超级用户"
+"命令。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1496
+msgid "Accessing sensitive files"
+msgstr "访问敏感文件"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1498
+msgid ""
+"Assuming you're on a Linux system that uses `sudo`, and your account is "
+"configured as an administrator, try the following to see what happens when "
+"you try to access a file that is considered sensitive (it contains encrypted "
+"passwords):"
+msgstr ""
+"假设您使用的 Linux 系统启用了 `sudo`，并且您的账户已配置为管理员，请尝试以下"
+"操作，看看当您试图访问一个被认为是敏感的文件（其中包含加密密码）时会发生什"
+"么："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "cat: /etc/shadow: Permission denied"
+msgstr "cat: /etc/shadow: Permission denied"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"[sudo] password for user:\n"
+"..."
+msgstr ""
+"[sudo] password for user:\n"
+"..."
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1520
+msgid ""
+"Enter your password when prompted. Don't worry if you can't see any "
+"characters: your password is hidden for security purposes."
+msgstr ""
+"出现提示时输入您的密码。如果看不到任何字符，请不要担心：出于安全考虑，您的密"
+"码是隐藏的。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1522
+msgid ""
+"You should see the content of the `/etc/shadow` file. Now clear the terminal "
+"by running the `reset` command, and run `sudo cat /etc/shadow` again. This "
+"time, the file will be displayed without prompting you for a password, as "
+"it's still in the cache."
+msgstr ""
+"您应该会看到 `/etc/shadow` 文件的内容。现在通过运行 `reset` 命令清空终端，然"
+"后再次运行 `sudo cat /etc/shadow`。这一次，文件会直接显示而不会提示您输入密"
+"码，因为它仍在缓存中。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1525
+msgid "Be careful with sudo"
+msgstr "谨慎使用 sudo"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1528
+msgid ""
+"If you are instructed to run a command with `sudo`, make sure you understand "
+"what the command is doing before you continue. Running with `sudo` gives "
+"that command all the same powers as a superuser."
+msgstr ""
+"如果收到使用 `sudo` 运行某条命令的指示，请务必在继续之前弄清楚该命令在做什"
+"么。使用 `sudo` 运行会让该命令拥有与超级用户相同的全部权限。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1530
+msgid ""
+"For example, a software publisher's site might ask you to download a file "
+"and change its permissions, then use `sudo` to run it. Unless you know "
+"exactly what the file is doing, you're opening up a hole through which "
+"malware could potentially be installed onto your system."
+msgstr ""
+"例如，某软件发布商的网站可能会要求您下载一个文件、更改其权限，然后使用 "
+"`sudo` 运行它。除非您确切知道该文件在做什么，否则您就是在打开一个可能让恶意软"
+"件安装到您系统上的漏洞。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1532
+msgid ""
+"`sudo` may only run one command at a time, but that command could itself run "
+"many others. Treat any new use of `sudo` as being just as dangerous as "
+"logging in as *root*."
+msgstr ""
+"`sudo` 一次可能只运行一条命令，但那条命令本身可能运行许多其他命令。请把任何"
+"对 `sudo` 的新用法都视为与以 *root* 身份登录同样危险。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1536
+msgid "Installing software"
+msgstr "安装软件"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1538
+msgid ""
+"On Ubuntu, you often use `sudo` to install new software onto your system "
+"using the `apt` or `apt-get` commands. If the instructions require you to "
+"first add a new software repository to your system, using the `apt-add-"
+"repository` command, by editing files in `/etc/apt`, or by using a Personal "
+"Package Archive (PPA), you should be careful as these sources are not "
+"curated by Canonical. But often the instructions just require you to install "
+"software from the standard repositories, which should be safe."
+msgstr ""
+"在 Ubuntu 上，您经常使用 `sudo` 配合 `apt` 或 `apt-get` 命令来在系统上安装新"
+"软件。如果说明要求您先向系统添加新的软件源，例如使用 `apt-add-repository` 命"
+"令、编辑 `/etc/apt` 中的文件，或使用个人软件包档案（PPA），请务必小心，因为这"
+"些来源并不由 Canonical 审核。但通常说明只要求您从标准软件源安装软件，这应该是"
+"安全的。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1541
+msgid "Installing new software"
+msgstr "安装新软件"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1544
+msgid ""
+"There are lots of different ways to install software on Linux systems. "
+"Installing directly from your distro's official software repositories is the "
+"safest option, but sometimes the application or version you want simply "
+"isn't available that way. When installing via any other mechanism, make sure "
+"you're getting the files from an official source for the project in question."
+msgstr ""
+"在 Linux 系统上安装软件有很多不同的方式。直接从发行版的官方软件源安装是最安全"
+"的选择，但有时您想要的应用程序或版本根本无法通过这种方式获得。通过任何其他机"
+"制安装时，请确保您是从相关项目的官方来源获取文件。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1546
+msgid ""
+"Indications that files are coming from outside the distribution's "
+"repositories include (but are not limited to) the use of any of the "
+"following commands: `curl`, `wget`, `pip`, `npm`, `make`, or any "
+"instructions that tell you to change a file's permissions to make it "
+"executable."
+msgstr ""
+"文件来自发行版软件源之外的迹象包括（但不限于）使用以下任何命令：`curl`、"
+"`wget`、`pip`、`npm`、`make`，或任何告诉您更改文件权限使其可执行的说明。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1548
+msgid ""
+"Ubuntu also uses \"snaps\", a new package format which offers some security "
+"improvements by more closely confining programs to stop them accessing parts "
+"of the system they don't need to. But some options can reduce the security "
+"level so, if you're asked to run `snap install` with any parameters other "
+"than the name of the snap, it's worth checking exactly what the command is "
+"trying to do."
+msgstr ""
+"Ubuntu 还使用“snap”，这是一种新的软件包格式，通过更严格地限制程序，阻止它们访"
+"问系统上不需要的部分，从而提供了一些安全性改进。但有些选项会降低安全级别，因"
+"此，如果被要求运行带有 snap 名称以外任何参数的 `snap install`，值得检查一下该"
+"命令究竟想做什么。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1552
+msgid ""
+"Let's install a new command line program from the standard Ubuntu "
+"repositories to illustrate this use of `sudo`:"
+msgstr ""
+"让我们从标准 Ubuntu 软件源安装一个新的命令行程序，以演示 `sudo` 的这种用法："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1562
+msgid ""
+"Once you've provided your password, the `apt` program will print out quite a "
+"few lines of text to tell you what it's doing. The `tree` program is only "
+"small, so it shouldn't take more than a minute or two to download and "
+"install for most users. Once you are returned to the normal command line "
+"prompt, the program is installed and ready to use. Let's run it to get a "
+"better overview of what our collection of files and folders looks like:"
+msgstr ""
+"输入密码后，`apt` 程序会打印出不少行文字，告诉您它正在做什么。`tree` 程序很"
+"小，对大多数用户来说下载和安装应该不会超过一两分钟。一旦回到正常的命令行提示"
+"符，程序就已安装并可以使用。让我们运行它，更好地概览我们的文件和文件夹集合是"
+"什么样子："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+".\n"
+"├── another\n"
+"├── combined.txt\n"
+"├── dir1\n"
+"├── dir2\n"
+"│   ├── dir3\n"
+"│   ├── test_1.txt\n"
+"│   ├── test_2.txt\n"
+"│   └── test_3.txt\n"
+"├── dir4\n"
+"│   └── dir5\n"
+"│       └── dir6\n"
+"├── folder\n"
+"└── output.txt\n"
+"\n"
+"9 directories, 5 files"
+msgstr ""
+".\n"
+"├── another\n"
+"├── combined.txt\n"
+"├── dir1\n"
+"├── dir2\n"
+"│   ├── dir3\n"
+"│   ├── test_1.txt\n"
+"│   ├── test_2.txt\n"
+"│   └── test_3.txt\n"
+"├── dir4\n"
+"│   └── dir5\n"
+"│       └── dir6\n"
+"├── folder\n"
+"└── output.txt\n"
+"\n"
+"9 directories, 5 files"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1596
+msgid ""
+"Going back to the command that actually installed the new program (`sudo apt "
+"install tree`), it looks slightly different to those you've see so far. In "
+"practice, it works like this:"
+msgstr ""
+"回到实际安装新程序的那条命令（`sudo apt install tree`），它看起来与您目前见过"
+"的略有不同。在实践中，它的工作原理是这样的："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1598
+msgid ""
+"The `sudo` command, when used without any options, will assume that the "
+"first parameter is a command for it to run with superuser privileges. Any "
+"other parameters will be passed directly to the new command."
+msgstr ""
+"`sudo` 命令在不带任何选项使用时，会假定第一个参数是要以超级用户权限运行的命"
+"令。任何其他参数都会直接传递给新命令。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1600
+msgid ""
+"`sudo`'s switches all start with one or two hyphens and must immediately "
+"follow the `sudo` command, so there can be no confusion about whether the "
+"second parameter on the line is a command or an option."
+msgstr ""
+"`sudo` 的所有开关都以一个或两个连字符开头，并且必须紧跟 `sudo` 命令，因此不会"
+"对行中第二个参数是命令还是选项产生混淆。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1602
+msgid "The command in this case is `apt`."
+msgstr "在本例中，命令是 `apt`。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1604
+msgid ""
+"Unlike the other commands we've seen, this isn't working directly with "
+"files. Instead, it expects its first parameter to be an instruction to "
+"perform (`install`), with the rest of the parameters varying based on the "
+"instruction."
+msgstr ""
+"与我们见过的其他命令不同，它不直接操作文件。相反，它期望第一个参数是要执行的"
+"指令（`install`），其余参数则根据该指令而变化。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1606
+msgid ""
+"In this case, the `install` command tells `apt` that the remainder of the "
+"command line consists of one or more package names to install from the "
+"system's software repositories."
+msgstr ""
+"在本例中，`install` 指令告诉 `apt`，命令行的其余部分由一个或多个要从系统软件"
+"源安装的软件包名称组成。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1608
+msgid ""
+"Usually, this adds new software to the machine, but packages could be any "
+"collection of files that need to be installed to particular locations, such "
+"as fonts or desktop images."
+msgstr ""
+"通常，这会向机器添加新软件，但软件包可以是任何需要安装到特定位置的文件集合，"
+"例如字体或桌面图像。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1611
+msgid ""
+"You can put `sudo` in front of any command to run it as a superuser, but "
+"there's rarely any need to. Even system configuration files can often be "
+"viewed (with `cat` or `less`) as a normal user, and only require *root* "
+"privileges if you need to edit them."
+msgstr ""
+"您可以在任何命令前加上 `sudo` 以超级用户身份运行它，但很少有此必要。即使是系"
+"统配置文件，通常也可以以普通用户身份查看（使用 `cat` 或 `less`），只有在需要"
+"编辑它们时才需要 *root* 权限。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1614
+msgid "Beware of `sudo su`"
+msgstr "当心 `sudo su`"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1617
+msgid ""
+"One trick with `sudo` is to use it to run the `su` command. This will give "
+"you a *root* shell even if the *root* account is disabled. It can be useful "
+"when you need to run a series of commands as the superuser, to avoid having "
+"to prefix them all with `sudo`, but it opens you up to exactly the same kind "
+"of problems that were described for `su` above."
+msgstr ""
+"`sudo` 的一个技巧是用它来运行 `su` 命令。即使 *root* 账户已被禁用，这也会给您"
+"一个 *root* shell。当您需要以超级用户身份运行一系列命令时，这很有用，可以避免"
+"为所有命令都加上 `sudo` 前缀，但它会让您面临与上文所述 `su` 完全相同的问题。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1619
+msgid ""
+"If you follow any instructions that tell you to run `sudo su`, be aware that "
+"every command after that will be running as the *root* user."
+msgstr ""
+"如果您遵循任何告诉您运行 `sudo su` 的说明，请注意其后的每条命令都将以 *root* "
+"用户身份运行。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1623
+msgid ""
+"In this section you've learnt about the dangers of the *root* account, and "
+"how modern Linux systems like Ubuntu try to reduce the risk of danger by "
+"using `sudo`. But *any* use of superuser powers should be considered "
+"carefully. When following instructions that you find online, you should now "
+"be in a better position to spot those commands that might require greater "
+"scrutiny."
+msgstr ""
+"在本节中，您了解了 *root* 账户的危险，以及像 Ubuntu 这样的现代 Linux 系统如何"
+"通过使用 `sudo` 来降低风险。但对超级用户权限的*任何*使用都应慎重考虑。在遵循"
+"网上找到的说明时，您现在应该能更好地识别出那些可能需要更仔细审查的命令。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1626
+msgid "Hidden files"
+msgstr "隐藏文件"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1628
+msgid ""
+"**Hidden files** (and folders) are commonly used on Linux systems to store "
+"settings and configuration data, and are typically hidden simply so that "
+"they don't clutter the view of your own files. There's nothing special about "
+"a hidden file or folder, other than it's name: simply starting a name with a "
+"dot (`.`) is enough to make it disappear."
+msgstr ""
+"**隐藏文件**（和文件夹）在 Linux 系统中通常用于存储设置和配置数据，之所以被隐"
+"藏，通常只是为了不让它们弄乱您自己文件的视图。隐藏文件或文件夹除了名称之外并"
+"没有什么特别之处：只需让名称以点（`.`）开头，就足以让它消失。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid "another  dir1  dir2  dir4  folder  output.txt"
+msgstr "another  dir1  dir2  dir4  folder  output.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1663
+msgid ""
+"You can still work with the hidden file by making sure you include the dot "
+"when you specify its file name:"
+msgstr "您仍然可以处理隐藏文件，只要在指定其文件名时确保包含那个点："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+"This is a test\n"
+"..."
+msgstr ""
+"This is a test\n"
+"..."
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1700
+msgid ""
+"If you run `ls`, you'll see that the `.hidden` directory is, as you might "
+"expect, hidden. You can still list its contents using `ls .hidden`, but as "
+"it only contains a single file which is, itself, hidden you won't get much "
+"output. But you can use the `-a` (show **a**ll) switch to `ls` to make it "
+"show everything in a directory, including the hidden files and folders:"
+msgstr ""
+"如果您运行 `ls`，会看到 `.hidden` 目录正如您所料被隐藏了。您仍然可以使用 "
+"`ls .hidden` 列出其内容，但由于它只包含一个本身也被隐藏的文件，您不会得到太多"
+"输出。不过，您可以使用 `ls` 的 `-a`（显示**全部**）开关，让它显示目录中的所有"
+"内容，包括隐藏的文件和文件夹："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ".  ..  another  dir1  dir2  dir4  folder  .hidden  output.txt"
+msgstr ".  ..  another  dir1  dir2  dir4  folder  .hidden  output.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ".  ..  .combined.txt"
+msgstr ".  ..  .combined.txt"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1737
+msgid ""
+"Notice that the shortcuts we used earlier, `.` and `..`, also appear as "
+"though they're real directories."
+msgstr ""
+"请注意，我们之前使用的快捷方式 `.` 和 `..` 也出现了，就好像它们是真实目录一"
+"样。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1739
+msgid ""
+"As for our recently installed `tree` command, that works in a similar way "
+"(except without an appearance by `.` and `..`):"
+msgstr ""
+"至于我们最近安装的 `tree` 命令，它的工作方式类似（只是不会出现 `.` 和 "
+"`..`）："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+".\n"
+"├── another\n"
+"├── dir1\n"
+"├── dir2\n"
+"│   ├── dir3\n"
+"│   ├── test_1.txt\n"
+"│   ├── test_2.txt\n"
+"│   └── test_3.txt\n"
+"├── dir4\n"
+"│   └── dir5\n"
+"│       └── dir6\n"
+"├── folder\n"
+"└── output.txt\n"
+"\n"
+"9 directories, 4 files"
+msgstr ""
+".\n"
+"├── another\n"
+"├── dir1\n"
+"├── dir2\n"
+"│   ├── dir3\n"
+"│   ├── test_1.txt\n"
+"│   ├── test_2.txt\n"
+"│   └── test_3.txt\n"
+"├── dir4\n"
+"│   └── dir5\n"
+"│       └── dir6\n"
+"├── folder\n"
+"└── output.txt\n"
+"\n"
+"9 directories, 4 files"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:-1
+msgid ""
+".\n"
+"...\n"
+"├── .hidden\n"
+"│   └── .combined.txt\n"
+"└── output.txt\n"
+"\n"
+"10 directories, 5 files"
+msgstr ""
+".\n"
+"...\n"
+"├── .hidden\n"
+"│   └── .combined.txt\n"
+"└── output.txt\n"
+"\n"
+"10 directories, 5 files"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1780
+msgid ""
+"Switch back to your home directory (`cd`) and try running `ls` without and "
+"then with the `-a` switch. Pipe the output through `wc -l` to give you a "
+"clearer idea of how many hidden files and folders have been right under your "
+"nose all this time. These files typically store your personal configuration, "
+"and this is how Unix systems have always offered the capability to have "
+"system-level settings (usually in `/etc`) that can be overridden by "
+"individual users (courtesy of hidden files in their home directory)."
+msgstr ""
+"切换回您的主目录（`cd`），尝试先不带 `-a` 开关、再带 `-a` 开关运行 `ls`。将输"
+"出通过管道传给 `wc -l`，让您更清楚地了解一直以来就在您鼻子底下有多少隐藏文件"
+"和文件夹。这些文件通常存储您的个人配置，这就是 Unix 系统一直以来的方式：提供"
+"系统级设置（通常在 `/etc` 中），并允许被各个用户覆盖（借助其主目录中的隐藏文"
+"件）。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1782
+msgid ""
+"You shouldn't usually need to deal with hidden files, but occasionally "
+"instructions might require you to `cd` into `.config`, or edit some  file "
+"whose name starts with a dot. At least now you'll understand what's "
+"happening, even when you can't easily see the file in your graphical tools."
+msgstr ""
+"通常您应该不需要处理隐藏文件，但偶尔说明可能会要求您 `cd` 进入 `.config`，或"
+"编辑某个名称以点开头的文件。至少现在，即使您无法在图形工具中轻松看到该文件，"
+"您也会明白发生了什么。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1785
+msgid "Cleaning up"
+msgstr "清理"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1787
+msgid ""
+"We've reached the end of this tutorial, and you should be back in your home "
+"directory now. Use `pwd` to check, and `cd` to go there if you're not. It's "
+"only polite to leave your computer in the same state that we found it in, so "
+"as a final step, let's remove the experimental area that we were using "
+"earlier, then double-check that it's actually gone:"
+msgstr ""
+"我们已经到了本教程的结尾，您现在应该回到主目录了。使用 `pwd` 检查，如果不在那"
+"里，就用 `cd` 前往。把计算机保持在和最初一样的状态才礼貌，因此作为最后一步，"
+"让我们删除之前使用的实验区域，然后再次确认它确实已被删除："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1804
+msgid ""
+"As a last step, let's close the terminal. You can just close the window, but "
+"it's better practice to log out of the shell. You can either use the `exit` "
+"command, or the {kbd}`Ctrl-D` keyboard shortcut."
+msgstr ""
+"最后一步，让我们关闭终端。您可以直接关闭窗口，但更好的做法是注销 shell。您可"
+"以使用 `exit` 命令，或 {kbd}`Ctrl-D` 快捷键。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1806
+msgid ""
+"If you plan to use the terminal a lot, memorizing {kbd}`Ctrl-Alt-T` to "
+"launch the terminal and {kbd}`Ctrl-D` to close it will soon make it feel "
+"like a handy assistant that you can call on instantly, and dismiss just as "
+"easily."
+msgstr ""
+"如果您打算经常使用终端，记住用 {kbd}`Ctrl-Alt-T` 启动终端、用 {kbd}`Ctrl-D` "
+"关闭终端，很快它就会像是一个得力的助手，您可以随时召唤，也能同样轻松地让它退"
+"下。"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1809
+msgid "Further reading"
+msgstr "延伸阅读"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1811
+msgid ""
+"There are many online tutorials and commercially published books about the "
+"command line, but if you do want to go deeper into the subject, a good "
+"starting point might be the following book:"
+msgstr ""
+"关于命令行有许多在线教程和商业出版的书籍，但如果您确实想深入了解这个主题，以"
+"下书籍可能是一个不错的起点："
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1813
+msgid ""
+"[The Linux Command Line](http://linuxcommand.org/tlcl.php) by William Shotts"
+msgstr "[Linux 命令行](http://linuxcommand.org/tlcl.php)，作者 William Shotts"
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1815
+msgid ""
+"This book has been released under a Creative Commons license, and is "
+"available to download free of charge as a PDF file, making it ideal for the "
+"beginner who isn't sure just how much they want to commit to the command "
+"line. It's also available as a printed volume, should you find yourself "
+"caught by the command line bug and wanting a paper reference."
+msgstr ""
+"本书以 Creative Commons 许可协议发布，可免费下载 PDF 文件，非常适合还不确定自"
+"己愿意在命令行上投入多少精力的初学者。它也有纸质版，如果您发现自己迷上了命令"
+"行，想要一本纸质参考书的话。"
