@@ -109,6 +109,10 @@ msgid ""
 "system tutorial and the installation tutorial.\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"The docs/reuse/boot-ubuntu-from-usb.txt file is reused between the live "
+"system tutorial and the installation tutorial.\n"
+"-->\n"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:2
 msgid "Download an Ubuntu image"
@@ -128,11 +132,11 @@ msgstr ""
 #: ../../../reuse/boot-ubuntu-from-usb.txt:6
 msgid ""
 "![The Download Ubuntu Desktop page](/images/download-an-ubuntu-image.png)"
-msgstr ""
+msgstr "![“下载 Ubuntu Desktop”页面](/images/download-an-ubuntu-image.png)"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:6
 msgid "The Download Ubuntu Desktop page"
-msgstr ""
+msgstr "“下载 Ubuntu Desktop”页面"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:9
 msgid "Create a bootable USB stick"
@@ -144,20 +148,22 @@ msgid ""
 "media. This is not the same as copying the downloaded image file: you have "
 "to use special software."
 msgstr ""
+"将下载的 Ubuntu 镜像写入 U 盘以创建安装介质。这与直接复制下载的镜像文件不同："
+"您必须使用专用软件。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:14
 msgid "This will erase your USB stick. Back up your files first."
-msgstr ""
+msgstr "此操作将清空您的 U 盘。请先备份您的文件。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:17
 msgid ""
 "The application that we'll use depends on the system that you're currently "
 "using."
-msgstr ""
+msgstr "我们将使用的应用程序取决于您当前使用的系统。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:0
 msgid "On Ubuntu"
-msgstr ""
+msgstr "在 Ubuntu 上"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:25
 msgid ""
@@ -272,7 +278,7 @@ msgstr "写入完成。U 盘上会列出各个分区"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:0
 msgid "On Windows"
-msgstr ""
+msgstr "在 Windows 上"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:35
 msgid ""
@@ -281,6 +287,10 @@ msgid ""
 "tutorial, the installation tutorial and the bootable USB how-to guide.\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"The docs/reuse/usb-using-rufus.txt file is reused between the live system "
+"tutorial, the installation tutorial and the bootable USB how-to guide.\n"
+"-->\n"
 
 #: ../../../reuse/usb-using-rufus.txt:2
 msgid ""
@@ -291,12 +301,18 @@ msgid ""
 "| Author |  <oliversmith@canonical.com> |\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"Originally a Tutorial: https://discourse.ubuntu.com/t/create-a-bootable-usb-"
+"stick-with-rufus-on-windows/14020\n"
+"| Summary | How to write a USB stick with Windows. |\n"
+"| Author |  <oliversmith@canonical.com> |\n"
+"-->\n"
 
 #: ../../../reuse/usb-using-rufus.txt:8
 msgid ""
 "Download and install the latest version of Rufus from the [rufus.ie](https://"
 "rufus.ie/) website."
-msgstr ""
+msgstr "从 [rufus.ie](https://rufus.ie/) 网站下载并安装最新版本的 Rufus。"
 
 #: ../../../reuse/usb-using-rufus.txt:10
 msgid ""
@@ -305,34 +321,39 @@ msgid ""
 "Vista, install [version 2.18](https://github.com/pbatard/rufus/releases/"
 "download/v2.18/rufus-2.18.exe)."
 msgstr ""
+"如果您使用的是 Windows 7，请安装 Rufus 的 [3.22 版本](https://github.com/"
+"pbatard/rufus/releases/download/v3.22/rufus-3.22.exe)。在 Windows XP 或 "
+"Vista 上，请安装 [2.18 版本](https://github.com/pbatard/rufus/releases/"
+"download/v2.18/rufus-2.18.exe)。"
 
 #: ../../../reuse/usb-using-rufus.txt:12
 msgid "Launch Rufus. If prompted, allow online updates."
-msgstr ""
+msgstr "启动 Rufus。如果出现提示，请允许在线更新。"
 
 #: ../../../reuse/usb-using-rufus.txt:15
 msgid ""
 "Rufus presents many options in its interface. It's safe to leave most of "
 "them with their default values."
-msgstr ""
+msgstr "Rufus 的界面中提供了许多选项。大多数选项保持默认值即可。"
 
 #: ../../../reuse/usb-using-rufus.txt:18
 msgid "Insert your USB stick. It appears in the {guilabel}`Device` field."
-msgstr ""
+msgstr "插入您的 U 盘。它会显示在 {guilabel}`设备` 字段中。"
 
 #: ../../../reuse/usb-using-rufus.txt:20
 msgid ""
 "If {guilabel}`Device` shows the wrong USB device, select the correct one "
 "from the drop-down menu."
 msgstr ""
+"如果 {guilabel}`设备` 显示的是错误的 USB 设备，请从下拉菜单中选择正确的设备。"
 
 #: ../../../reuse/usb-using-rufus.txt:22
 msgid "![Selected a USB drive in Rufus](/images/rufus/rufus-detects-usb.png)"
-msgstr ""
+msgstr "![在 Rufus 中选择 U 盘](/images/rufus/rufus-detects-usb.png)"
 
 #: ../../../reuse/usb-using-rufus.txt:22
 msgid "Selected a USB drive in Rufus"
-msgstr ""
+msgstr "在 Rufus 中选择 U 盘"
 
 #: ../../../reuse/usb-using-rufus.txt:24
 msgid ""
@@ -340,20 +361,24 @@ msgid ""
 "Ubuntu image file that you've downloaded and confirm by clicking {guilabel}"
 "`Open`."
 msgstr ""
+"点击 {guilabel}`引导选择` 旁的 {guilabel}`选择`。选择您已下载的 Ubuntu 镜像文"
+"件，然后点击 {guilabel}`打开` 确认。"
 
 #: ../../../reuse/usb-using-rufus.txt:26
 msgid ""
 "If the button reads {guilabel}`DOWNLOAD` instead, click the dropdown and "
 "change it to {guilabel}`SELECT` first."
 msgstr ""
+"如果按钮显示为 {guilabel}`下载`，请先点击下拉菜单并将其更改为 {guilabel}`选择"
+"`。"
 
 #: ../../../reuse/usb-using-rufus.txt:28
 msgid "![Selected the ISO file in Rufus](/images/rufus/rufus-iso-selected.png)"
-msgstr ""
+msgstr "![在 Rufus 中选择 ISO 文件](/images/rufus/rufus-iso-selected.png)"
 
 #: ../../../reuse/usb-using-rufus.txt:28
 msgid "Selected the ISO file in Rufus"
-msgstr ""
+msgstr "在 Rufus 中选择 ISO 文件"
 
 #: ../../../reuse/usb-using-rufus.txt:30
 msgid ""
@@ -362,10 +387,13 @@ msgid ""
 "that {guilabel}`Target system` is set to {guilabel}`UEFI (non CSM)`. This "
 "works on modern systems that disable legacy compatibility."
 msgstr ""
+"如果您已经尝试过 Rufus，但 U 盘无法在您的系统上启动，请将 {guilabel}`分区类型"
+"` 更改为 {guilabel}`GPT`，并确认 {guilabel}`目标系统` 设置为 {guilabel}`UEFI"
+"（非 CSM）`。这适用于禁用了传统兼容模式的现代系统。"
 
 #: ../../../reuse/usb-using-rufus.txt:32
 msgid "Click {guilabel}`START` to write the image to USB."
-msgstr ""
+msgstr "点击 {guilabel}`开始` 将镜像写入 U 盘。"
 
 #: ../../../reuse/usb-using-rufus.txt:34
 msgid ""
@@ -373,26 +401,30 @@ msgid ""
 "that the same image file can be used as the source for both a USB stick and "
 "a DVD."
 msgstr ""
+"Rufus 会提示您 Ubuntu 镜像是 *ISOHybrid 镜像*。这意味着同一个镜像文件既可作"
+"为 U 盘的源，也可作为 DVD 的源。"
 
 #: ../../../reuse/usb-using-rufus.txt:36
 msgid "Confirm the *Write in ISO Image mode* option."
-msgstr ""
+msgstr "确认 *以 ISO 镜像模式写入* 选项。"
 
 #: ../../../reuse/usb-using-rufus.txt:38
 msgid ""
 "![\"ISOHybrid image detected\" dialog](/images/rufus/rufus-isohybrid-"
 "image.png)"
 msgstr ""
+"![“检测到 ISOHybrid 镜像”对话框](/images/rufus/rufus-isohybrid-image.png)"
 
 #: ../../../reuse/usb-using-rufus.txt:38
 msgid "\"ISOHybrid image detected\" dialog"
-msgstr ""
+msgstr "“检测到 ISOHybrid 镜像”对话框"
 
 #: ../../../reuse/usb-using-rufus.txt:40
 msgid ""
 "If Rufus asks to download additional files to complete writing the image, "
 "select {guilabel}`Yes` to continue."
 msgstr ""
+"如果 Rufus 要求下载其他文件以完成镜像写入，请选择 {guilabel}`是` 继续。"
 
 #: ../../../reuse/usb-using-rufus.txt:42
 msgid ""
@@ -400,51 +432,53 @@ msgid ""
 "Double-check that you've selected the correct device and confirm by clicking "
 "{guilabel}`OK`."
 msgstr ""
+"Rufus 会警告您 USB 设备上的所有数据即将被销毁。请再次确认您选择了正确的设备，"
+"然后点击 {guilabel}`确定` 进行确认。"
 
 #: ../../../reuse/usb-using-rufus.txt:44
 msgid ""
 "![Rufus warning you about data loss](/images/rufus/rufus-data-warning.png)"
-msgstr ""
+msgstr "![Rufus 警告数据丢失](/images/rufus/rufus-data-warning.png)"
 
 #: ../../../reuse/usb-using-rufus.txt:44
 msgid "Rufus warning you about data loss"
-msgstr ""
+msgstr "Rufus 警告数据丢失"
 
 #: ../../../reuse/usb-using-rufus.txt:46
 msgid ""
 "Rufus is now writing the image to USB. This usually takes around 10 minutes."
-msgstr ""
+msgstr "Rufus 正在将镜像写入 U 盘。这通常需要约 10 分钟。"
 
 #: ../../../reuse/usb-using-rufus.txt:48
 msgid "![Rufus copying ISO files](/images/rufus/rufus-copying-iso-files.png)"
-msgstr ""
+msgstr "![Rufus 正在复制 ISO 文件](/images/rufus/rufus-copying-iso-files.png)"
 
 #: ../../../reuse/usb-using-rufus.txt:48
 msgid "Rufus copying ISO files"
-msgstr ""
+msgstr "Rufus 正在复制 ISO 文件"
 
 #: ../../../reuse/usb-using-rufus.txt:50
 msgid ""
 "When Rufus has finished writing to the USB device, the Status bar says "
 "{guilabel}`READY`."
-msgstr ""
+msgstr "当 Rufus 完成写入 USB 设备后，状态栏会显示 {guilabel}`就绪`。"
 
 #: ../../../reuse/usb-using-rufus.txt:52
 msgid "Click {guilabel}`CLOSE` to complete the write process."
-msgstr ""
+msgstr "点击 {guilabel}`关闭` 完成写入过程。"
 
 #: ../../../reuse/usb-using-rufus.txt:54
 msgid ""
 "![Rufus finished writing the ISO](/images/rufus/rufus-finished-writing.png)"
-msgstr ""
+msgstr "![Rufus 完成 ISO 写入](/images/rufus/rufus-finished-writing.png)"
 
 #: ../../../reuse/usb-using-rufus.txt:54
 msgid "Rufus finished writing the ISO"
-msgstr ""
+msgstr "Rufus 完成 ISO 写入"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:0
 msgid "On macOS"
-msgstr ""
+msgstr "在 macOS 上"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:45
 msgid ""
@@ -454,6 +488,11 @@ msgid ""
 "to guide.\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"The docs/reuse/usb-using-balena-etcher-on-macos.txt file is reused between "
+"the live system tutorial, the installation tutorial and the bootable USB how-"
+"to guide.\n"
+"-->\n"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:2
 msgid ""
@@ -464,6 +503,12 @@ msgid ""
 "| Author | Canonical Web Team <webteam@canonical.com> |\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"Originally a Tutorial: https://discourse.ubuntu.com/t/create-a-bootable-usb-"
+"stick-on-macos/14016\n"
+"| Summary | How to write a USB stick with macOS. |\n"
+"| Author | Canonical Web Team <webteam@canonical.com> |\n"
+"-->\n"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:8
 msgid ""
@@ -499,6 +544,37 @@ msgid ""
 "Write the Ubuntu image to the USB stick:\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"This part no longer applies because the Scheme option no longer exists in "
+"recent macOS (since 2020).\n"
+"\n"
+"To ensure compatibility with Apple hardware, reformat the USB stick with the "
+"GUID partition table. You can skip this part if you intend to use the USB "
+"stick only with PC hardware:\n"
+"\n"
+"1. Launch the *Disk Utility* app from {menuselection}`Applications -> "
+"Utilities` or from the Spotlight search.\n"
+"\n"
+"1. Insert your USB stick. It appears in the sidebar. Select it there.\n"
+"\n"
+"    You might need to enable the {menuselection}`View -> Show All Devices` "
+"option.\n"
+"\n"
+"    :::{warning}\n"
+"    Make sure to select the USB stick and **not** your internal macOS disk. "
+"Both are listed.\n"
+"    :::\n"
+"\n"
+"1. Select {guilabel}`Erase` from the toolbar.\n"
+"\n"
+"1. Set the format to *MS-DOS (FAT)* and the scheme to *GUID Partition Map*.\n"
+"\n"
+"1. Check that you've chosen the correct device and click {guilabel}`Erase`.\n"
+"\n"
+"1. Close the Disk Utility.\n"
+"\n"
+"Write the Ubuntu image to the USB stick:\n"
+"-->\n"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:34
 msgid "Insert the USB stick."
@@ -510,83 +586,89 @@ msgid ""
 "for macOS (arm64)** if you're using an Apple Silicon machine, or download "
 "**Etcher for macOS** if you're using an Intel Mac."
 msgstr ""
+"在 [balenaEtcher 网站](https://etcher.balena.io/) 上，如果您使用的是 Apple "
+"Silicon 机器，请下载 **Etcher for macOS (arm64)**；如果您使用的是 Intel Mac，"
+"请下载 **Etcher for macOS**。"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:38
 msgid "![The Download Etcher page](/images/download-etcher.png)"
-msgstr ""
+msgstr "![“下载 Etcher”页面](/images/download-etcher.png)"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:38
 msgid "The Download Etcher page"
-msgstr ""
+msgstr "“下载 Etcher”页面"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:40
 msgid "Install and open balenaEtcher."
-msgstr ""
+msgstr "安装并打开 balenaEtcher。"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:42
 msgid ""
 "Click {guilabel}`Flash from file` and select the downloaded Ubuntu image."
-msgstr ""
+msgstr "点击 {guilabel}`从文件烧录`，然后选择已下载的 Ubuntu 镜像。"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:44
 msgid "By default, the image file will be in your Downloads folder."
-msgstr ""
+msgstr "默认情况下，该镜像文件位于您的“下载”文件夹中。"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:46
 msgid "Click {guilabel}`Select target` and choose your USB stick."
-msgstr ""
+msgstr "点击 {guilabel}`选择目标`，然后选择您的 U 盘。"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:48
 msgid ""
 "![The Select target step in Etcher](/images/macos-usb-etcher-config.jpg)"
-msgstr ""
+msgstr "![Etcher 中的“选择目标”步骤](/images/macos-usb-etcher-config.jpg)"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:48
 msgid "The Select target step in Etcher"
-msgstr ""
+msgstr "Etcher 中的“选择目标”步骤"
 
 #: ../../../reuse/usb-using-balena-etcher-on-macos.txt:50
 msgid "Click {guilabel}`Flash!` to write the image to USB."
-msgstr ""
+msgstr "点击 {guilabel}`烧录！` 将镜像写入 U 盘。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:0
 msgid "Other"
-msgstr ""
+msgstr "其他"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:55
 msgid ""
 "See the {ref}`exhaustive how-to guide <create-a-bootable-usb-stick>` for "
 "other platforms and alternative image writers."
 msgstr ""
+"有关其他平台和替代镜像写入工具的详细说明，请参阅 {ref}`详尽的操作指南 "
+"<create-a-bootable-usb-stick>`。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:58
 msgid "Now you have a USB stick that works as Ubuntu installation media."
-msgstr ""
+msgstr "现在您已拥有一个可用作 Ubuntu 安装介质的 U 盘。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:61
 msgid "Boot from the USB flash drive"
-msgstr ""
+msgstr "从 U 盘启动"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:63
 msgid ""
 "Insert the USB stick into the laptop or PC where you want to install Ubuntu."
-msgstr ""
+msgstr "将 U 盘插入您要安装 Ubuntu 的笔记本电脑或台式电脑。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:65
 msgid "Restart the computer."
-msgstr ""
+msgstr "重启计算机。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:67
 msgid ""
 "Your device should recognize the installation media and launch the Ubuntu "
 "installer."
-msgstr ""
+msgstr "您的设备应能识别安装介质并启动 Ubuntu 安装程序。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:69
 msgid ""
 "If Ubuntu doesn't launch, restart your computer again. This time, hold a key "
 "during startup:"
 msgstr ""
+"如果 Ubuntu 没有启动，请再次重启计算机。这次，在启动过程中按住某个按键："
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:71
 msgid ""
@@ -597,10 +679,14 @@ msgid ""
 "menu. You can also find the right key in the documentation for your laptop "
 "or PC."
 msgstr ""
+"在 **PC 或 Windows** 计算机上，{kbd}`F12` 是调出系统启动菜单最常用的按键，但 "
+"{kbd}`Escape`、{kbd}`F2` 和 {kbd}`F10` 也是常见的替代按键。如果不确定，请在系"
+"统启动时留意简短的提示信息：这通常会告知您按哪个键进入启动菜单。您也可以在笔"
+"记本电脑或 PC 的文档中找到正确的按键。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:73
 msgid "In the boot menu that appears, select your USB device."
-msgstr ""
+msgstr "在出现的启动菜单中，选择您的 USB 设备。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:75
 msgid ""
@@ -608,6 +694,8 @@ msgid ""
 "USB stick inserted while you hold the {kbd}`Option` or {kbd}`Alt` ({kbd}`⌥`) "
 "key."
 msgstr ""
+"要在 **Apple 硬件**上启动 Ubuntu，请在插入 U 盘的情况下重启或开机 Mac，并同时"
+"按住 {kbd}`Option` 或 {kbd}`Alt`（{kbd}`⌥`）键。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:77
 msgid ""
@@ -615,120 +703,128 @@ msgid ""
 "the machine. Your USB stick should appear as gold or yellow and be labeled "
 "**EFI Boot**. Select it to proceed to the standard Ubuntu boot menu."
 msgstr ""
+"这会启动启动管理器，其中显示连接到机器的可启动设备。您的 U 盘应显示为金色或黄"
+"色，并标记为 **EFI Boot**。选择它以进入标准的 Ubuntu 启动菜单。"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:79
 msgid "![Boot device selection](/images/macos-usb-efi-boot.png)"
-msgstr ""
+msgstr "![启动设备选择](/images/macos-usb-efi-boot.png)"
 
 #: ../../../reuse/boot-ubuntu-from-usb.txt:79
 msgid "Boot device selection"
-msgstr ""
+msgstr "启动设备选择"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:43
 msgid "Follow the installer"
-msgstr ""
+msgstr "按照安装程序的指引操作"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:45
 msgid ""
 "The Ubuntu Desktop installer opens. We'll use it to set a couple of options. "
 "Then we'll close it without installing anything on your computer."
 msgstr ""
+"Ubuntu Desktop 安装程序会打开。我们将用它设置几个选项，然后关闭它，而不在您的"
+"计算机上安装任何内容。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:47
 msgid "Choose your language."
-msgstr ""
+msgstr "选择您的语言。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:49
 msgid ""
 "![The Choose your language page](/images/installer/choose-your-language.png)"
-msgstr ""
+msgstr "![“选择您的语言”页面](/images/installer/choose-your-language.png)"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:49
 msgid "The Choose your language page"
-msgstr ""
+msgstr "“选择您的语言”页面"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:51
 msgid "Select any accessibility settings that your require."
-msgstr ""
+msgstr "选择您需要的任何辅助功能设置。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:53
 msgid "![The Accessibility page](/images/installer/accessibility.png)"
-msgstr ""
+msgstr "![“辅助功能”页面](/images/installer/accessibility.png)"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:53
 msgid "The Accessibility page"
-msgstr ""
+msgstr "“辅助功能”页面"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:55
 msgid "Select your keyboard layout."
-msgstr ""
+msgstr "选择您的键盘布局。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:57
 msgid "![The Keyboard layout page](/images/installer/keyboard-layout.png)"
-msgstr ""
+msgstr "![“键盘布局”页面](/images/installer/keyboard-layout.png)"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:57
 msgid "The Keyboard layout page"
-msgstr ""
+msgstr "“键盘布局”页面"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:59
 msgid "Connect to your network."
-msgstr ""
+msgstr "连接到您的网络。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:61
 msgid ""
 "This allows Ubuntu to download updates and third party drivers, such as "
 "NVIDIA graphics drivers, during installation."
 msgstr ""
+"这使 Ubuntu 能够在安装期间下载更新和第三方驱动程序，例如 NVIDIA 显卡驱动。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:63
 msgid "It also allows you to use a web browser in the Ubuntu preview."
-msgstr ""
+msgstr "它还允许您在 Ubuntu 预览环境中使用网络浏览器。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:65
 msgid ""
 "![The Internet connection page](/images/installer/internet-connection.png)"
-msgstr ""
+msgstr "![“网络连接”页面](/images/installer/internet-connection.png)"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:65
 msgid "The Internet connection page"
-msgstr ""
+msgstr "“网络连接”页面"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:67
 msgid ""
 "The network connection is optional. If you can't connect, the Ubuntu preview "
 "will still work."
-msgstr ""
+msgstr "网络连接是可选的。如果您无法连接，Ubuntu 预览环境仍可正常使用。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:69
 msgid "The installer gives you the choice to try or install Ubuntu."
-msgstr ""
+msgstr "安装程序让您选择试用或安装 Ubuntu。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:71
 msgid ""
 "Click {guilabel}`Try Ubuntu` so that you can preview Ubuntu without making "
 "any changes to your PC."
 msgstr ""
+"点击 {guilabel}`试用 Ubuntu`，这样您就可以在不更改 PC 任何内容的情况下预览 "
+"Ubuntu。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:73
 msgid ""
 "![The Try or install Ubuntu page](/images/installer/try-or-install-"
 "ubuntu.png)"
 msgstr ""
+"![“试用或安装 Ubuntu”页面](/images/installer/try-or-install-ubuntu.png)"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:73
 msgid "The Try or install Ubuntu page"
-msgstr ""
+msgstr "“试用或安装 Ubuntu”页面"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:76
 msgid "Test the Ubuntu preview"
-msgstr ""
+msgstr "测试 Ubuntu 预览环境"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:78
 msgid ""
 "The installer closes. Use the preview to test if your hardware works "
 "correctly with Ubuntu."
-msgstr ""
+msgstr "安装程序会关闭。使用预览环境来测试您的硬件能否与 Ubuntu 正常工作。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:80
 msgid ""
@@ -737,16 +833,19 @@ msgid ""
 "they are missing in this environment. You can enable them during the Ubuntu "
 "installation or later."
 msgstr ""
+"请注意，此 Ubuntu 预览环境仅使用开源驱动。如果您的硬件需要专有驱动（例如 "
+"NVIDIA 显卡的驱动），则此环境中不包含这些驱动。您可以在安装 Ubuntu 期间或之后"
+"启用它们。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:82
 msgid ""
 "Look around the interface. Try out how Ubuntu is controlled. See what "
 "applications are available."
-msgstr ""
+msgstr "浏览界面。试用 Ubuntu 的操作方式。看看有哪些可用的应用程序。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:85
 msgid "Install Ubuntu or return to your system"
-msgstr ""
+msgstr "安装 Ubuntu 或返回您的系统"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:87
 msgid ""
@@ -756,41 +855,46 @@ msgid ""
 "data on your computer that you want to keep, make sure to {ref}`back up your "
 "data <installation-back-up-your-data>` first."
 msgstr ""
+"如果您决定安装 Ubuntu，可随时点击桌面上的 {guilabel}`安装 Ubuntu` 快捷方式返"
+"回安装程序菜单。请参阅 {ref}`install-ubuntu-desktop` 以继续安装。如果您的计算"
+"机上有想要保留的数据，请务必先 {ref}`备份您的数据 <installation-back-up-your-"
+"data>`。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:89
 msgid ""
 "When you're done testing Ubuntu and you don't want to install it, you can "
 "reboot the computer and return to your regular system:"
-msgstr ""
+msgstr "当您完成 Ubuntu 测试且不想安装它时，可以重启计算机并返回您原来的系统："
 
 #: ../../../tutorial/try-ubuntu-desktop.md:91
 msgid "Click the menu in the upper right corner of the screen on the top bar."
-msgstr ""
+msgstr "点击屏幕右上角顶栏中的菜单。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:93
 msgid "Click the power button."
-msgstr ""
+msgstr "点击电源按钮。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:95
 msgid "Select {guilabel}`Restart` and confirm."
-msgstr ""
+msgstr "选择 {guilabel}`重启` 并确认。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:97
 msgid ""
 "Ubuntu asks you to remove your USB flash drive from the device. Once you’ve "
 "done this, press {guilabel}`Enter`."
-msgstr ""
+msgstr "Ubuntu 会要求您从设备中移除 U 盘。完成后，按 {guilabel}`Enter` 键。"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:99
 msgid ""
 "![The Remove the installation medium prompt](/images/installer/remove-the-"
 "installation-medium.png)"
 msgstr ""
+"![“移除安装介质”提示](/images/installer/remove-the-installation-medium.png)"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:99
 msgid "The Remove the installation medium prompt"
-msgstr ""
+msgstr "“移除安装介质”提示"
 
 #: ../../../tutorial/try-ubuntu-desktop.md:101
 msgid "Your computer restarts and loads your regular system."
-msgstr ""
+msgstr "您的计算机会重启并加载您原来的系统。"

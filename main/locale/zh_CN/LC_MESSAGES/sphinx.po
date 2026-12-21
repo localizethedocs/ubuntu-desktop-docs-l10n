@@ -3526,7 +3526,7 @@ msgstr ""
 
 #: sphinx/themes/basic/defindex.html:11
 msgid "Overview"
-msgstr ""
+msgstr "概述"
 
 #: sphinx/themes/basic/defindex.html:15
 msgid "Welcome! This is"

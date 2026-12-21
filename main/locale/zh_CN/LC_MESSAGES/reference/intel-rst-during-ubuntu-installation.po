@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../reference/intel-rst-during-ubuntu-installation.md:8
 msgid "Topics: Installation Windows"
-msgstr ""
+msgstr "主题：安装 Windows"
 
 #: ../../../reference/intel-rst-during-ubuntu-installation.md:12
 msgid "Intel RST during Ubuntu installation"

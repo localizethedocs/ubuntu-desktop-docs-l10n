@@ -22,14 +22,15 @@ msgid ""
 "Upgrade your Ubuntu installation to the next release, including supported "
 "upgrade paths from LTS and interim versions."
 msgstr ""
+"将您的 Ubuntu 安装升级到下一个版本，包括从 LTS 和过渡版本升级的受支持路径。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:9
 msgid "Topics: Updates"
-msgstr ""
+msgstr "主题：更新"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:13
 msgid "Upgrade Ubuntu Desktop"
-msgstr ""
+msgstr "升级 Ubuntu Desktop"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:15
 msgid ""
@@ -43,6 +44,15 @@ msgid ""
 "https://help.ubuntu.com/community/UpgradeNotes\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"Originally, this comes from a Tutorial and a Community Help Wiki pages:\n"
+"\n"
+"https://discourse.ubuntu.com/t/upgrade-ubuntu-desktop/14012\n"
+"Author \tOliver Smith oliversmith@canonical.com\n"
+"\n"
+"https://help.ubuntu.com/community/QuestingUpgrades/\n"
+"https://help.ubuntu.com/community/UpgradeNotes\n"
+"-->\n"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:25
 msgid ""
@@ -50,6 +60,8 @@ msgid ""
 "upgrade process is interactive and takes up to an hour, depending on your "
 "internet connection speed and computer performance."
 msgstr ""
+"当新版本发布时，您可以升级您的 Ubuntu 安装。升级过程是交互式的，视您的互联网"
+"连接速度和计算机性能，最长可能需要一小时。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:27
 msgid ""
@@ -57,26 +69,30 @@ msgid ""
 "patches, and all the upgraded technology that comes with a new release "
 "without having to reinstall and reconfigure your system."
 msgstr ""
+"您无需重新安装和重新配置系统，就能获得最新软件（包括新的安全补丁）以及新版本"
+"带来的所有升级技术。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:30
 msgid ""
 "If you're upgrading from a very outdated release, you might have to repeat "
 "the upgrade process several times."
-msgstr ""
+msgstr "如果您要从非常过时的版本升级，可能需要重复升级过程多次。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:32
 msgid ""
 "Ubuntu only supports sequential upgrades: from one Long Term Support (LTS) "
 "release to the next, or from one interim release to the next."
 msgstr ""
+"Ubuntu 仅支持按顺序升级：从一个长期支持（LTS）版本升级到下一个，或从一个过渡"
+"版本升级到下一个。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:36
 msgid "Latest releases"
-msgstr ""
+msgstr "最新版本"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:38
 msgid "Your Ubuntu installation follows one of these upgrade paths:"
-msgstr ""
+msgstr "您的 Ubuntu 安装遵循以下升级路径之一："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:40
 msgid ""
@@ -84,6 +100,9 @@ msgid ""
 "users, the latest version that you can upgrade to is [Ubuntu 26.04 LTS]"
 "(https://documentation.ubuntu.com/release-notes/26.04/)."
 msgstr ""
+"如果您像大多数 Ubuntu 用户一样使用的是**长期支持（LTS）版本**，可以升级到的最"
+"新版本是 [Ubuntu 26.04 LTS](https://documentation.ubuntu.com/release-notes/"
+"26.04/)。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:42
 msgid ""
@@ -91,40 +110,47 @@ msgid ""
 "release, such as with Ubuntu 26.04.01. This usually happens several months "
 "after the initial release."
 msgstr ""
+"升级到最新 LTS 版本会在第一个点版本发布后提供，例如 Ubuntu 26.04.01。这通常在"
+"初始版本发布几个月后发生。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:44
 msgid ""
 "If you're using **interim releases**, you can upgrade to [Ubuntu 26.10]"
 "(https://documentation.ubuntu.com/release-notes/26.10/)."
 msgstr ""
+"如果您使用的是**过渡版本**，可以升级到 [Ubuntu 26.10](https://"
+"documentation.ubuntu.com/release-notes/26.10/)。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:46
 msgid ""
 "Upgrades to the latest interim release become available a few days after the "
 "official release date."
-msgstr ""
+msgstr "升级到最新过渡版本会在正式发布日期几天后提供。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:48
 msgid ""
 "If you want to upgrade from an LTS release to an interim release, see {ref}"
 "`switch-between-an-lts-and-interim-release`."
 msgstr ""
+"如果您想从 LTS 版本升级到过渡版本，请参阅 {ref}`switch-between-an-lts-and-"
+"interim-release`。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:51
 msgid "Prepare for the upgrade"
-msgstr ""
+msgstr "为升级做准备"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:53
 msgid ""
 "If you're using a laptop or a mobile device, make sure that it's **plugged "
 "into a power source**."
-msgstr ""
+msgstr "如果您使用的是笔记本电脑或移动设备，请确保其**已连接电源**。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:55
 msgid ""
 "Check that there is **enough free disk space**. Ubuntu needs to store "
 "several gigabytes of data during the upgrade."
 msgstr ""
+"检查是否有**足够的可用磁盘空间**。升级期间 Ubuntu 需要存储数 GB 的数据。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:57
 msgid ""
@@ -132,89 +158,95 @@ msgid ""
 "it's unlikely that data will be lost during the upgrade process, it's better "
 "to be safe than sorry."
 msgstr ""
+"将所有用户数据**备份**到外部存储设备。尽管升级过程中不太可能丢失数据，但小心"
+"驶得万年船。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:59
 msgid "Make sure that your current Ubuntu installation is fully **updated**:"
-msgstr ""
+msgstr "确保您当前的 Ubuntu 安装已完全**更新**："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:0
 msgid "Graphical interface"
-msgstr ""
+msgstr "图形界面"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:66
 #: ../../../how-to/upgrade-ubuntu-desktop.md:114
 msgid "Open the Software Updater application."
-msgstr ""
+msgstr "打开“软件更新器”应用。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:67
 msgid "If any updates are available, install them."
-msgstr ""
+msgstr "如果有任何更新可用，请安装它们。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:68
 msgid "Restart your computer if prompted."
-msgstr ""
+msgstr "如果系统提示，请重新启动计算机。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:0
 msgid "Command line"
-msgstr ""
+msgstr "命令行"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:74
 msgid "Refresh package information:"
-msgstr ""
+msgstr "刷新软件包信息："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:84
 msgid "Install updates:"
-msgstr ""
+msgstr "安装更新："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:94
 msgid "Restart your computer if prompted:"
-msgstr ""
+msgstr "如果系统提示，请重新启动计算机："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:105
 msgid "Start the upgrade"
-msgstr ""
+msgstr "开始升级"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:107
 msgid "Start the application that upgrades your system:"
-msgstr ""
+msgstr "启动用于升级系统的应用："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:116
 msgid "The application informs you that a new release is available."
-msgstr ""
+msgstr "该应用会通知您有新版本可用。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:118
 msgid "Click {guilabel}`Upgrade`."
-msgstr ""
+msgstr "点击 {guilabel}`升级`。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:133
 msgid ""
 "If no upgrade is available, you're either on the latest version of Ubuntu or "
 "upgrades to the latest release haven't been enabled yet."
 msgstr ""
+"如果没有可用的升级，说明您要么已经是最新版本的 Ubuntu，要么尚未启用升级到最新"
+"版本。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:135
 msgid ""
 "The process is interactive. Follow the application's instructions and "
 "confirm the prompts:"
-msgstr ""
+msgstr "该过程是交互式的。请按照应用的说明操作，并确认各项提示："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:137
 msgid ""
 "The application presents an **overview** of the upgrade, including a link to "
 "the release notes."
-msgstr ""
+msgstr "该应用会显示升级的**概览**，其中包括指向发布说明的链接。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:139
 msgid ""
 "When all upgrade requirements have been gathered, the application shows an "
 "overview of the **packages** to be installed and removed."
-msgstr ""
+msgstr "收集完所有升级要求后，应用会显示将要安装和移除的**软件包**概览。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:141
 msgid ""
 "If you installed packages from Personal Package Archives (PPAs) or third-"
 "party repositories, the **Foreign Packages Installed** prompt opens."
 msgstr ""
+"如果您从个人软件包档案（PPA）或第三方软件源安装了软件包，则会打开**已安装的外"
+"部软件包**提示。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:143
 msgid ""
@@ -222,6 +254,8 @@ msgid ""
 "packages manually and try the upgrade again. When you log into the upgraded "
 "system later, reinstall the third-party packages."
 msgstr ""
+"您可以尝试继续升级。如果升级失败，请手动移除这些软件包，然后重试升级。稍后登"
+"录升级后的系统时，请重新安装这些第三方软件包。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:145
 msgid ""
@@ -229,32 +263,34 @@ msgid ""
 "screen, such as changing icons. This is normal. Wait until the process is "
 "complete."
 msgstr ""
+"升级进行期间，您的屏幕上可能会出现**显示异常**，例如图标发生变化。这是正常"
+"的。请等待过程完成。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:147
 msgid ""
 "When new packages have been installed, the application prompts you to remove "
 "the **obsolete packages** from the previous Ubuntu release."
-msgstr ""
+msgstr "安装新软件包后，应用会提示您移除上一个 Ubuntu 版本中的**过时软件包**。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:149
 msgid ""
 "Unless you have a reason to keep the packages, it's best to remove them. "
 "This usually takes a minute or two."
-msgstr ""
+msgstr "除非您有理由保留这些软件包，否则最好将其移除。这通常需要一两分钟。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:151
 msgid "When the upgrade is complete, **restart** your computer."
-msgstr ""
+msgstr "升级完成后，**重新启动**您的计算机。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:154
 msgid "Finalize the upgrade"
-msgstr ""
+msgstr "完成升级"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:156
 msgid ""
 "Your new, upgraded Ubuntu starts up. Log in and check that everything works "
 "as expected."
-msgstr ""
+msgstr "升级后的新 Ubuntu 会启动。请登录并检查一切是否按预期正常工作。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:158
 msgid ""
@@ -264,24 +300,28 @@ msgid ""
 "{guilabel}`Other Software` tab. If the application is missing on your "
 "system, you can install it from the `software-properties-gtk` Deb package."
 msgstr ""
+"第三方软件源和 PPA 可能在版本升级期间被禁用。请检查是否需要重新启用它们，或寻"
+"找更新后的版本。您可以在“软件和更新”应用中的 {guilabel}`其他软件` 标签页里执"
+"行此操作。如果您的系统缺少该应用，可以从 `software-properties-gtk` Deb 软件包"
+"安装它。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:161
 msgid "Troubleshooting"
-msgstr ""
+msgstr "故障排查"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:163
 msgid "You might encounter these problems when trying to upgrade Ubuntu."
-msgstr ""
+msgstr "在尝试升级 Ubuntu 时，您可能会遇到以下问题。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:165
 msgid "The upgrade isn't available"
-msgstr ""
+msgstr "升级不可用"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:167
 msgid ""
 "LTS upgrades only become available with the first point release, such as "
 "26.04.1."
-msgstr ""
+msgstr "LTS 升级仅随第一个点版本提供，例如 26.04.1。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:169
 msgid ""
@@ -292,16 +332,22 @@ msgid ""
 "notes. Some of them might be blocking the upgrade until they're resolved. "
 "You can find updates in the attached bug trackers."
 msgstr ""
+"升级到最新过渡版本会在正式发布日期几天后提供。这是为了留出时间修复任何严重缺"
+"陷，然后再提示所有用户升级。请过几天再检查。如果已经超过两三天，请查看发布说"
+"明中的已知问题。其中一些问题可能会在解决之前阻止升级。您可以在所附的缺陷跟踪"
+"器中查找更新。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:171
 msgid ""
 "If you want to upgrade to an interim release, make sure that your system is "
 "{ref}`properly configured <switch-between-an-lts-and-interim-release>`."
 msgstr ""
+"如果您想升级到过渡版本，请确保您的系统已{ref}`正确配置 <switch-between-an-"
+"lts-and-interim-release>`。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:173
 msgid "You can force the upgrade manually:"
-msgstr ""
+msgstr "您可以手动强制升级："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:201
 msgid ""
@@ -309,16 +355,18 @@ msgid ""
 "doing, you can also add the `--devel-release` option to upgrade to the "
 "latest development release:"
 msgstr ""
+"如果常规升级路径尚不可用，并且您清楚自己在做什么，也可以添加 `--devel-"
+"release` 选项来升级到最新的开发版本："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:230
 msgid ""
 "Upgrading to a development release isn't supported and might break your "
 "system."
-msgstr ""
+msgstr "不支持升级到开发版本，且可能损坏您的系统。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:233
 msgid "The system is slow"
-msgstr ""
+msgstr "系统运行缓慢"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:235
 msgid ""
@@ -326,6 +374,8 @@ msgid ""
 "still needs to complete the initial configuration. After that, it should be "
 "back to normal speed."
 msgstr ""
+"升级后立即重新启动时，您的机器可能会很慢，因为它仍需完成初始配置。之后，它应"
+"该会恢复正常速度。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:237
 msgid ""
@@ -333,12 +383,15 @@ msgid ""
 "one, check the system requirements in the release notes to make sure that "
 "your hardware is still supported."
 msgstr ""
+"如果新的 Ubuntu 版本看起来比上一个慢得多，请查看发布说明中的系统要求，以确保"
+"您的硬件仍受支持。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:239
 msgid ""
 "You can also {ref}`reinstall Ubuntu <install-ubuntu-desktop>` from scratch "
 "to get a clean system."
 msgstr ""
+"您也可以{ref}`重新安装 Ubuntu <install-ubuntu-desktop>`以获得干净的系统。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:241
 msgid ""
@@ -346,6 +399,8 @@ msgid ""
 "the existing system isn't supported. Make sure that the release that you "
 "choose still receives security updates."
 msgstr ""
+"您可以通过重新安装 Ubuntu 返回到较早的 LTS 版本。不支持降级现有系统。请确保您"
+"选择的版本仍能接收安全更新。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:244
 msgid ""
@@ -354,10 +409,13 @@ msgid ""
 "receive security updates to community-maintained packages and get access to "
 "certain enterprise features."
 msgstr ""
+"要延长您的 Ubuntu LTS 系统的支持期限，请考虑在安全中心启用 [Ubuntu Pro]"
+"(https://ubuntu.com/pro)。您还可以获得社区维护软件包的安全更新，并访问某些企"
+"业功能。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:246
 msgid "Ubuntu Pro is free for personal use on up to 5 machines."
-msgstr ""
+msgstr "Ubuntu Pro 在最多 5 台机器上供个人免费使用。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:249
 msgid ""
@@ -367,10 +425,13 @@ msgid ""
 "based on the latest Ubuntu release. However, flavors aren't supported by "
 "Canonical."
 msgstr ""
+"考虑 [Ubuntu 风味版](https://ubuntu.com/desktop/flavors)。这些是社区项目，提"
+"供替代的桌面环境和默认应用程序。它们可能在较旧的硬件上运行得更好，同时仍基于"
+"最新的 Ubuntu 版本。不过，风味版不受 Canonical 支持。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:251
 msgid "The system powered off during the upgrade"
-msgstr ""
+msgstr "升级期间系统断电"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:253
 msgid ""
@@ -378,17 +439,21 @@ msgid ""
 "might be able to resume the upgrade process. Log in and try to fix any "
 "broken packages."
 msgstr ""
+"如果您的计算机在升级期间断电，请尝试再次启动它。它可能能够恢复升级过程。请登"
+"录并尝试修复任何损坏的软件包。"
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:255
 msgid "Configure unpacked updates:"
-msgstr ""
+msgstr "配置已解包的更新："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:265
 msgid "Fix broken dependencies:"
-msgstr ""
+msgstr "修复损坏的依赖项："
 
 #: ../../../how-to/upgrade-ubuntu-desktop.md:275
 msgid ""
 "If you can't log in or the these steps didn't work, it's best to ask for "
 "help on the Ubuntu support channels. See {ref}`project-and-community`."
 msgstr ""
+"如果您无法登录，或上述步骤没有奏效，最好在 Ubuntu 支持渠道寻求帮助。请参阅 "
+"{ref}`project-and-community`。"

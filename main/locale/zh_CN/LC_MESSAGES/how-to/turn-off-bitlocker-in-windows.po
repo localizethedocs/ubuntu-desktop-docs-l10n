@@ -22,14 +22,16 @@ msgid ""
 "Turn off Windows BitLocker disk encryption so that Ubuntu can access your "
 "data and be installed alongside Windows."
 msgstr ""
+"关闭 Windows BitLocker 磁盘加密，以便 Ubuntu 可以访问您的数据并与 Windows 并"
+"行安装。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:7
 msgid "Topics: Installation Security Windows"
-msgstr ""
+msgstr "主题：安装 安全 Windows"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:11
 msgid "Turn off BitLocker in Windows"
-msgstr ""
+msgstr "在 Windows 中关闭 BitLocker"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:13
 msgid ""
@@ -37,28 +39,34 @@ msgid ""
 "can access the data. This might be necessary to install Ubuntu alongside "
 "Windows."
 msgstr ""
+"您可以禁用 Windows 使用的 BitLocker 磁盘加密，以便 Ubuntu 访问数据。在 "
+"Windows 旁边安装 Ubuntu 时，这可能是必要的。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:15
 msgid ""
 "To learn more about BitLocker and its implications for Ubuntu, see {ref}"
 "`bitlocker-during-ubuntu-installation`."
 msgstr ""
+"要详细了解 BitLocker 及其对 Ubuntu 的影响，请参阅 {ref}`bitlocker-during-"
+"ubuntu-installation`。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:18
 msgid ""
 "Certain versions of Windows will no longer allow you to re-enable BitLocker "
 "after disabling it."
-msgstr ""
+msgstr "某些版本的 Windows 在禁用 BitLocker 后将不再允许您重新启用它。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:20
 msgid ""
 "If you wish to re-encrypt your Windows partition after installing Ubuntu "
 "alongside it, check that your version of Windows supports this."
 msgstr ""
+"如果您希望在 Ubuntu 旁边安装后重新加密 Windows 分区，请确认您的 Windows 版本"
+"支持此操作。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:23
 msgid "Back up your data:"
-msgstr ""
+msgstr "备份您的数据："
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:25
 msgid ""
@@ -68,34 +76,38 @@ msgid ""
 "copying the important files to an external drive minimizes the risk of data "
 "loss."
 msgstr ""
+"任何加密过程、硬盘结构更改，或在已包含数据的硬盘上安装新的操作系统，都可能导"
+"致数据丢失。请确保您的个人数据安全。即使只是将重要文件复制到外部驱动器，也能"
+"将数据丢失的风险降到最低。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:27
 msgid "Disable encryption:"
-msgstr ""
+msgstr "禁用加密："
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:0
 msgid "On Windows 11"
-msgstr ""
+msgstr "在 Windows 11 上"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:32
 msgid ""
 "Open the Settings app and go to {menuselection}`Privacy & Security --> "
 "Device Encryption`."
-msgstr ""
+msgstr "打开“设置”应用，然后转到 {menuselection}`隐私和安全性 --> 设备加密`。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:34
 msgid "Toggle it off."
-msgstr ""
+msgstr "将其切换为关闭。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:0
 msgid "On earlier Windows releases"
-msgstr ""
+msgstr "在较早的 Windows 版本上"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:38
 msgid ""
 "Go to {menuselection}`Control Panel --> System and Security --> BitLocker "
 "Drive Encryption`."
 msgstr ""
+"转到 {menuselection}`控制面板 --> 系统和安全 --> BitLocker 驱动器加密`。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:41
 msgid ""
@@ -103,72 +115,78 @@ msgid ""
 "BitLocker is enabled but your data isn't encrypted yet. Enable BitLocker "
 "first by clicking {guilabel}`Turn on BitLocker`."
 msgstr ""
+"如果状态显示“BitLocker 正在等待激活”，表示 BitLocker 已启用，但您的数据尚未加"
+"密。请先点击 {guilabel}`启用 BitLocker`。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:44
 msgid "Click {guilabel}`Turn off BitLocker` to disable encryption."
-msgstr ""
+msgstr "点击 {guilabel}`关闭 BitLocker` 以禁用加密。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:46
 msgid ""
 "![The BitLocker Drive Encryption settings in Windows](/images/bitlocker-"
 "drive-encryption.png)"
 msgstr ""
+"![Windows 中的 BitLocker 驱动器加密设置](/images/bitlocker-drive-"
+"encryption.png)"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:46
 msgid "The BitLocker Drive Encryption settings in Windows"
-msgstr ""
+msgstr "Windows 中的 BitLocker 驱动器加密设置"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:49
 msgid "Windows informs you that it is going to decrypt the data."
-msgstr ""
+msgstr "Windows 会通知您它即将解密数据。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:51
 msgid "![The Turn off BitLocker dialog](/images/turn-off-bitlocker.png)"
-msgstr ""
+msgstr "![关闭 BitLocker 对话框](/images/turn-off-bitlocker.png)"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:51
 msgid "The Turn off BitLocker dialog"
-msgstr ""
+msgstr "关闭 BitLocker 对话框"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:53
 msgid "Wait until it's done."
-msgstr ""
+msgstr "等待其完成。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:55
 msgid ""
 "![The BitLocker decryption progress dialog](/images/bitlocker-decryption-"
 "progres.png)"
-msgstr ""
+msgstr "![BitLocker 解密进度对话框](/images/bitlocker-decryption-progres.png)"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:55
 msgid "The BitLocker decryption progress dialog"
-msgstr ""
+msgstr "BitLocker 解密进度对话框"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:57
 msgid ""
 "![The BitLocker decryption notice](/images/bitlocker-decryption-complete.png)"
-msgstr ""
+msgstr "![BitLocker 解密通知](/images/bitlocker-decryption-complete.png)"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:57
 msgid "The BitLocker decryption notice"
-msgstr ""
+msgstr "BitLocker 解密通知"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:59
 msgid "Once the decryption is complete, reboot the computer."
-msgstr ""
+msgstr "解密完成后，重新启动计算机。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:61
 msgid ""
 "Log into Windows. Make sure everything works correctly and that all your "
 "data is intact."
-msgstr ""
+msgstr "登录 Windows。确保一切正常运行，并且您的所有数据完好无损。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:63
 msgid "The Windows data is now accessible to Ubuntu."
-msgstr ""
+msgstr "Windows 数据现在可供 Ubuntu 访问。"
 
 #: ../../../how-to/turn-off-bitlocker-in-windows.md:65
 msgid ""
 "If you're installing Ubuntu, you can now reboot your computer and launch the "
 "Ubuntu installer. The hard disk configuration step can proceed."
 msgstr ""
+"如果您正在安装 Ubuntu，现在可以重新启动计算机并启动 Ubuntu 安装程序。硬盘配置"
+"步骤可以继续进行了。"

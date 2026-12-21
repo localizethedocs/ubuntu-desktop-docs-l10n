@@ -22,14 +22,15 @@ msgid ""
 "Share your desktop over RDP with Desktop Sharing or Remote Login, find the "
 "connection details and open the firewall ports."
 msgstr ""
+"通过桌面共享或远程登录使用 RDP 共享您的桌面，查找连接详情并开放防火墙端口。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:8
 msgid "Topics: Remote access"
-msgstr ""
+msgstr "主题：远程访问"
 
 #: ../../../how-to/share-your-desktop-remotely.md:12
 msgid "Share your desktop remotely"
-msgstr ""
+msgstr "远程共享您的桌面"
 
 #: ../../../how-to/share-your-desktop-remotely.md:14
 msgid ""
@@ -38,6 +39,10 @@ msgid ""
 "RemoteDesktop>\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"Related test plan: <https://wiki.ubuntu.com/DesktopTeam/TestPlans/"
+"RemoteDesktop>\n"
+"-->\n"
 
 #: ../../../how-to/share-your-desktop-remotely.md:18
 msgid ""
@@ -45,20 +50,24 @@ msgid ""
 "people will be able to view or control your desktop from another computer in "
 "real time. The desktop sharing works over the Remote Desktop Protocol (RDP)."
 msgstr ""
+"您可以在系统上启用远程桌面共享。这样，您或其他人在另一台计算机上就能实时查看"
+"或控制您的桌面。桌面共享通过远程桌面协议（RDP）工作。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:20
 msgid ""
 "We'll refer to the system that shares its desktop as the *server*. We'll "
 "call the system that accesses the shared desktop remotely the *client*."
 msgstr ""
+"我们将把共享其桌面的系统称为*服务器*。我们将把远程访问共享桌面的系统称为*客户"
+"端*。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:22
 msgid "What you'll need"
-msgstr ""
+msgstr "您需要准备的内容"
 
 #: ../../../how-to/share-your-desktop-remotely.md:25
 msgid "Ubuntu Desktop 24.04 LTS or later with GNOME on the server."
-msgstr ""
+msgstr "服务器上运行带有 GNOME 的 Ubuntu Desktop 24.04 LTS 或更高版本。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:26
 msgid ""
@@ -66,10 +75,12 @@ msgid ""
 "access to your router's configuration, the ability to configure a Virtual "
 "Private Network (VPN) or reach out to your network administrator."
 msgstr ""
+"如果您想在本地网络之外共享桌面，您需要能够访问路由器的配置、能够配置虚拟专用"
+"网络（VPN），或者联系您的网络管理员。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:28
 msgid "Allow another person to view your screen"
-msgstr ""
+msgstr "允许他人查看您的屏幕"
 
 #: ../../../how-to/share-your-desktop-remotely.md:30
 msgid ""
@@ -78,6 +89,8 @@ msgid ""
 "you can allow the other person to control your environment. You must be "
 "logged in before the other person can connect."
 msgstr ""
+"使用**桌面共享**功能，另一台计算机上的其他用户可以在您使用计算机时查看您的屏"
+"幕。您也可以选择允许对方控制您的环境。在对方连接之前，您必须已登录。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:32
 msgid ""
@@ -85,12 +98,16 @@ msgid ""
 "the server. Therefore, the screen might look **too small, too large or "
 "blurry** due to scaling on the client."
 msgstr ""
+"共享屏幕的分辨率由您在服务器上的用户会话决定。因此，由于客户端的缩放，屏幕可"
+"能看起来**过小、过大或模糊**。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:34
 msgid ""
 "To allow this access, go to {menuselection}`Settings --> System --> Remote "
 "Desktop --> Desktop Sharing`."
 msgstr ""
+"To allow this access, go to {menuselection}`Settings --> System --> Remote "
+"Desktop --> Desktop Sharing`."
 
 #: ../../../how-to/share-your-desktop-remotely.md:36
 msgid ""
@@ -100,19 +117,24 @@ msgid ""
 "the remote desktop configuration.\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"The reason for this screenshot is that the host name, user name and password "
+"might be confusing to the reader or too abstract if not seen in context of "
+"the remote desktop configuration.\n"
+"-->\n"
 
 #: ../../../how-to/share-your-desktop-remotely.md:39
 msgid ""
 "![Desktop Sharing enabled in Settings](/images/gnome-remote-desktop.png)"
-msgstr ""
+msgstr "![在设置中启用桌面共享](/images/gnome-remote-desktop.png)"
 
 #: ../../../how-to/share-your-desktop-remotely.md:39
 msgid "Desktop Sharing enabled in Settings"
-msgstr ""
+msgstr "在设置中启用桌面共享"
 
 #: ../../../how-to/share-your-desktop-remotely.md:41
 msgid "Allow logging into your account from another computer"
-msgstr ""
+msgstr "允许从另一台计算机登录您的账户"
 
 #: ../../../how-to/share-your-desktop-remotely.md:43
 msgid ""
@@ -122,22 +144,29 @@ msgid ""
 "the option to terminate your running session and log in remotely instead. "
 "The connecting user has full control over your environment."
 msgstr ""
+"使用**远程登录**功能，您或他人可以从另一台远程计算机登录您的账户。在远程用户"
+"连接之前，您必须已注销。如果您当时已经登录，他们将可以选择终止您正在运行的会"
+"话，改为远程登录。连接的用户对您的环境拥有完全控制权。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:45
 msgid ""
 "The resolution of the shared screen is determined by the window on the "
 "client. Therefore, the screen is always the **right size and looks sharp**."
 msgstr ""
+"共享屏幕的分辨率由客户端上的窗口决定。因此，屏幕始终是**正确的尺寸，看起来也"
+"很清晰**。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:47
 msgid ""
 "To allow this access, go to {menuselection}`Settings --> System --> Remote "
 "Desktop --> Remote Login`."
 msgstr ""
+"要允许此访问，请转到 {menuselection}`设置 --> 系统 --> 远程桌面 --> 远程登录"
+"`。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:49
 msgid "Find the access credentials"
-msgstr ""
+msgstr "查找访问凭据"
 
 #: ../../../how-to/share-your-desktop-remotely.md:51
 msgid ""
@@ -145,16 +174,18 @@ msgid ""
 "user name and password, the host name of the server and the port number that "
 "provides RDP access."
 msgstr ""
+"当您从远程客户端连接时，您必须知道远程桌面用户名和密码、服务器的主机名以及提"
+"供 RDP 访问的端口号。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:53
 msgid "User name and password"
-msgstr ""
+msgstr "用户名和密码"
 
 #: ../../../how-to/share-your-desktop-remotely.md:55
 msgid ""
 "In {menuselection}`Settings --> System --> Remote Desktop`, note down the "
 "user name and password."
-msgstr ""
+msgstr "在 {menuselection}`设置 --> 系统 --> 远程桌面` 中，记下用户名和密码。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:57
 msgid ""
@@ -162,16 +193,18 @@ msgid ""
 "for the remote desktop sharing. You can change them here without affecting "
 "how you log in."
 msgstr ""
+"这些凭据与您的常规用户凭据不同，仅用于远程桌面共享。您可以在这里更改它们，而"
+"不会影响您的登录方式。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:59
 msgid "Host name on the local network"
-msgstr ""
+msgstr "本地网络上的主机名"
 
 #: ../../../how-to/share-your-desktop-remotely.md:61
 msgid ""
 "To point the client to the location of your server, you need either the "
 "server host name or its IP address."
-msgstr ""
+msgstr "要将客户端指向服务器的位置，您需要服务器主机名或其 IP 地址。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:63
 msgid ""
@@ -180,32 +213,39 @@ msgid ""
 "{menuselection}`Settings --> System --> Remote Desktop`. You might need to "
 "add the `.local` suffix at the end when entering it on the client."
 msgstr ""
+"如果服务器和客户端都在**同一网络**上，例如在**您的家庭 Wi-Fi** 上，您可以使用"
+"在 {menuselection}`设置 --> 系统 --> 远程桌面` 中找到的主机名。在客户端输入"
+"时，您可能需要在末尾添加 `.local` 后缀。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:65
 msgid ""
 "Alternatively, you can use the IPv4 address of the server. Display your "
 "local IPv4 address:"
-msgstr ""
+msgstr "或者，您也可以使用服务器的 IPv4 地址。显示您的本地 IPv4 地址："
 
 #: ../../../how-to/share-your-desktop-remotely.md:0
 msgid "Graphical interface"
-msgstr ""
+msgstr "图形界面"
 
 #: ../../../how-to/share-your-desktop-remotely.md:72
 msgid ""
 "If you're using wired network, go to {menuselection}`Settings --> Wired --> "
 "your connected network --> Network Options (gear icon) --> IPv4 Address`."
 msgstr ""
+"如果您使用有线网络，请转到 {menuselection}`设置 --> 有线网络 --> 您连接的网"
+"络 --> 网络选项（齿轮图标） --> IPv4 地址`。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:74
 msgid ""
 "If you're on Wi-Fi, go to {menuselection}`Settings --> Wi-Fi --> your "
 "connected network --> Network Options (gear icon) --> IPv4 Address`."
 msgstr ""
+"如果您使用 Wi-Fi，请转到 {menuselection}`设置 --> Wi-Fi --> 您连接的网络 --> "
+"网络选项（齿轮图标） --> IPv4 地址`。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:0
 msgid "Command line"
-msgstr ""
+msgstr "命令行"
 
 #: ../../../how-to/share-your-desktop-remotely.md:-1
 msgid ""
@@ -214,20 +254,24 @@ msgid ""
 "    inet 192.168.0.91/24 [...]\n"
 "[...]"
 msgstr ""
+"[...]\n"
+"2: wlp0s20f3: <BROADCAST,MULTICAST,UP,LOWER_UP> [...]\n"
+"    inet 192.168.0.91/24 [...]\n"
+"[...]"
 
 #: ../../../how-to/share-your-desktop-remotely.md:93
 msgid "Here, your IPv4 address is 192.168.0.91."
-msgstr ""
+msgstr "在这里，您的 IPv4 地址是 192.168.0.91。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:97
 msgid ""
 "The local IPv4 address might change when you reboot the server or reconnect "
 "to the network."
-msgstr ""
+msgstr "当您重新启动服务器或重新连接网络时，本地 IPv4 地址可能会改变。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:100
 msgid "Host name on a public network"
-msgstr ""
+msgstr "公共网络上的主机名"
 
 #: ../../../how-to/share-your-desktop-remotely.md:102
 msgid ""
@@ -235,32 +279,36 @@ msgid ""
 "between **your office and your home Wi-Fi**, you need a public IPv4 or IPv6 "
 "address for the server."
 msgstr ""
+"如果您在**不同网络**之间共享桌面，例如在**您的办公室和家庭 Wi-Fi** 之间，您需"
+"要为服务器准备一个公共 IPv4 或 IPv6 地址。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:104
 msgid ""
 "You might have to configure port forwarding in your router's configuration, "
 "or set up access to the server through a VPN."
-msgstr ""
+msgstr "您可能需要在路由器配置中设置端口转发，或通过 VPN 设置对服务器的访问。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:107
 msgid ""
 "With port forwarding, you open up your system to the world. This is a "
 "security risk because attackers might try to break into your system."
 msgstr ""
+"使用端口转发会将您的系统向全世界开放。这是一种安全风险，因为攻击者可能会试图"
+"侵入您的系统。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:109
 msgid ""
 "If you only want to share the desktop with a private group of people, use "
 "the VPN instead."
-msgstr ""
+msgstr "如果您只想与一群私人共享桌面，请改用 VPN。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:112
 msgid "Check with your internet provider or your network administrator."
-msgstr ""
+msgstr "请咨询您的互联网服务提供商或网络管理员。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:114
 msgid "Port number"
-msgstr ""
+msgstr "端口号"
 
 #: ../../../how-to/share-your-desktop-remotely.md:116
 msgid ""
@@ -270,59 +318,67 @@ msgid ""
 "choose the connection type to use at the remote client by setting the port "
 "number."
 msgstr ""
+"默认情况下，桌面共享和远程登录都使用您系统上的 3389 端口。但是，如果您同时启"
+"用两者，桌面共享会切换到 3390 端口，而远程登录保留 3389 端口。然后，您可以在"
+"远程客户端上通过设置端口号来选择要使用的连接类型。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:118
 msgid "Open RDP ports in your firewall"
-msgstr ""
+msgstr "在防火墙中开放 RDP 端口"
 
 #: ../../../how-to/share-your-desktop-remotely.md:120
 msgid "If the firewall is active, allow RDP connections to your system:"
-msgstr ""
+msgstr "如果防火墙处于活动状态，请允许到您系统的 RDP 连接："
 
 #: ../../../how-to/share-your-desktop-remotely.md:127
 msgid ""
 "If the Firewall (`gufw`) application is installed, open it and go to the "
 "Rules tab."
-msgstr ""
+msgstr "如果已安装防火墙（`gufw`）应用，请打开它并转到“规则”标签页。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:129
 msgid ""
 "Click {guilabel}`Add a rule…` ({guilabel}`+`). Switch to the Simple tab. "
 "Enter the following configuration:"
 msgstr ""
+"点击 {guilabel}`添加规则…`（{guilabel}`+`）。切换到“简单”标签页。输入以下配"
+"置："
 
 #: ../../../how-to/share-your-desktop-remotely.md:131
 msgid "**Policy:** Allow"
-msgstr ""
+msgstr "**策略：** 允许"
 
 #: ../../../how-to/share-your-desktop-remotely.md:133
 msgid "**Direction:** In"
-msgstr ""
+msgstr "**方向：** 传入"
 
 #: ../../../how-to/share-your-desktop-remotely.md:135
 msgid "**Protocol:** TCP"
-msgstr ""
+msgstr "**协议：** TCP"
 
 #: ../../../how-to/share-your-desktop-remotely.md:137
 msgid "**Port:** 3389:3390"
-msgstr ""
+msgstr "**端口：** 3389:3390"
 
 #: ../../../how-to/share-your-desktop-remotely.md:139
 msgid "Click {guilabel}`Add` to confirm."
-msgstr ""
+msgstr "点击 {guilabel}`添加` 以确认。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:161
 msgid "Connect from a client"
-msgstr ""
+msgstr "从客户端连接"
 
 #: ../../../how-to/share-your-desktop-remotely.md:163
 msgid ""
 "To connect to this system from a remote client, use an application that "
 "supports RDP. Enter the credentials that you've noted down."
 msgstr ""
+"要从远程客户端连接到此系统，请使用支持 RDP 的应用程序。输入您记下的凭据。"
 
 #: ../../../how-to/share-your-desktop-remotely.md:165
 msgid ""
 "On Ubuntu, you can use the Remmina application. See {ref}`access-a-remote-"
 "desktop`."
 msgstr ""
+"在 Ubuntu 上，您可以使用 Remmina 应用。请参阅 {ref}`access-a-remote-"
+"desktop`。"

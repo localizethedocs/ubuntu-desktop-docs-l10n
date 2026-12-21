@@ -22,14 +22,16 @@ msgid ""
 "Enable TPM-backed full disk encryption when you install Ubuntu Desktop to "
 "protect your data with your computer's security chip."
 msgstr ""
+"在安装 Ubuntu Desktop 时启用由 TPM 支持的全盘加密，使用计算机的安全芯片保护您"
+"的数据。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:7
 msgid "Topics: Installation Security"
-msgstr ""
+msgstr "主题：安装 安全"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:11
 msgid "Encrypt your disk with TPM"
-msgstr ""
+msgstr "使用 TPM 加密磁盘"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:13
 msgid ""
@@ -39,48 +41,58 @@ msgid ""
 "hardware-backed disk encryption can provide more convenience or more "
 "security, depending on your configuration."
 msgstr ""
+"硬件支持的磁盘加密使用可信平台模块（TPM）芯片保护磁盘上的数据。它会加密您的 "
+"Ubuntu 安装和整个磁盘。与 LUKS 等传统加密方法相比，硬件支持的磁盘加密可以提供"
+"更大的便利性或更高的安全性，具体取决于您的配置。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:15
 msgid ""
 "To learn how this encryption works, see {ref}`hardware-backed-disk-"
 "encryption`."
 msgstr ""
+"要了解这种加密的工作原理，请参阅 {ref}`hardware-backed-disk-encryption`。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:19
 msgid "Enable the encryption during installation"
-msgstr ""
+msgstr "在安装期间启用加密"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:21
 msgid ""
 "You can enable hardware-backed encryption when you install Ubuntu Desktop. "
 "You cannot enable or disable it after installation."
 msgstr ""
+"您可以在安装 Ubuntu Desktop 时启用硬件支持的加密。安装后无法启用或禁用它。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:23
 msgid "To install Ubuntu with hardware-backed encryption:"
-msgstr ""
+msgstr "要安装带有硬件支持加密的 Ubuntu："
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:25
 msgid ""
 "Follow the instructions in {ref}`install-ubuntu-desktop` until {guilabel}"
 "`Disk setup`."
 msgstr ""
+"按照 {ref}`install-ubuntu-desktop` 中的说明操作，直到 {guilabel}`磁盘设置`。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:27
 msgid ""
 "On the {guilabel}`Disk setup` screen, select {menuselection}`Erase disk and "
 "install Ubuntu --> Use hardware-backed disk encryption`."
 msgstr ""
+"在 {guilabel}`磁盘设置` 屏幕上，选择 {menuselection}`擦除磁盘并安装 Ubuntu --"
+"> 使用硬件支持的磁盘加密`。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:30
 msgid ""
 "**Back up your data.** In this setup, Ubuntu overwrites your whole disk. All "
 "files will be deleted on the device where you're installing Ubuntu."
 msgstr ""
+"**备份您的数据。** 在此设置中，Ubuntu 会覆盖您的整个磁盘。您安装 Ubuntu 的设"
+"备上的所有文件都将被删除。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:33
 msgid "Check if the installer reports any errors."
-msgstr ""
+msgstr "检查安装程序是否报告任何错误。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:35
 msgid ""
@@ -89,6 +101,9 @@ msgid ""
 "requires that you set a PIN or a passphrase. For more information, refer to "
 "{ref}`hardware-backed-disk-encryption-requirements`."
 msgstr ""
+"您的系统可能不支持所有必需的安全功能。在这种情况下，安装程序不允许您继续使用 "
+"TPM/FDE，或者要求您设置 PIN 或密码短语。有关更多信息，请参阅 {ref}`hardware-"
+"backed-disk-encryption-requirements`。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:37
 msgid ""
@@ -97,6 +112,9 @@ msgid ""
 "resolve this. Some actions might require you to reboot the system to apply "
 "the modifications in the firmware."
 msgstr ""
+"在某些情况下，您的系统未针对 TPM/FDE 进行配置，但有可能重新配置它。Ubuntu 安"
+"装程序会建议自动或手动操作来解决此问题。某些操作可能需要您重新启动系统，以在"
+"固件中应用修改。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:39
 msgid ""
@@ -104,12 +122,14 @@ msgid ""
 "user accounts. Without an encryption passphrase, your data is only as safe "
 "as the weakest of the user passwords."
 msgstr ""
+"在 {guilabel}`创建您的账户` 屏幕上，为所有用户账户设置安全的密码。如果没有加"
+"密密码短语，您的数据安全性仅取决于最弱的用户密码。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:41
 msgid ""
 "When the installation is done, the installer shows your recovery key for "
 "your encrypted disk."
-msgstr ""
+msgstr "安装完成后，安装程序会显示您的加密磁盘的恢复密钥。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:43
 msgid ""
@@ -117,10 +137,12 @@ msgid ""
 "also load the QR code with your phone or take a photo of the screen showing "
 "the recovery key."
 msgstr ""
+"您可以将恢复密钥保存为文本文件，存放在另一个 U 盘上。您也可以用手机加载二维"
+"码，或拍摄显示恢复密钥的屏幕照片。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:45
 msgid "**Store it somewhere safe**, such as in a password manager."
-msgstr ""
+msgstr "**将其存放在安全的地方**，例如密码管理器中。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:48
 msgid ""
@@ -128,17 +150,22 @@ msgid ""
 "scenarios. While you're logged in, replace the existing recovery key as soon "
 "as possible. See {ref}`tpm-fde-get-a-new-recovery-key`."
 msgstr ""
+"如果您丢失了恢复密钥，在某些情况下可能会失去对数据的访问权限。在您仍处于登录"
+"状态时，请尽快替换现有的恢复密钥。请参阅 {ref}`tpm-fde-get-a-new-recovery-"
+"key`。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:51
 msgid ""
 "After starting your new Ubuntu Desktop system, you can {ref}`configure a "
 "disk encryption PIN or passphrase <tpm-fde-set-passphrase>`."
 msgstr ""
+"启动新的 Ubuntu Desktop 系统后，您可以{ref}`配置磁盘加密 PIN 或密码短语 <tpm-"
+"fde-set-passphrase>`。"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:53
 msgid "Configure the encryption after installation"
-msgstr ""
+msgstr "安装后配置加密"
 
 #: ../../../how-to/encrypt-your-disk-with-tpm.md:55
 msgid "Refer to {ref}`configure-hardware-backed-disk-encryption`."
-msgstr ""
+msgstr "请参阅 {ref}`configure-hardware-backed-disk-encryption`。"

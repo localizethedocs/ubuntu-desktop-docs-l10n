@@ -22,14 +22,16 @@ msgid ""
 "Learn to start the Orca screen reader, set its keyboard layout and modifier, "
 "and read web pages in Firefox with keyboard commands."
 msgstr ""
+"了解如何启动 Orca 屏幕阅读器、设置其键盘布局和修饰键，并使用键盘命令在 "
+"Firefox 中阅读网页。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:8
 msgid "Topics: Accessibility"
-msgstr ""
+msgstr "主题：无障碍"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:12
 msgid "Get started with the screen reader"
-msgstr ""
+msgstr "开始使用屏幕阅读器"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:14
 msgid ""
@@ -37,22 +39,28 @@ msgid ""
 "tool that reads text on your screen and lets you navigate the user interface "
 "using keyboard commands."
 msgstr ""
+"Ubuntu Desktop 自带 Orca 屏幕阅读器。Orca 是一款开源工具，它可以朗读屏幕上的"
+"文本，并让您使用键盘命令浏览用户界面。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:16
 msgid ""
 "Let's explore how to start the screen reader and use the Ubuntu Desktop "
 "interface without relying on vision."
 msgstr ""
+"让我们来探索如何启动屏幕阅读器，并在不依赖视觉的情况下使用 Ubuntu Desktop 界"
+"面。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:19
 msgid "Enable the screen reader"
-msgstr ""
+msgstr "启用屏幕阅读器"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:21
 msgid ""
 "First, close all windows. It's best to work on a clean desktop so that "
 "certain applications don't capture your keyboard commands."
 msgstr ""
+"首先，关闭所有窗口。最好在干净的桌面上操作，以免某些应用程序截获您的键盘命"
+"令。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:23
 msgid ""
@@ -60,20 +68,22 @@ msgid ""
 "`Super` key is the key with the Windows logo on PC keyboards, or the {kbd}"
 "`Cmd` key on Apple keyboards."
 msgstr ""
+"要启动屏幕阅读器，请按 {kbd}`Super+Alt+S`。我们所说的 {kbd}`Super` 键，在 PC "
+"键盘上是带有 Windows 徽标的按键，在 Apple 键盘上则是 {kbd}`Cmd` 键。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:25
 msgid "Orca immediately announces \"screen reader on\"."
-msgstr ""
+msgstr "Orca 会立即播报“屏幕阅读器已开启”。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:27
 msgid ""
 "You can later turn off the screen reader using the same keyboard shortcut. "
 "For now, keep it enabled."
-msgstr ""
+msgstr "稍后，您可以使用同一快捷键关闭屏幕阅读器。现在，请让它保持开启。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:30
 msgid "Determine your keyboard layout"
-msgstr ""
+msgstr "确定您的键盘布局"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:32
 msgid ""
@@ -81,6 +91,8 @@ msgid ""
 "your keyboard. Before you learn about Orca commands, you need to find out "
 "which layout Orca is using."
 msgstr ""
+"Orca 使用的键盘命令因键盘的尺寸和布局而异。在了解 Orca 命令之前，您需要弄清 "
+"Orca 正在使用哪种布局。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:34
 msgid ""
@@ -88,67 +100,76 @@ msgid ""
 "announces it. If the dialog doesn't open, you might need to press the {kbd}"
 "`Fn` key with {kbd}`F2`."
 msgstr ""
+"按 {kbd}`Alt+F2`。此时会打开 {guilabel}`运行命令` 对话框，Orca 会将其播报出"
+"来。如果对话框没有打开，您可能需要同时按 {kbd}`Fn` 键和 {kbd}`F2`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:36
 msgid "Type `orca --setup` into the dialog and press {kbd}`Enter`."
-msgstr ""
+msgstr "在对话框中输入 `orca --setup`，然后按 {kbd}`Enter`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:38
 msgid ""
 "The {guilabel}`Screen Reader Preferences` window opens. The {guilabel}"
 "`Profiles` tab is active."
 msgstr ""
+"此时会打开 {guilabel}`屏幕阅读器首选项` 窗口，并且 {guilabel}`配置文件` 标签"
+"页处于活动状态。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:40
 msgid ""
 "Using the {kbd}`Arrow Down` key, navigate to the {guilabel}`Commands` tab."
-msgstr ""
+msgstr "使用 {kbd}`向下箭头` 键导航到 {guilabel}`命令` 标签页。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:42
 msgid ""
 "Press {kbd}`Tab`. Focus moves to the first element in the window, which is a "
 "keyboard layout selector."
-msgstr ""
+msgstr "按 {kbd}`Tab`。焦点会移到窗口中的第一个元素，即键盘布局选择器。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:44
 msgid "Orca announces what your layout is: laptop or desktop."
-msgstr ""
+msgstr "Orca 会播报您的布局类型：笔记本布局或桌面布局。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:46
 msgid ""
 "If you're using a laptop keyboard, make sure that the laptop layout is "
 "selected. You can switch using the arrow keys."
 msgstr ""
+"如果您使用的是笔记本键盘，请确保已选中笔记本布局。您可以按箭头键进行切换。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:49
 msgid ""
 "If you set the desktop layout with a laptop keyboard, you won't be able to "
 "enter Orca commands."
-msgstr ""
+msgstr "如果在笔记本键盘上设置了桌面布局，您将无法输入 Orca 命令。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:52
 msgid "For now, close the preferences window using {kbd}`Alt+F4`."
-msgstr ""
+msgstr "现在，请使用 {kbd}`Alt+F4` 关闭首选项窗口。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:54
 msgid ""
 "If you've changed your keyboard layout, the app asks you to save changes. "
 "Confirm by selecting {guilabel}`Save to Default and close`."
 msgstr ""
+"如果您更改了键盘布局，应用会要求您保存更改。选择 {guilabel}`保存为默认值并关"
+"闭` 进行确认。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:57
 msgid "The Orca modifier on your keyboard"
-msgstr ""
+msgstr "键盘上的 Orca 修饰键"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:59
 msgid ""
 "Most of the keyboard commands that control Orca start with the *Orca "
 "modifier*. It's a key that acts like {kbd}`Shift` or {kbd}`Ctrl`:"
 msgstr ""
+"大多数控制 Orca 的键盘命令都以 *Orca 修饰键* 开头。它是一个作用类似于 {kbd}"
+"`Shift` 或 {kbd}`Ctrl` 的按键："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:61
 msgid "With the laptop layout, you use {kbd}`CapsLock` as your Orca modifier."
-msgstr ""
+msgstr "在笔记本布局下，您可以使用 {kbd}`CapsLock` 作为 Orca 修饰键。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:63
 msgid ""
@@ -156,6 +177,8 @@ msgid ""
 "system treats it as plain {kbd}`CapsLock` when it should act as the Orca "
 "modifier, or the other way around."
 msgstr ""
+"您可能会遇到 {kbd}`CapsLock` 修饰键的问题。有时，系统会在它本应充当 Orca 修饰"
+"键时将其当作普通的 {kbd}`CapsLock`，或者反过来。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:65
 msgid ""
@@ -163,10 +186,13 @@ msgid ""
 "press {kbd}`CapsLock+Backspace`, which tells Orca to ignore the next key, "
 "and then press {kbd}`CapsLock`."
 msgstr ""
+"在这种情况下，请连按两次 {kbd}`CapsLock` 来切换其状态。或者，按 {kbd}"
+"`CapsLock+Backspace`，这会告诉 Orca 忽略下一个按键。然后再按 {kbd}"
+"`CapsLock`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:67
 msgid "With the desktop layout, it's {kbd}`Insert`."
-msgstr ""
+msgstr "在桌面布局下，它是 {kbd}`Insert`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:69
 msgid ""
@@ -174,14 +200,16 @@ msgid ""
 "layout use keys on the numeric keypad, and they only work when {kbd}"
 "`NumLock` is disabled."
 msgstr ""
+"请务必禁用 {kbd}`NumLock`。桌面布局下的许多命令都使用数字小键盘上的按键，只有"
+"当 {kbd}`NumLock` 被禁用时它们才能正常工作。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:72
 msgid "Ask for the time and date"
-msgstr ""
+msgstr "询问时间和日期"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:74
 msgid "Let's try an Orca command now."
-msgstr ""
+msgstr "现在让我们来试一试某个 Orca 命令。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:76
 msgid ""
@@ -189,10 +217,12 @@ msgid ""
 "That's {kbd}`CapsLock+T` if you have the laptop layout, or {kbd}`Insert+T` "
 "on the desktop layout."
 msgstr ""
+"要让 Orca 告诉您当前时间，请按 Orca 修饰键 + {kbd}`T`。如果您使用笔记本布局，"
+"即为 {kbd}`CapsLock+T`；如果使用桌面布局，即为 {kbd}`Insert+T`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:78
 msgid "Orca tells you the current hour, minute and second."
-msgstr ""
+msgstr "Orca 会告诉您当前的小时、分钟和秒。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:80
 msgid ""
@@ -200,16 +230,20 @@ msgid ""
 "shortcut. Use {kbd}`CapsLock+T+T` on the laptop layout, or {kbd}`Insert+T+T` "
 "on the desktop layout."
 msgstr ""
+"要了解今天的日期，请在同一快捷键中连按两次 {kbd}`T`。在笔记本布局下使用 {kbd}"
+"`CapsLock+T+T`，在桌面布局下使用 {kbd}`Insert+T+T`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:82
 msgid ""
 "Orca says the date only as numbers. For example, if you hear \"zero seven "
 "thirty two thousand twenty five\", that represents July 30, 2025."
 msgstr ""
+"Orca 只会以数字形式播报日期。例如，如果您听到“07302025”，它表示 2025 年 07 "
+"月 30 日。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:85
 msgid "Check your internet connection"
-msgstr ""
+msgstr "检查您的互联网连接"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:87
 msgid ""
@@ -218,6 +252,9 @@ msgid ""
 "connection is on. In the process, we're going to explore how to control the "
 "desktop interface from the keyboard."
 msgstr ""
+"在接下来的几节中，我们将介绍在网络浏览器中使用 Orca 的一些基本操作。在启动网"
+"络浏览器之前，让我们先确保互联网连接已开启。在此过程中，我们将探索如何仅用键"
+"盘控制桌面界面。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:89
 msgid ""
@@ -226,18 +263,21 @@ msgid ""
 "focus the Dash, which contains application launchers, and the desktop icons "
 "frame. Select \"Top Bar\" and release the keys."
 msgstr ""
+"网络设置位于顶栏中。按 {kbd}`Ctrl+Alt+Tab` 可在用户界面的各个区域之间循环切"
+"换。请注意，您还可以将焦点移到包含应用程序启动器的 Dash，以及桌面图标区域。选"
+"中“顶栏”，然后松开按键。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:91
 msgid ""
 "Now, you can browse the elements in the top bar. Press {kbd}`Tab` until you "
 "hear \"System Menu\"."
-msgstr ""
+msgstr "现在，您可以浏览顶栏中的各个元素。按 {kbd}`Tab`，直到听到“系统菜单”。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:93
 msgid ""
 "Press {kbd}`Enter` to activate the menu and press {kbd}`Down` to descend "
 "into the quick settings menu."
-msgstr ""
+msgstr "按 {kbd}`Enter` 激活菜单，然后按 {kbd}`Down` 进入快速设置菜单。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:95
 msgid ""
@@ -245,12 +285,16 @@ msgid ""
 "items. You'll hear items such as the battery percentage, a screenshot "
 "button, a settings button, a screen lock button and a power off button."
 msgstr ""
+"在菜单内部，您可以再次使用 {kbd}`Tab` 在菜单项之间循环切换。您会听到诸如电池"
+"电量、截图按钮、设置按钮、锁屏按钮和关机按钮等项目。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:97
 msgid ""
 "Eventually, you might arrive to the {guilabel}`Wired` toggle button. If Orca "
 "says that the button is \"pressed\", you're connected to wired network."
 msgstr ""
+"最终，您可能会到达 {guilabel}`有线` 切换按钮。如果 Orca 说该按钮处于“按下”状"
+"态，则表示您已连接到有线网络。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:99
 msgid ""
@@ -258,16 +302,18 @@ msgid ""
 "\"pressed\", it means that the wireless subsystem is enabled. However, you "
 "might not be connected to any wireless network. Let's find out:"
 msgstr ""
+"您还可能会遇到 {guilabel}`Wi-Fi` 切换按钮。如果它处于“按下”状态，表示无线子系"
+"统已启用。不过，您可能并未连接到任何无线网络。让我们来确认一下："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:101
 msgid "Press {kbd}`Tab` again and go to the \"Open Menu\" button."
-msgstr ""
+msgstr "再次按 {kbd}`Tab`，转到“打开菜单”按钮。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:102
 msgid ""
 "Activate it and press {kbd}`Down` to descend into the list of wireless "
 "networks."
-msgstr ""
+msgstr "激活它，然后按 {kbd}`Down` 进入无线网络列表。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:103
 msgid ""
@@ -275,6 +321,8 @@ msgid ""
 "Orca tells you the network name, security, the signal strength, and says "
 "\"checked\"."
 msgstr ""
+"如果您已连接到某个无线网络，它会位于列表中的第一位。Orca 会告诉您网络名称、安"
+"全性、信号强度，并说“已选中”。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:105
 msgid ""
@@ -283,77 +331,92 @@ msgid ""
 "`Down`. When you find your network, activate it, and if asked, enter the "
 "password."
 msgstr ""
+"如果您未连接到任何无线网络，Orca 不会说“已选中”。在这种情况下，请使用 {kbd}"
+"`Up` 和 {kbd}`Down` 浏览网络列表。找到您的网络后，激活它，如果系统提示，请输"
+"入密码。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:108
 msgid "Launch Firefox"
-msgstr ""
+msgstr "启动 Firefox"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:110
 msgid ""
 "Let's try opening an application and learning where we are. In this example, "
 "we'll use the Firefox web browser."
 msgstr ""
+"让我们试着打开一个应用程序并了解我们所在的位置。在这个示例中，我们将使用 "
+"Firefox 网络浏览器。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:112
 msgid "Start Firefox:"
-msgstr ""
+msgstr "启动 Firefox："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:114
 msgid "Press {kbd}`Super` to open the applications overview and search."
-msgstr ""
+msgstr "按 {kbd}`Super` 打开应用程序概览并进行搜索。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:116
 msgid ""
 "Start typing _Firefox_. Type slowly letter by letter and listen to what Orca "
 "says."
-msgstr ""
+msgstr "开始输入 _Firefox_。请逐个字母慢慢地输入，并聆听 Orca 的播报。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:118
 msgid ""
 "Orca announces which application currently matches the search term. When you "
 "type \"f\", Firefox might already be the current match."
 msgstr ""
+"Orca 会播报当前与搜索词匹配的应用程序。当您输入“f”时，Firefox 可能已经是当前"
+"的匹配项。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:120
 msgid ""
 "When Firefox is the active search result, press {kbd}`Enter` to open Firefox."
-msgstr ""
+msgstr "当 Firefox 成为活动的搜索结果时，按 {kbd}`Enter` 打开 Firefox。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:122
 msgid "When Firefox opens, Orca says: \"Mozilla Firefox frame\"."
-msgstr ""
+msgstr "Firefox 打开后，Orca 会说：“Mozilla Firefox 框架”。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:124
 msgid ""
 "In Firefox, open a new tab so that we're on the same page: press {kbd}"
 "`Ctrl+T`. Orca announces: \"New Tab page tab\"."
 msgstr ""
+"在 Firefox 中，打开一个新标签页，以便我们处于同一页面：按 {kbd}`Ctrl+T`。"
+"Orca 会播报：“新建标签页标签”。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:126
 msgid "Let's explore where we are:"
-msgstr ""
+msgstr "让我们探索一下我们所在的位置："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:128
 msgid ""
 "Ask for the window title. With the laptop layout, press {kbd}`CapsLock+/`. "
 "With the desktop layout, press {kbd}`Insert+Enter` on the numeric keypad."
 msgstr ""
+"询问窗口标题。在笔记本布局下，按 {kbd}`CapsLock+/`。在桌面布局下，按数字小键"
+"盘上的 {kbd}`Insert+Enter`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:130
 msgid "Orca announces: \"Mozilla Firefox\"."
-msgstr ""
+msgstr "Orca 会播报：“Mozilla Firefox”。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:132
 msgid ""
 "Ask about the active element in the window. Press Orca modifier + {kbd}"
 "`Enter`. This is also called the *basic Where Am I*."
 msgstr ""
+"询问窗口中当前的活动元素。按 Orca 修饰键 + {kbd}`Enter`。这也称为 *基本“我在"
+"哪里”*。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:134
 msgid ""
 "Right now, the active element should be the address bar in the new tab. Orca "
 "announces: \"Navigation toolbar\" and some additional details."
 msgstr ""
+"此时，活动元素应该是新标签页中的地址栏。Orca 会播报：“导航工具栏”以及一些其他"
+"详细信息。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:137
 msgid ""
@@ -361,30 +424,36 @@ msgid ""
 "than your interface language. In that case, Orca commands might follow a "
 "different keyboard layout than expected."
 msgstr ""
+"您可能使用了多种键盘布局，或使用了与界面语言不同的键盘布局。在这种情况下，"
+"Orca 命令遵循的键盘布局可能与预期不同。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:139
 msgid ""
 "If some Orca commands work and others don't, try entering them as if another "
 "keyboard layout was active."
 msgstr ""
+"如果某些 Orca 命令有效而另一些无效，请尝试按照另一种键盘布局处于活动状态的方"
+"式来输入它们。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:142
 msgid "Read the application content"
-msgstr ""
+msgstr "阅读应用程序内容"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:144
 msgid "Let's read some web pages. We'll start with a simple one."
-msgstr ""
+msgstr "让我们来阅读一些网页。我们将从一个简单的页面开始。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:146
 msgid "Enter [`example.org`](https://example.org) in the Firefox address bar."
-msgstr ""
+msgstr "在 Firefox 地址栏中输入 [`example.org`](https://example.org)。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:148
 msgid ""
 "To read the entire page content, press Orca modifier + {kbd}`;`. The page "
 "contains one heading, two paragraphs and one link."
 msgstr ""
+"要阅读整个页面内容，请按 Orca 修饰键 + {kbd}`;`。该页面包含一个标题、两个段落"
+"和一个链接。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:150
 msgid ""
@@ -393,6 +462,9 @@ msgid ""
 "{kbd}`;`. Orca starts reading the elements of the Firefox window first "
 "before it gets to the web page."
 msgstr ""
+"让我们将其与另一种阅读应用程序内容的方式进行比较：平面浏览。要阅读整个窗口，"
+"请按 Orca 修饰键并连按两次 {kbd}`;`。Orca 会先开始阅读 Firefox 窗口的各个元"
+"素，然后再读到网页。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:152
 msgid ""
@@ -400,18 +472,20 @@ msgid ""
 "confirm using {kbd}`Alt+Y`. Use the arrow keys to move your text cursor "
 "(caret) on the web page:"
 msgstr ""
+"另一种常见的阅读文本方式是光标导航。按 {kbd}`F7`，然后使用 {kbd}`Alt+Y` 确"
+"认。使用箭头键在网页上移动文本光标（插入符）："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:154
 msgid "Pressing {kbd}`Left` and {kbd}`Right` reads the text by letter."
-msgstr ""
+msgstr "按 {kbd}`Left` 和 {kbd}`Right` 可以逐字母阅读文本。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:155
 msgid "Pressing {kbd}`Ctrl+Left` and {kbd}`Ctrl+Right` reads the text by word."
-msgstr ""
+msgstr "按 {kbd}`Ctrl+Left` 和 {kbd}`Ctrl+Right` 可以逐词阅读文本。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:156
 msgid "Pressing {kbd}`Up` and {kbd}`Down` reads the text by line."
-msgstr ""
+msgstr "按 {kbd}`Up` 和 {kbd}`Down` 可以逐行阅读文本。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:158
 msgid ""
@@ -419,22 +493,28 @@ msgid ""
 "press Orca modifier + {kbd}`;` to read the document, it starts reading from "
 "your current position to the end of the page."
 msgstr ""
+"试着将光标大致放在文档的中间位置。当您按 Orca 修饰键 + {kbd}`;` 阅读文档时，"
+"它会从您的当前位置开始读到页面末尾。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:161
 msgid "Focus elements"
-msgstr ""
+msgstr "聚焦元素"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:163
 msgid ""
 "The [`example.org`](https://example.org) page contains one link. Press {kbd}"
 "`Tab` to switch focus to it."
 msgstr ""
+"[`example.org`](https://example.org) 页面包含一个链接。按 {kbd}`Tab` 将焦点切"
+"换到它上面。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:165
 msgid ""
 "As you press {kbd}`Tab` again, the focus moves through interactive elements "
 "in the Firefox interface until it cycles back to the link."
 msgstr ""
+"当您再次按 {kbd}`Tab` 时，焦点会在 Firefox 界面中的交互式元素之间移动，直到循"
+"环回到该链接。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:167
 msgid ""
@@ -443,22 +523,27 @@ msgid ""
 "I* command. To hear more information, press Orca modifier and double-press "
 "{kbd}`Enter`. This is the *detailed Where Am I* command."
 msgstr ""
+"当您聚焦该链接时，Orca 会告诉您该链接指向何处。要重复该信息，请按 Orca 修饰"
+"键 + {kbd}`Enter`。这是 *基本“我在哪里”* 命令。要听到更多信息，请按 Orca 修饰"
+"键并连按两次 {kbd}`Enter`。这是 *详细“我在哪里”* 命令。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:169
 msgid ""
 "Press {kbd}`Enter` to activate the focused element. In this case, follow the "
 "link."
-msgstr ""
+msgstr "按 {kbd}`Enter` 激活已聚焦的元素。在本例中，即跟随该链接。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:172
 msgid "Browsing the web using Structural Navigation"
-msgstr ""
+msgstr "使用结构导航浏览网页"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:174
 msgid ""
 "We've opened a longer, more complex web page: [Example Domains](https://"
 "www.iana.org/help/example-domains)."
 msgstr ""
+"我们打开了一个更长、更复杂的网页：[示例域名](https://www.iana.org/help/"
+"example-domains)。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:176
 msgid ""
@@ -466,50 +551,54 @@ msgid ""
 "that you might not be interested in every part. Press {kbd}`Escape` to stop "
 "reading."
 msgstr ""
+"如果您按 Orca 修饰键 + {kbd}`;` 收听整个页面，您会注意到自己可能对其中每个部"
+"分并不都感兴趣。按 {kbd}`Escape` 停止阅读。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:178
 msgid ""
 "With Structural Navigation, you can read the page by headings, links, lists "
 "and other elements:"
-msgstr ""
+msgstr "使用结构导航，您可以按标题、链接、列表和其他元素来阅读页面："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:180
 msgid "To get a list of **headings** on this page, press {kbd}`Alt+Shift+H`."
-msgstr ""
+msgstr "要获取此页面上 **标题** 的列表，请按 {kbd}`Alt+Shift+H`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:182
 msgid "Move through the headings using {kbd}`H` and {kbd}`Shift+H`."
-msgstr ""
+msgstr "使用 {kbd}`H` 和 {kbd}`Shift+H` 在标题之间移动。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:184
 msgid "To get a list of **links** on this page, press {kbd}`Alt+Shift+K`."
-msgstr ""
+msgstr "要获取此页面上 **链接** 的列表，请按 {kbd}`Alt+Shift+K`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:186
 msgid "Move through the links using {kbd}`K` and {kbd}`Shift+K`."
-msgstr ""
+msgstr "使用 {kbd}`K` 和 {kbd}`Shift+K` 在链接之间移动。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:188
 msgid "To get a list of **lists** on this page, press {kbd}`Alt+Shift+L`."
-msgstr ""
+msgstr "要获取此页面上 **列表** 的清单，请按 {kbd}`Alt+Shift+L`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:190
 msgid "Move through the lists using {kbd}`L` and {kbd}`Shift+L`."
-msgstr ""
+msgstr "使用 {kbd}`L` 和 {kbd}`Shift+L` 在列表之间移动。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:192
 msgid "To get a list of **paragraphs** on this page, press {kbd}`Alt+Shift+P`."
-msgstr ""
+msgstr "要获取此页面上 **段落** 的列表，请按 {kbd}`Alt+Shift+P`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:194
 msgid "Move through the paragraphs using {kbd}`P` and {kbd}`Shift+P`."
-msgstr ""
+msgstr "使用 {kbd}`P` 和 {kbd}`Shift+P` 在段落之间移动。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:196
 msgid ""
 "Orca supports many more Structural Navigation commands. You can find a "
 "complete reference at {ref}`orca-structural-navigation-commands`."
 msgstr ""
+"Orca 还支持许多其他结构导航命令。您可以在 {ref}`orca-structural-navigation-"
+"commands` 中找到完整参考。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:199
 msgid ""
@@ -518,25 +607,30 @@ msgid ""
 "Structural Navigation, press Orca modifier + {kbd}`Z`. Alternatively, leave "
 "the field using {kbd}`Tab`."
 msgstr ""
+"如果焦点位于表单字段或另一种文本输入框中，结构导航命令将无法工作，因为您正在"
+"输入文本。要重新启用结构导航，请按 Orca 修饰键 + {kbd}`Z`。或者，使用 {kbd}"
+"`Tab` 离开该字段。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:203
 msgid "Other applications"
-msgstr ""
+msgstr "其他应用程序"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:205
 msgid ""
 "In other applications, you can use most of the commands that we've covered:"
-msgstr ""
+msgstr "在其他应用程序中，您可以使用我们介绍过的大多数命令："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:207
 msgid "Usually, you want to use {kbd}`Tab` to browse the interactive elements."
-msgstr ""
+msgstr "通常，您会希望使用 {kbd}`Tab` 来浏览交互式元素。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:209
 msgid ""
 "In text editors, caret navigation works by default. In some other "
 "applications like document viewers, you can enable it using {kbd}`F7`."
 msgstr ""
+"在文本编辑器中，光标导航默认可用。在某些其他应用程序如文档查看器中，您可以使"
+"用 {kbd}`F7` 启用它。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:211
 msgid ""
@@ -544,6 +638,9 @@ msgid ""
 "modifier + {kbd}`;` and Orca modifier + {kbd}`;+;`. In some applications, "
 "such as text editors and other text entries, the commands might not work."
 msgstr ""
+"尝试使用阅读文档和阅读窗口的命令：Orca 修饰键 + {kbd}`;` 以及 Orca 修饰键 + "
+"{kbd}`;+;`。在某些应用程序如文本编辑器和其他文本输入框中，这些命令可能无法工"
+"作。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:213
 msgid ""
@@ -552,22 +649,28 @@ msgid ""
 "Structural navigation to browse tables in Writer. In editable documents, "
 "enable Structural navigation using Orca modifier + {kbd}`Z`."
 msgstr ""
+"只有少数几个应用程序支持结构导航：Firefox、LibreOffice、Thunderbird 和 "
+"Pidgin。在 LibreOffice 中，您只能使用结构导航来浏览 Writer 中的表格。在可编辑"
+"文档中，请使用 Orca 修饰键 + {kbd}`Z` 启用结构导航。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:215
 msgid ""
 "If you experience difficulty with some applications, you can find tips in "
 "{ref}`Improve screen reader usability <improve-screen-reader-usability>`."
 msgstr ""
+"如果您在某些应用程序中遇到困难，可以在 {ref}`改善屏幕阅读器的可用性 <improve-"
+"screen-reader-usability>` 中找到提示。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:218
 msgid "Learn more"
-msgstr ""
+msgstr "了解更多"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:220
 msgid ""
 "Orca has a learning mode where keys and commands only tell you what their "
 "function is."
 msgstr ""
+"Orca 有一种学习模式，在该模式下，按键和命令只会告诉您它们的功能是什么。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:222
 msgid ""
@@ -575,40 +678,44 @@ msgid ""
 "commands that you remember. Try pressing other keys with your Orca modifier. "
 "Each time, Orca tells you what the command does."
 msgstr ""
+"要进入学习模式，请按 Orca 修饰键 + {kbd}`H`。尝试各种您记得的 Orca 命令。尝试"
+"用 Orca 修饰键搭配其他按键。每次 Orca 都会告诉您该命令的作用。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:224
 msgid ""
 "Press {kbd}`F2` to open a list of Orca keyboard commands. You can browse the "
 "list using {kbd}`Up` and {kbd}`Down`."
 msgstr ""
+"按 {kbd}`F2` 可打开 Orca 键盘命令列表。您可以使用 {kbd}`Up` 和 {kbd}`Down` 浏"
+"览该列表。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:226
 msgid "To exit learning mode, press {kbd}`Escape`."
-msgstr ""
+msgstr "要退出学习模式，请按 {kbd}`Escape`。"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:228
 msgid "For more guidance, go to the following pages:"
-msgstr ""
+msgstr "如需更多指导，请转到以下页面："
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:230
 msgid "{ref}`navigate-the-screen-using-the-screen-reader`"
-msgstr ""
+msgstr "{ref}`navigate-the-screen-using-the-screen-reader`"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:231
 msgid "{ref}`read-documents-and-web-pages-using-the-screen-reader`"
-msgstr ""
+msgstr "{ref}`read-documents-and-web-pages-using-the-screen-reader`"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:232
 msgid "{ref}`read-screen-in-braille`"
-msgstr ""
+msgstr "{ref}`read-screen-in-braille`"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:233
 msgid "{ref}`navigate-the-interface-using-the-keyboard`"
-msgstr ""
+msgstr "{ref}`navigate-the-interface-using-the-keyboard`"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:234
 msgid "{ref}`keyboard-navigation-shortcuts`"
-msgstr ""
+msgstr "{ref}`keyboard-navigation-shortcuts`"
 
 #: ../../../tutorial/get-started-with-the-screen-reader.md:235
 msgid "{ref}`improve-screen-reader-usability`"

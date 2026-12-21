@@ -22,14 +22,16 @@ msgid ""
 "Configure Firefox or Chromium installed from a snap to use your smart card "
 "for authentication and signing content."
 msgstr ""
+"配置从 snap 安装的 Firefox 或 Chromium，使用您的智能卡进行身份验证和内容签"
+"署。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:7
 msgid "Topics: Security"
-msgstr ""
+msgstr "主题：安全"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:11
 msgid "Enable smart cards in snapped browsers"
-msgstr ""
+msgstr "在 snap 版浏览器中启用智能卡"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:13
 msgid ""
@@ -38,15 +40,19 @@ msgid ""
 "<nathan.teodosio@canonical.com>\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"Authors: Marek Suchánek <marek.suchanek@canonical.com>, Nathan Teodosio "
+"<nathan.teodosio@canonical.com>\n"
+"-->\n"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:17
 msgid ""
 "Enable smart card authentication in Firefox or Chromium installed from snap."
-msgstr ""
+msgstr "在从 snap 安装的 Firefox 或 Chromium 中启用智能卡身份验证。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:19
 msgid "Overview"
-msgstr ""
+msgstr "概述"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:21
 msgid ""
@@ -55,32 +61,41 @@ msgid ""
 "cards do not work in snapped web browsers due to strict confinement in the "
 "snap."
 msgstr ""
+"通过此配置，您可以在从 snap 安装的 Firefox 或 Chromium 中使用智能卡进行身份验"
+"证和内容签署。默认情况下，由于 snap 的严格限制，智能卡在 snap 版网络浏览器中"
+"无法使用。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:23
 msgid ""
 "If instead you want to use your smart card to **log in and authenticate the "
 "user**, see {ref}`log-in-using-a-smart-card`."
 msgstr ""
+"如果您想改用智能卡来**登录并验证用户身份**，请参阅 {ref}`log-in-using-a-"
+"smart-card`。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:25
 msgid "What you’ll need"
-msgstr ""
+msgstr "您需要准备的内容"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:27
 msgid ""
 "A web browser installed from snap: [Firefox](https://snapcraft.io/firefox) "
 "or [Chromium](https://snapcraft.io/chromium)."
 msgstr ""
+"一个从 snap 安装的网络浏览器：[Firefox](https://snapcraft.io/firefox) 或 "
+"[Chromium](https://snapcraft.io/chromium)。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:29
 msgid ""
 "A smart card, ideally one that is [supported by OpenSC](https://github.com/"
 "OpenSC/OpenSC/wiki/Supported-hardware-%28smart-cards-and-USB-tokens%29)."
 msgstr ""
+"一张智能卡，最好是一张[受 OpenSC 支持](https://github.com/OpenSC/OpenSC/wiki/"
+"Supported-hardware-%28smart-cards-and-USB-tokens%29)的卡。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:31
 msgid "Select your smart card driver"
-msgstr ""
+msgstr "选择您的智能卡驱动程序"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:33
 msgid ""
@@ -88,11 +103,14 @@ msgid ""
 "(smart cards and USB tokens)](https://github.com/OpenSC/OpenSC/wiki/"
 "Supported-hardware-%28smart-cards-and-USB-tokens%29)."
 msgstr ""
+"检查您的智能卡是否受 OpenSC 支持。请参阅[支持的硬件（智能卡和 USB 令牌）]"
+"(https://github.com/OpenSC/OpenSC/wiki/Supported-hardware-%28smart-cards-and-"
+"USB-tokens%29)。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:35
 msgid ""
 "If you can see your smart card on the list, you can skip this whole section."
-msgstr ""
+msgstr "如果能在列表中找到您的智能卡，您可以跳过整个这一节。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:37
 msgid ""
@@ -100,12 +118,16 @@ msgid ""
 "your smart card. Your organization or government usually provides this "
 "driver."
 msgstr ""
+"如果您的智能卡不受 OpenSC 支持，则需要为您的智能卡准备一个二进制驱动程序。该"
+"驱动程序通常由您的组织或政府提供。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:40
 msgid ""
 "Using third-party smart card drivers in snap is experimental and "
 "unsupported. The driver might not work."
 msgstr ""
+"在 snap 中使用第三方智能卡驱动程序是实验性的且不受支持。该驱动程序可能无法正"
+"常工作。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:43
 msgid ""
@@ -114,6 +136,9 @@ msgid ""
 "driver, which is a proprietary `p11k` library. When you install the driver, "
 "it's available at the `/usr/lib/libbit4xpki.so` file path."
 msgstr ""
+"安装您从组织或政府处获得的智能卡驱动程序。例如，**Bit4id** 卡需要 "
+"`libbit4xpki.so` 驱动程序，它是一个专有的 `p11k` 库。安装驱动程序后，它将位于"
+"文件路径 `/usr/lib/libbit4xpki.so`。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:45
 msgid ""
@@ -121,81 +146,85 @@ msgid ""
 "of your driver and `/usr/lib/libbit4xpki.so` with the full path to the "
 "driver."
 msgstr ""
+"在以下命令中，请将 `libbit4xpki.so` **替换**为您的驱动程序文件名，并将 `/usr/"
+"lib/libbit4xpki.so` 替换为驱动程序的完整路径。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:47
 msgid ""
 "Move the smart card driver, such as `libbit4xpki.so`, into the snap "
 "environment in your home directory."
-msgstr ""
+msgstr "将智能卡驱动程序（例如 `libbit4xpki.so`）移入您主目录中的 snap 环境。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:49
 msgid "For Firefox:"
-msgstr ""
+msgstr "对于 Firefox："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:59
 msgid "For Chromium:"
-msgstr ""
+msgstr "对于 Chromium："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:69
 msgid "Configure Firefox"
-msgstr ""
+msgstr "配置 Firefox"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:71
 msgid ""
 "Enable smart card access in the Firefox snap. You can choose the graphical "
 "or terminal interface:"
-msgstr ""
+msgstr "在 Firefox snap 中启用智能卡访问。您可以选择图形界面或终端界面："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:73
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:123
 msgid "In the GNOME graphical interface:"
-msgstr ""
+msgstr "在 GNOME 图形界面中："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:75
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:125
 msgid "Open Settings."
-msgstr ""
+msgstr "打开设置。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:76
 msgid "Go to {menuselection}`Apps --> Firefox`."
-msgstr ""
+msgstr "转到 {menuselection}`应用程序 --> Firefox`。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:77
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:127
 msgid "Enable `pcscd`."
-msgstr ""
+msgstr "启用 `pcscd`。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:79
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:129
 msgid "In the terminal, enter the following command:"
-msgstr ""
+msgstr "在终端中，输入以下命令："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:89
 msgid "Load the smart card module in Firefox:"
-msgstr ""
+msgstr "在 Firefox 中加载智能卡模块："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:91
 msgid ""
 "Open Firefox and go to {menuselection}`Settings --> Privacy & Security --> "
 "Security --> Security devices`."
 msgstr ""
+"打开 Firefox，然后转到 {menuselection}`设置 --> 隐私与安全 --> 安全 --> 安全"
+"设备`。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:93
 msgid "Click the **Load** button."
-msgstr ""
+msgstr "点击**加载**按钮。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:95
 msgid "Enter the following line into the **Module filename** field:"
-msgstr ""
+msgstr "在**模块文件名**字段中输入以下行："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:97
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:153
 msgid "If your card is supported by OpenSC:"
-msgstr ""
+msgstr "如果您的卡受 OpenSC 支持："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:99
 msgid "/usr/lib/x86_64-linux-gnu/opensc-pkcs11.so\n"
-msgstr ""
+msgstr "/usr/lib/x86_64-linux-gnu/opensc-pkcs11.so\n"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:103
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:163
@@ -203,77 +232,83 @@ msgid ""
 "If you're running Ubuntu on a different CPU architecture than Intel 64 and "
 "AMD64, replace `x86_64-linux-gnu` with your architecture code name."
 msgstr ""
+"如果您在 Intel 64 和 AMD64 以外的 CPU 架构上运行 Ubuntu，请将 `x86_64-linux-"
+"gnu` 替换为您的架构代号。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:105
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:165
 msgid "If you provided a proprietary smart card driver:"
-msgstr ""
+msgstr "如果您提供了专有智能卡驱动程序："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:107
 msgid "/home/MY_USER_NAME/snap/firefox/common/libbit4xpki.so\n"
-msgstr ""
+msgstr "/home/MY_USER_NAME/snap/firefox/common/libbit4xpki.so\n"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:111
 msgid ""
 "Replace `MY_USER_NAME` with your user name and `libbit4xpki.so` with the "
 "proprietary driver file name."
 msgstr ""
+"将 `MY_USER_NAME` 替换为您的用户名，将 `libbit4xpki.so` 替换为专有驱动程序的"
+"文件名。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:114
 msgid "Do not use the *Browse* button."
-msgstr ""
+msgstr "不要使用 *Browse*（浏览）按钮。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:117
 msgid "Click **OK** to confirm."
-msgstr ""
+msgstr "点击**确定**以确认。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:119
 msgid "Configure Chromium"
-msgstr ""
+msgstr "配置 Chromium"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:121
 msgid ""
 "Enable smart card access in the Chromium snap. You can choose the graphical "
 "or terminal interface:"
-msgstr ""
+msgstr "在 Chromium snap 中启用智能卡访问。您可以选择图形界面或终端界面："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:126
 msgid "Go to {menuselection}`Apps --> Chromium Web Browser`."
-msgstr ""
+msgstr "转到 {menuselection}`应用程序 --> Chromium Web Browser`。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:139
 msgid "Load the smart card module in Chromium:"
-msgstr ""
+msgstr "在 Chromium 中加载智能卡模块："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:141
 msgid "Install the `modutil` tool:"
-msgstr ""
+msgstr "安装 `modutil` 工具："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:151
 msgid "Add the smart card module to the NSS Database:"
-msgstr ""
+msgstr "将智能卡模块添加到 NSS 数据库："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:175
 msgid ""
 "Replace `MY_USER_NAME` with your user name, `Bit4id` with your smart card "
 "name or brand and `libbit4xpki.so` with the proprietary driver file name."
 msgstr ""
+"将 `MY_USER_NAME` 替换为您的用户名，将 `Bit4id` 替换为您的智能卡名称或品牌，"
+"将 `libbit4xpki.so` 替换为专有驱动程序的文件名。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:177
 msgid "Test if the authentication works"
-msgstr ""
+msgstr "测试身份验证是否正常工作"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:179
 msgid "Open your web browser and try authenticating with your smart card."
-msgstr ""
+msgstr "打开您的网络浏览器，尝试使用智能卡进行身份验证。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:181
 msgid "Did it work? If not:"
-msgstr ""
+msgstr "成功了吗？如果没有："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:183
 msgid "Report any bugs"
-msgstr ""
+msgstr "报告任何缺陷"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:185
 msgid ""
@@ -281,6 +316,9 @@ msgid ""
 "workflow, please add your comment to [OpenSC smart cards do not work in the "
 "snapped browsers (LP#2089141)](https://launchpad.net/bugs/2089141)."
 msgstr ""
+"如果您的卡受 OpenSC 支持，并且您在此工作流程中遇到问题，请将您的评论添加到 "
+"[OpenSC 智能卡在 snap 版浏览器中无法使用（LP#2089141）](https://"
+"launchpad.net/bugs/2089141)。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:187
 msgid ""
@@ -288,18 +326,24 @@ msgid ""
 "variety of reasons. Please file a new issue at [Launchpad Bugs](https://"
 "launchpad.net/bugs)."
 msgstr ""
+"如果您提供了专有智能卡驱动程序，它可能由于各种原因而无法工作。请在 "
+"[Launchpad Bugs](https://launchpad.net/bugs) 提交一个新问题。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:189
 msgid ""
 "Your driver might depend on missing libraries. See the full list of "
 "dependencies and attach them to your bug report:"
 msgstr ""
+"您的驱动程序可能依赖缺失的库。查看完整的依赖项列表，并将其附在您的缺陷报告"
+"中："
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:199
 msgid ""
 "Replace `libbit4xpki.so` with your driver's file name. Replace `firefox` "
 "with `chromium` if you use Chromium."
 msgstr ""
+"将 `libbit4xpki.so` 替换为您的驱动程序文件名。如果您使用 Chromium，请将 "
+"`firefox` 替换为 `chromium`。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:201
 msgid ""
@@ -307,10 +351,13 @@ msgid ""
 "[[snap] `apparmor` denied when trying to load `pkcs11` module for smart card "
 "authentication (LP#1967632)](https://launchpad.net/bugs/1967632)."
 msgstr ""
+"如果您的卡不受 OpenSC 支持，请参阅在 [[snap] 尝试为智能卡身份验证加载 "
+"`pkcs11` 模块时 `apparmor` 拒绝（LP#1967632）](https://launchpad.net/bugs/"
+"1967632)中跟踪的已知问题。"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:203
 msgid "Additional resources"
-msgstr ""
+msgstr "其他资源"
 
 #: ../../../how-to/enable-smart-cards-in-snapped-browsers.md:205
 msgid ""
@@ -318,3 +365,5 @@ msgid ""
 "For details about `pcscd`, see [The `pcscd` interface](https://snapcraft.io/"
 "docs/pcscd-interface)."
 msgstr ""
+"本教程将 `pcscd` 智能卡插槽连接到网络浏览器 snap。有关 `pcscd` 的详细信息，请"
+"参阅 [`pcscd` 接口](https://snapcraft.io/docs/pcscd-interface)。"

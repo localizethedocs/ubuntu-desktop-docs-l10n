@@ -25,7 +25,7 @@ msgstr ""
 
 #: ../../../reference/bitlocker-during-ubuntu-installation.md:8
 msgid "Topics: Installation Security Windows"
-msgstr ""
+msgstr "主题：安装 安全 Windows"
 
 #: ../../../reference/bitlocker-during-ubuntu-installation.md:12
 msgid "BitLocker during Ubuntu installation"
@@ -143,10 +143,12 @@ msgstr ""
 msgid ""
 "Certain versions of Windows will no longer allow you to re-enable BitLocker "
 "after disabling it."
-msgstr ""
+msgstr "某些版本的 Windows 在禁用 BitLocker 后将不再允许您重新启用它。"
 
 #: ../../../reference/bitlocker-during-ubuntu-installation.md:54
 msgid ""
 "If you wish to re-encrypt your Windows partition after installing Ubuntu "
 "alongside it, check that your version of Windows supports this."
 msgstr ""
+"如果您希望在 Ubuntu 旁边安装后重新加密 Windows 分区，请确认您的 Windows 版本"
+"支持此操作。"

@@ -22,14 +22,16 @@ msgid ""
 "View or control another computer's desktop from Ubuntu Desktop using the "
 "Remmina app over the RDP or VNC protocol."
 msgstr ""
+"在 Ubuntu Desktop 上使用 Remmina 应用通过 RDP 或 VNC 协议查看或控制另一台计算"
+"机的桌面。"
 
 #: ../../../how-to/access-a-remote-desktop.md:8
 msgid "Topics: Remote access Windows macOS"
-msgstr ""
+msgstr "主题：远程访问 Windows macOS"
 
 #: ../../../how-to/access-a-remote-desktop.md:12
 msgid "Access a remote desktop"
-msgstr ""
+msgstr "访问远程桌面"
 
 #: ../../../how-to/access-a-remote-desktop.md:14
 msgid ""
@@ -42,6 +44,14 @@ msgid ""
 "RemoteDesktop>\n"
 "-->\n"
 msgstr ""
+"<!--\n"
+"Original tutorial: <https://discourse.ubuntu.com/t/access-a-remote-desktop/"
+"13965>\n"
+"Original author: Nicole Mikołajczyk <me@m4sk.in>\n"
+"\n"
+"Related test plan: <https://wiki.ubuntu.com/DesktopTeam/TestPlans/"
+"RemoteDesktop>\n"
+"-->\n"
 
 #: ../../../how-to/access-a-remote-desktop.md:21
 msgid ""
@@ -49,170 +59,185 @@ msgid ""
 "desktop sharing is enabled. The desktop sharing works over the Remote "
 "Desktop Protocol (RDP) or the Virtual Network Computing (VNC) protocol."
 msgstr ""
+"您可以查看或控制另一台已启用桌面共享的计算机上的桌面环境。桌面共享通过远程桌"
+"面协议（RDP）或虚拟网络计算（VNC）协议工作。"
 
 #: ../../../how-to/access-a-remote-desktop.md:23
 msgid ""
 "On Ubuntu, we recommend using the Remmina application to access a remote "
 "desktop. It supports both RDP and VNC."
 msgstr ""
+"在 Ubuntu 上，我们建议使用 Remmina 应用访问远程桌面。它同时支持 RDP 和 VNC。"
 
 #: ../../../how-to/access-a-remote-desktop.md:25
 msgid ""
 "We'll refer to the system that shares its desktop as the *server*. We'll "
 "call the system that accesses the shared desktop remotely the *client*."
 msgstr ""
+"我们将把共享其桌面的系统称为*服务器*。我们将把远程访问共享桌面的系统称为*客户"
+"端*。"
 
 #: ../../../how-to/access-a-remote-desktop.md:27
 msgid "What you'll need"
-msgstr ""
+msgstr "您需要准备的内容"
 
 #: ../../../how-to/access-a-remote-desktop.md:30
 msgid "A client computer running Ubuntu 24.04 LTS or later."
-msgstr ""
+msgstr "一台运行 Ubuntu 24.04 LTS 或更高版本的客户端计算机。"
 
 #: ../../../how-to/access-a-remote-desktop.md:31
 msgid ""
 "A server where RDP or VNC desktop sharing is enabled. To configure desktop "
 "sharing on Ubuntu 24.04 LTS or later, see {ref}`share-your-desktop-remotely`."
 msgstr ""
+"一台已启用 RDP 或 VNC 桌面共享的服务器。要在 Ubuntu 24.04 LTS 或更高版本上配"
+"置桌面共享，请参阅 {ref}`share-your-desktop-remotely`。"
 
 #: ../../../how-to/access-a-remote-desktop.md:32
 msgid ""
 "Access credentials to the server, including its host name, the port number, "
 "the user name and the password."
-msgstr ""
+msgstr "服务器的访问凭据，包括其主机名、端口号、用户名和密码。"
 
 #: ../../../how-to/access-a-remote-desktop.md:34
 msgid "Install Remmina"
-msgstr ""
+msgstr "安装 Remmina"
 
 #: ../../../how-to/access-a-remote-desktop.md:36
 msgid "Remmina is part of the extended Ubuntu installation."
-msgstr ""
+msgstr "Remmina 是 Ubuntu 扩展安装的一部分。"
 
 #: ../../../how-to/access-a-remote-desktop.md:38
 msgid "If you don't have Remmina on your system, install it:"
-msgstr ""
+msgstr "如果您的系统上没有 Remmina，请安装它："
 
 #: ../../../how-to/access-a-remote-desktop.md:0
 msgid "Graphical interface"
-msgstr ""
+msgstr "图形界面"
 
 #: ../../../how-to/access-a-remote-desktop.md:45
 msgid "Search for Remmina in the App Center and install it there."
-msgstr ""
+msgstr "在应用中心搜索 Remmina 并在那里安装。"
 
 #: ../../../how-to/access-a-remote-desktop.md:0
 msgid "Command line"
-msgstr ""
+msgstr "命令行"
 
 #: ../../../how-to/access-a-remote-desktop.md:51
 msgid "Install Remmina as a Snap:"
-msgstr ""
+msgstr "以 Snap 形式安装 Remmina："
 
 #: ../../../how-to/access-a-remote-desktop.md:61
 msgid "Alternatively, install Remmina as Deb packages:"
-msgstr ""
+msgstr "或者，以 Deb 软件包形式安装 Remmina："
 
 #: ../../../how-to/access-a-remote-desktop.md:72
 msgid "Add a connection"
-msgstr ""
+msgstr "添加连接"
 
 #: ../../../how-to/access-a-remote-desktop.md:74
 msgid ""
 "Click {guilabel}`Add a new connection profile` ({guilabel}`+`). The Remote "
 "Desktop Preference window opens."
 msgstr ""
+"点击 {guilabel}`添加新的连接配置文件`（{guilabel}`+`）。此时会打开远程桌面首"
+"选项窗口。"
 
 #: ../../../how-to/access-a-remote-desktop.md:76
 msgid "Server credentials"
-msgstr ""
+msgstr "服务器凭据"
 
 #: ../../../how-to/access-a-remote-desktop.md:78
 msgid "Enter the server configuration:"
-msgstr ""
+msgstr "输入服务器配置："
 
 #: ../../../how-to/access-a-remote-desktop.md:80
 msgid "Protocol"
-msgstr ""
+msgstr "协议"
 
 #: ../../../how-to/access-a-remote-desktop.md:81
 msgid ""
 "Select RDP if you're connecting to Ubuntu 24.04 LTS or later, or to "
 "Microsoft Windows."
 msgstr ""
+"如果要连接到 Ubuntu 24.04 LTS 或更高版本，或连接到 Microsoft Windows，请选择 "
+"RDP。"
 
 #: ../../../how-to/access-a-remote-desktop.md:83
 msgid ""
 "Select VNC if you're connecting to an earlier Ubuntu release such as 22.04 "
 "LTS, or to macOS."
-msgstr ""
+msgstr "如果要连接到较早的如 Ubuntu 22.04 LTS 版本或 macOS，请选择 VNC。"
 
 #: ../../../how-to/access-a-remote-desktop.md:85
 msgid "Server"
-msgstr ""
+msgstr "服务器"
 
 #: ../../../how-to/access-a-remote-desktop.md:86
 msgid ""
 "The host name or IP address of the server, and the port number assigned to "
 "RDP or VNC. For example, `ThinkPad-X1.local:3389` or `192.168.1.2:5901`."
 msgstr ""
+"服务器的主机名或 IP 地址，以及分配给 RDP 或 VNC 的端口号。例如 `ThinkPad-"
+"X1.local:3389` 或 `192.168.1.2:5901`。"
 
 #: ../../../how-to/access-a-remote-desktop.md:88
 msgid "Username"
-msgstr ""
+msgstr "用户名"
 
 #: ../../../how-to/access-a-remote-desktop.md:89
 msgid ""
 "The user name configured for desktop sharing. Note that this might be "
 "different from the actual user name on the server system."
-msgstr ""
+msgstr "为桌面共享配置的用户名。请注意，这可能与服务器系统上的实际用户名不同。"
 
 #: ../../../how-to/access-a-remote-desktop.md:91
 msgid ""
 "With VNC, the user name is only necessary if you're connecting to a server "
 "that uses VNC users."
-msgstr ""
+msgstr "使用 VNC 时，只有当您连接到使用 VNC 用户的服务器时才需要用户名。"
 
 #: ../../../how-to/access-a-remote-desktop.md:93
 msgid "Password"
-msgstr ""
+msgstr "密码"
 
 #: ../../../how-to/access-a-remote-desktop.md:94
 msgid ""
 "The password configured for desktop sharing. Note that this might be "
 "different from the actual user password on the server system."
-msgstr ""
+msgstr "为桌面共享配置的密码。请注意，这可能与服务器系统上的实际用户密码不同。"
 
 #: ../../../how-to/access-a-remote-desktop.md:96
 msgid ""
 "If not entered and your server requires a password, you'll be able to enter "
 "it after starting the connection."
-msgstr ""
+msgstr "如果未输入密码且您的服务器要求密码，您可以在开始连接后输入。"
 
 #: ../../../how-to/access-a-remote-desktop.md:98
 msgid "Set the connection quality"
-msgstr ""
+msgstr "设置连接质量"
 
 #: ../../../how-to/access-a-remote-desktop.md:100
 msgid ""
 "Optionally, you can configure the connection speed and quality in the Remote "
 "Desktop Preference dialog:"
-msgstr ""
+msgstr "您也可以选择在远程桌面首选项对话框中配置连接速度和质量："
 
 #: ../../../how-to/access-a-remote-desktop.md:102
 msgid "Colour depth"
-msgstr ""
+msgstr "颜色深度"
 
 #: ../../../how-to/access-a-remote-desktop.md:103
 msgid ""
 "Choose 24-bit for a fast connection, such as across a LAN, or 256 colors "
 "when using a low bandwidth connection."
 msgstr ""
+"如果连接速度快（例如通过局域网连接），请选择 24 位；如果使用低带宽连接，请选"
+"择 256 色。"
 
 #: ../../../how-to/access-a-remote-desktop.md:105
 msgid "Quality (on the Advanced tab)"
-msgstr ""
+msgstr "质量（位于“高级”标签页）"
 
 #: ../../../how-to/access-a-remote-desktop.md:106
 msgid ""
@@ -220,48 +245,54 @@ msgid ""
 "trades visual quality for responsiveness, while {guilabel}`Best` does the "
 "opposite."
 msgstr ""
+"提供对带宽和渲染质量的更多控制。{guilabel}`差` 以视觉质量换取响应速度，而 "
+"{guilabel}`最佳` 则相反。"
 
 #: ../../../how-to/access-a-remote-desktop.md:108
 msgid "Enable audio"
-msgstr ""
+msgstr "启用音频"
 
 #: ../../../how-to/access-a-remote-desktop.md:110
 msgid ""
 "To hear the audio from the server on your client, set {guilabel}`Audio "
 "output mode` to {guilabel}`Local` on the Advanced tab."
 msgstr ""
+"要在客户端听到来自服务器的音频，请在“高级”标签页中将 {guilabel}`音频输出模式"
+"` 设置为 {guilabel}`本地`。"
 
 #: ../../../how-to/access-a-remote-desktop.md:112
 msgid "Confirm"
-msgstr ""
+msgstr "确认"
 
 #: ../../../how-to/access-a-remote-desktop.md:114
 msgid ""
 "Click {guilabel}`Save`. Remmina now lists the newly configured connection in "
 "the main window."
-msgstr ""
+msgstr "点击 {guilabel}`保存`。Remmina 现在会在主窗口中列出新配置的连接。"
 
 #: ../../../how-to/access-a-remote-desktop.md:116
 msgid "Connect to the server"
-msgstr ""
+msgstr "连接到服务器"
 
 #: ../../../how-to/access-a-remote-desktop.md:118
 msgid ""
 "Double-click the configured connection. Remmina tries to connect to the "
 "server."
-msgstr ""
+msgstr "双击已配置的连接。Remmina 会尝试连接到服务器。"
 
 #: ../../../how-to/access-a-remote-desktop.md:120
 msgid ""
 "You might need to accept a certificate if this is your first time connecting "
 "to the server."
-msgstr ""
+msgstr "如果这是您第一次连接到该服务器，您可能需要接受证书。"
 
 #: ../../../how-to/access-a-remote-desktop.md:122
 msgid ""
 "A window opens, displaying the screen on the remote server. Depending on the "
 "configuration, it might be the live user session or a login screen."
 msgstr ""
+"此时会打开一个窗口，显示远程服务器上的屏幕。根据配置的不同，它可能是实时的用"
+"户会话，也可能是登录界面。"
 
 #: ../../../how-to/access-a-remote-desktop.md:124
 msgid ""
@@ -269,20 +300,22 @@ msgid ""
 "larger than your display. Click {guilabel}`Toggle scaled mode` in the "
 "toolbar on the left to resize the shared screen to fit the window."
 msgstr ""
+"如果您只能看到共享屏幕的一小部分，说明其分辨率大于您的显示器。点击左侧工具栏"
+"中的 {guilabel}`切换缩放模式`，以调整共享屏幕的大小使其适合窗口。"
 
 #: ../../../how-to/access-a-remote-desktop.md:126
 msgid ""
 "In toolbar, you also have options to switch to fullscreen mode, change view "
 "and graphics quality."
-msgstr ""
+msgstr "在工具栏中，您还可以选择切换到全屏模式、更改视图和图形质量。"
 
 #: ../../../how-to/access-a-remote-desktop.md:128
 msgid "Troubleshooting"
-msgstr ""
+msgstr "故障排查"
 
 #: ../../../how-to/access-a-remote-desktop.md:130
 msgid "If Remmina fails to connect to the server:"
-msgstr ""
+msgstr "如果 Remmina 无法连接到服务器："
 
 #: ../../../how-to/access-a-remote-desktop.md:132
 msgid ""
@@ -290,19 +323,21 @@ msgid ""
 "address, the port number, the user name and the password. Try an IP address "
 "instead of a host name, or the other way around."
 msgstr ""
+"确保服务器凭据正确。检查主机名或 IP 地址、端口号、用户名和密码。尝试使用 IP "
+"地址代替主机名，或反过来。"
 
 #: ../../../how-to/access-a-remote-desktop.md:134
 msgid "If you have access to the server, make sure that it's running."
-msgstr ""
+msgstr "如果您能访问服务器，请确保它正在运行。"
 
 #: ../../../how-to/access-a-remote-desktop.md:136
 msgid ""
 "If you're trying to use the Desktop Sharing configuration, check that the "
 "user is logged into the graphical session on the server."
-msgstr ""
+msgstr "如果您尝试使用桌面共享配置，请检查用户是否已登录服务器上的图形会话。"
 
 #: ../../../how-to/access-a-remote-desktop.md:138
 msgid ""
 "Make sure that the firewall on the server allows the RDP or VNC ports that "
 "you're connecting to."
-msgstr ""
+msgstr "确保服务器上的防火墙允许您正在连接的 RDP 或 VNC 端口。"

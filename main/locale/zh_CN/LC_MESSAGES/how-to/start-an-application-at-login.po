@@ -20,28 +20,28 @@ msgstr ""
 #: ../../../how-to/start-an-application-at-login.md:0
 msgid ""
 "Set an application to start automatically when you log in to Ubuntu Desktop."
-msgstr ""
+msgstr "设置某个应用程序在您登录 Ubuntu Desktop 时自动启动。"
 
 #: ../../../how-to/start-an-application-at-login.md:7
 msgid "Topics: Customization"
-msgstr ""
+msgstr "主题：自定义"
 
 #: ../../../how-to/start-an-application-at-login.md:11
 msgid "Start an application at login"
-msgstr ""
+msgstr "在登录时启动应用程序"
 
 #: ../../../how-to/start-an-application-at-login.md:13
 msgid "You can set any application to start automatically at login."
-msgstr ""
+msgstr "您可以将任何应用程序设置为在登录时自动启动。"
 
 #: ../../../how-to/start-an-application-at-login.md:15
 msgid "Go to {menuselection}`Settings --> Apps`."
-msgstr ""
+msgstr "转到 {menuselection}`设置 --> 应用程序`。"
 
 #: ../../../how-to/start-an-application-at-login.md:17
 msgid "Select the application that you want to start automatically."
-msgstr ""
+msgstr "选择您要自动启动的应用程序。"
 
 #: ../../../how-to/start-an-application-at-login.md:19
 msgid "Enable {guilabel}`Autostart`."
-msgstr ""
+msgstr "启用 {guilabel}`自动启动`。"

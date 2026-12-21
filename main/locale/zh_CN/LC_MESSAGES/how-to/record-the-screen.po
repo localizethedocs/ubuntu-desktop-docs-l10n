@@ -22,65 +22,70 @@ msgid ""
 "Record a video of your whole screen or a selected region on Ubuntu Desktop, "
 "and enable hardware acceleration for better performance."
 msgstr ""
+"在 Ubuntu Desktop 上录制整个屏幕或选定区域的视频，并启用硬件加速以获得更好的"
+"性能。"
 
 #: ../../../how-to/record-the-screen.md:8
 msgid "Record the screen"
-msgstr ""
+msgstr "录制屏幕"
 
 #: ../../../how-to/record-the-screen.md:10
 msgid ""
 "You can record a video of your screen. The video either captures your whole "
 "screen or a selected region. It's saved as a WebM or MP4 video file."
 msgstr ""
+"您可以录制屏幕视频。视频会捕获您的整个屏幕或选定区域，并保存为 WebM 或 MP4 视"
+"频文件。"
 
 #: ../../../how-to/record-the-screen.md:12
 msgid "Press {kbd}`PrintScr` and switch to {guilabel}`Record Screen`."
-msgstr ""
+msgstr "按 {kbd}`PrintScr` 并切换到 {guilabel}`录制屏幕`。"
 
 #: ../../../how-to/record-the-screen.md:14
 msgid "Alternatively, press {kbd}`Ctrl+Alt+Shift+R`."
-msgstr ""
+msgstr "或者，按 {kbd}`Ctrl+Alt+Shift+R`。"
 
 #: ../../../how-to/record-the-screen.md:16
 msgid "Select what to record:"
-msgstr ""
+msgstr "选择要录制的内容："
 
 #: ../../../how-to/record-the-screen.md:18
 msgid "{guilabel}`Selection` records a screen region."
-msgstr ""
+msgstr "{guilabel}`选区` 录制屏幕区域。"
 
 #: ../../../how-to/record-the-screen.md:19
 msgid "{guilabel}`Screen` records your whole screen."
-msgstr ""
+msgstr "{guilabel}`屏幕` 录制整个屏幕。"
 
 #: ../../../how-to/record-the-screen.md:21
 msgid "Click {guilabel}`Capture` or press {kbd}`Enter`."
-msgstr ""
+msgstr "点击 {guilabel}`捕获` 或按 {kbd}`Enter`。"
 
 #: ../../../how-to/record-the-screen.md:23
 msgid ""
 "A red indicator in the top panel shows that you're recording and for how "
 "long."
-msgstr ""
+msgstr "顶栏中的红色指示器表示您正在录制以及录制了多长时间。"
 
 #: ../../../how-to/record-the-screen.md:25
 msgid "To stop the recording, click the red indicator in the top panel."
-msgstr ""
+msgstr "要停止录制，请点击顶栏中的红色指示器。"
 
 #: ../../../how-to/record-the-screen.md:27
 msgid ""
 "Find the recording in the `Videos/Screencasts` folder in your home directory."
-msgstr ""
+msgstr "在主目录的 `Videos/Screencasts` 文件夹中找到录制文件。"
 
 #: ../../../how-to/record-the-screen.md:30
 msgid "Hardware acceleration for improved recording"
-msgstr ""
+msgstr "通过硬件加速改善录制效果"
 
 #: ../../../how-to/record-the-screen.md:32
 msgid ""
 "To improve performance and save battery life on laptops, you can enable "
 "hardware acceleration for video encoding."
 msgstr ""
+"为了提高性能并延长笔记本电脑的电池续航时间，您可以为视频编码启用硬件加速。"
 
 #: ../../../how-to/record-the-screen.md:34
 msgid ""
@@ -89,18 +94,21 @@ msgid ""
 "notice stuttering. Many computers have dedicated hardware for video encoding "
 "using VA-API (Video Acceleration API), which is more efficient."
 msgstr ""
+"默认情况下，您的屏幕录制依赖 CPU。这可能导致丢帧或更高的资源占用，即使您没有"
+"立即察觉到卡顿。许多计算机都有使用 VA-API（视频加速 API）进行视频编码的专用硬"
+"件，这更加高效。"
 
 #: ../../../how-to/record-the-screen.md:36
 msgid ""
 "You can select third-party drivers in the Ubuntu installer to enable "
 "hardware acceleration."
-msgstr ""
+msgstr "您可以在 Ubuntu 安装程序中选择第三方驱动程序以启用硬件加速。"
 
 #: ../../../how-to/record-the-screen.md:38
 msgid ""
 "On any Ubuntu release that's already installed and running, install packages "
 "that provide hardware acceleration:"
-msgstr ""
+msgstr "在已安装并运行的任何 Ubuntu 版本上，安装提供硬件加速的软件包："
 
 #: ../../../how-to/record-the-screen.md:49
 msgid ""
@@ -108,3 +116,5 @@ msgid ""
 "recording will still rely on the CPU even after installing the extra "
 "packages."
 msgstr ""
+"某些 GPU 型号和驱动程序不支持 VA-API。使用这些设备时，即使在安装额外软件包"
+"后，屏幕录制仍会依赖 CPU。"
