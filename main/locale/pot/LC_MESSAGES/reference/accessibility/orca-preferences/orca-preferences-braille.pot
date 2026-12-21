@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,172 +27,180 @@ msgstr ""
 msgid "Braille preferences"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:9
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:10
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-"
+"preferences/orca-preferences-braille)."
+msgstr ""
+
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:13
 msgid "Enable braille support"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:11
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:15
 msgid ""
 "Toggles braille display integration. Orca handles BrlTTY absence gracefully."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:13
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:23
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:29
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:35
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:41
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:87
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:17
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:27
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:33
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:39
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:45
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:91
 msgid "**Default value:** Not checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:16
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:20
 msgid "You must restart Orca after configuring BrlTTY."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:19
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:23
 msgid "Enable word wrap"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:21
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:25
 msgid "Wraps only full words on the braille display."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:25
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:29
 msgid "Enable contracted braille"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:27
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:31
 msgid "Enable support via `liblouis`.  Choose the desired translation table."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:31
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:35
 msgid "Abbreviated role names"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:33
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:37
 msgid "For example, \"slider\" equals to `sldr`."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:37
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:41
 msgid "Disable end of line symbol"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:39
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:43
 msgid "Disables presentation of `$l` at the end of lines."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:43
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:47
 msgid "Verbosity"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:45
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:49
 msgid "Controls how much info is shown in braille:"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:47
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:51
 msgid "**Verbose**"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:48
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:52
 msgid "includes role names and keyboard shortcuts"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:50
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:54
 msgid "**Brief**"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:51
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:55
 msgid "omits tole names and keyboard shortcuts"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:53
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:57
 msgid "**Default value:** Verbose"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:55
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:59
 msgid "Selection and hyperlink indicators"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:57
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:61
 msgid "Indicate selected text and links with:"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:59
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:63
 msgid "**Dots 7 and 8** (default)"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:60
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:64
 msgid "**Dot 7**"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:61
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:65
 msgid "**Dot 8**"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:62
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:66
 msgid "**None**"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:64
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:68
 msgid "Text attribute indicators"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:66
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:70
 msgid "Enabled and configured on the **Text Attributes** page."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:68
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:72
 msgid "Flash message settings"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:70
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:74
 msgid "Temporary messages displayed in braille."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:72
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:76
 msgid "Enable flash messages"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:74
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:78
 msgid "Toggle display of braille flash messages.   **Default value:** Checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:15
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:19
 msgid "<br />\n"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:15
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:19
 msgid "\\\\\n"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:77
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:81
 msgid "Messages are detailed"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:79
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:83
 msgid "Enable longer messages, for example, \"Key echo set to word.\""
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:81
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:85
 msgid "**Default value:** Checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:83
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:87
 msgid "Messages are persistent"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:85
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:89
 msgid "Keeps messages on screen until overwritten."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:89
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:93
 msgid "Duration (secs)"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:91
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:95
 msgid "Sets time before message disappears. Ignored if persistence is enabled."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:93
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-braille.md:97
 msgid "**Default value:** 5"
 msgstr ""

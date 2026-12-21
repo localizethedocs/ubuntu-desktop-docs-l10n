@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,28 +31,36 @@ msgstr ""
 msgid "Adjust the speed of the mouse and touchpad"
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:13
+#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-"
+"impairments/adjust-the-speed-of-the-mouse-and-touchpad)."
+msgstr ""
+
+#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:17
 msgid ""
 "If your pointer moves too fast or slow when you move your mouse or use your "
 "touchpad, you can adjust the pointer speed for these devices."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:15
+#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:19
 msgid "Open the Activities overview and start typing **mouse & touchpad**."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:16
+#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:20
 msgid "Click {guilabel}`Mouse & Touchpad` to open the panel."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:17
+#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:21
 msgid ""
 "Adjust the {guilabel}`Pointer Speed` slider until the pointer motion is "
 "comfortable for you. Sometimes the most comfortable settings for one type of "
 "device are not the best for the other."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:20
+#: ../../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad.md:24
 msgid ""
 "The {guilabel}`Touchpad` section only appears if your system has a touchpad, "
 "while the {guilabel}`Mouse` section is only visible when a mouse is "

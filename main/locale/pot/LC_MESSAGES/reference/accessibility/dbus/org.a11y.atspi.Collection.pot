@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,29 +21,37 @@ msgstr ""
 msgid "org.a11y.atspi.Collection"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:3
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Collection)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:7
 msgid "Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:5
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:9
 msgid ""
 "An ordered list of accessible objects, used to avoid iteration or client-"
 "side search of the object tree."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:7
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:11
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:9
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:13
 msgid "org.a11y.atspi.Collection.GetMatches"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:11
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:15
 msgid "Gets all objects from the collection matching a given `rule`."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:15
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:19
 msgid ""
 "GetMatches (\n"
 "  IN rule (aiia{ss}iaiiasib),\n"
@@ -54,17 +62,17 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:23
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:27
 msgid "org.a11y.atspi.Collection.GetMatchesTo"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:25
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:29
 msgid ""
 "Gets all objects from the collection, after `current_object`, matching a "
 "given `rule`."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:29
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:33
 msgid ""
 "GetMatchesTo (\n"
 "  IN current_object o,\n"
@@ -78,17 +86,17 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:40
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:44
 msgid "org.a11y.atspi.Collection.GetMatchesFrom"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:42
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:46
 msgid ""
 "Gets all objects from the collection, before `current_object`, matching a "
 "given `rule`."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:46
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:50
 msgid ""
 "GetMatchesFrom (\n"
 "  IN current_object o,\n"
@@ -101,15 +109,15 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:56
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:60
 msgid "org.a11y.atspi.Collection.GetActiveDescendant"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:62
 msgid "Get an active descendant of the given object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:62
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Collection.md:66
 msgid ""
 "GetActiveDescendant (\n"
 "  OUT unnamed_arg0 (so)\n"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -30,18 +30,26 @@ msgstr ""
 msgid "Start an application at login"
 msgstr ""
 
-#: ../../../how-to/start-an-application-at-login.md:13
-msgid "You can set any application to start automatically at login."
-msgstr ""
-
-#: ../../../how-to/start-an-application-at-login.md:15
-msgid "Go to {menuselection}`Settings --> Apps`."
+#: ../../../how-to/start-an-application-at-login.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/start-an-"
+"application-at-login)."
 msgstr ""
 
 #: ../../../how-to/start-an-application-at-login.md:17
-msgid "Select the application that you want to start automatically."
+msgid "You can set any application to start automatically at login."
 msgstr ""
 
 #: ../../../how-to/start-an-application-at-login.md:19
+msgid "Go to {menuselection}`Settings --> Apps`."
+msgstr ""
+
+#: ../../../how-to/start-an-application-at-login.md:21
+msgid "Select the application that you want to start automatically."
+msgstr ""
+
+#: ../../../how-to/start-an-application-at-login.md:23
 msgid "Enable {guilabel}`Autostart`."
 msgstr ""

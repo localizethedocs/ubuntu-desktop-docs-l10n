@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,15 @@ msgstr ""
 msgid "Install an application"
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:13
+#: ../../../how-to/software/install-an-application.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/software/packages/install-an-"
+"application)."
+msgstr ""
+
+#: ../../../how-to/software/install-an-application.md:17
 msgid ""
 "An application is software that has a graphical user interface (GUI). The "
 "Ubuntu Desktop team has chosen a default set of applications that we think "
@@ -40,7 +48,7 @@ msgid ""
 "application, you can use *App Center*."
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:15
+#: ../../../how-to/software/install-an-application.md:19
 msgid ""
 "Applications are available in {ref}`two formats <snap-and-deb-packages>`: "
 "snap packages (\"snaps\") and Debian packages (\"debs\"). Some applications "
@@ -48,41 +56,41 @@ msgid ""
 "in App Center."
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:18
+#: ../../../how-to/software/install-an-application.md:22
 msgid ""
 "You can also use App Center to install software that doesn't have any GUI, "
 "too."
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:21
+#: ../../../how-to/software/install-an-application.md:25
 msgid "To install an application:"
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:23
+#: ../../../how-to/software/install-an-application.md:27
 msgid ""
 "Click the App Center icon in the Dock, or search for *Software* in the "
 "Activities search bar."
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:25
+#: ../../../how-to/software/install-an-application.md:29
 msgid ""
 "When App Center launches, search for an application, or select a category "
 "and find an application from the list."
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:27
+#: ../../../how-to/software/install-an-application.md:31
 msgid ""
 "Select the application that you want to install and click {guilabel}"
 "`Install`."
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:29
+#: ../../../how-to/software/install-an-application.md:33
 msgid ""
 "App Center asks you to enter your password. Once you've done that, the "
 "installation begins."
 msgstr ""
 
-#: ../../../how-to/software/install-an-application.md:31
+#: ../../../how-to/software/install-an-application.md:35
 msgid ""
 "The installation usually finishes quickly, but it might take a while if you "
 "have a slow Internet connection."

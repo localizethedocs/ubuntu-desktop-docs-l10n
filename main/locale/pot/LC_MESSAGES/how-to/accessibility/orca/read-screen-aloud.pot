@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,23 +31,31 @@ msgstr ""
 msgid "Read the screen aloud"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:13
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-"
+"impairments/read-screen-aloud)."
+msgstr ""
+
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:17
 msgid "You can enable the Orca screen reader, which speaks the user interface."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:15
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:19
 msgid ""
 "To learn its basic control, go to {ref}`get-started-with-the-screen-reader`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:19
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:23
 msgid ""
 "Ubuntu Desktop might present some challenges when using the screen reader. "
 "If you experience difficulty, refer to {ref}`improve-screen-reader-"
 "usability`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:20
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:24
 msgid "Start Orca:"
 msgstr ""
 
@@ -55,11 +63,11 @@ msgstr ""
 msgid "With a keyboard shortcut"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:27
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:31
 msgid "Press {kbd}`Super+Alt+S`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:29
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:33
 msgid "You can also use this shortcut at the login screen."
 msgstr ""
 
@@ -67,13 +75,13 @@ msgstr ""
 msgid "In the accessibility menu"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:35
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:39
 msgid ""
 "In the {ref}`accessibility menu <find-the-accessibility-menu>` in the top "
 "bar, select {guilabel}`Screen Reader`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:37
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:41
 msgid "You can also use this menu at the login screen."
 msgstr ""
 
@@ -81,23 +89,23 @@ msgstr ""
 msgid "Using Settings"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:43
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:47
 msgid "Open the Activities overview and start typing **accessibility**."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:44
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:48
 msgid "Click {guilabel}`Accessibility` to open the panel."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:45
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:49
 msgid "Open the {guilabel}`Seeing` section."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:46
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:50
 msgid "Enable the {guilabel}`Screen Reader` option."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:49
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:53
 msgid ""
 "Listen to the Orca help. Orca tells you its version and gives you pointers "
 "on how to use the screen reader:"
@@ -107,7 +115,7 @@ msgstr ""
 msgid "Laptop layout"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:56
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:60
 msgid "{kbd}`CapsLock+H`"
 msgstr ""
 
@@ -115,49 +123,49 @@ msgstr ""
 msgid "Desktop layout"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:62
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:66
 msgid "{kbd}`Insert+H`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:65
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:69
 msgid "To exit help mode, press {kbd}`Esc`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:67
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:71
 msgid ""
 "If you use Firefox, close it and reopen it. Orca can then read the browser "
 "content."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:70
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:74
 msgid "The screen reader stays active the next time that you log in."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:73
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:77
 msgid "Installing the screen reader"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:75
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:79
 msgid ""
 "Orca is installed by default on Ubuntu Desktop. If you're using a custom "
 "desktop or package set, Orca might not be installed. Install it using the "
 "following command:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:86
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:90
 msgid "Controlling the screen reader"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:88
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:92
 msgid ""
 "The Orca screen reader recognizes many keyboard commands to navigate the "
 "user interface, interact with windows and read documents:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:90
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:94
 msgid "{ref}`navigate-the-screen-using-the-screen-reader`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-aloud.md:91
+#: ../../../how-to/accessibility/orca/read-screen-aloud.md:95
 msgid "{ref}`read-documents-and-web-pages-using-the-screen-reader`"
 msgstr ""

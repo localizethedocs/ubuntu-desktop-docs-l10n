@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,44 +27,52 @@ msgstr ""
 msgid "Chat preferences"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:9
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:10
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-"
+"preferences/orca-preferences-chat)."
+msgstr ""
+
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:13
 msgid ""
 "The following options allow you to customize how Orca behaves when providing "
 "access to instant messaging and internet relay chat clients."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:11
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:15
 msgid "Speak chatroom name"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:13
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:17
 msgid ""
 "If this checkbox is checked, Orca will prefix incoming messages with the "
 "name of the room or buddy they came from, unless they came from the "
 "currently-focused conversation."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:15
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:21
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:19
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:25
 msgid "**Default value:** not checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:17
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:21
 msgid "Announce when your buddies are typing"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:19
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:23
 msgid ""
 "If this checkbox is checked, and if Orca has sufficient information "
 "identifying that your buddy is typing, Orca will announce changes in typing "
 "status."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:23
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:27
 msgid "Provide chat room specific message histories"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:25
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:29
 msgid ""
 "If this checkbox is checked, Orca's commands for reviewing recent messages "
 "will only apply to the currently-focused conversation. Otherwise, the "
@@ -72,32 +80,32 @@ msgid ""
 "conversation they came from."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:27
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:31
 msgid "**Default value**: not checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:29
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:33
 msgid "Speak messages from"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:31
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:35
 msgid ""
 "This group of radio buttons allows you to control under what circumstances "
 "Orca will present an incoming message to you. Your choices are:"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:33
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:37
 msgid "All channels"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:35
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:39
 msgid "A channel only if its window is active"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:37
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:41
 msgid "All channels when any chat window is active"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:39
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-chat.md:43
 msgid "**Default value:** all channels"
 msgstr ""

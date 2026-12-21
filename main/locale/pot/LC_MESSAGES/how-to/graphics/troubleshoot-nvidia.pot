@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,80 +31,88 @@ msgstr ""
 msgid "Troubleshoot your NVIDIA GPU and drivers"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:13
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-"
+"drivers/troubleshoot-nvidia)."
+msgstr ""
+
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:17
 msgid "You can monitor the state of your NVIDIA GPU and resolve common issues."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:15
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:19
 msgid ""
 "This guide assumes that you're using the proprietary NVIDIA drivers. Refer "
 "to {ref}`install-nvidia-drivers` first."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:17
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:21
 msgid "Install NVIDIA monitoring and troubleshooting tools"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:19
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:23
 msgid "The following tools are available:"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:21
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:25
 msgid "`nvidia-bug-report.sh`"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:22
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:26
 msgid ""
 "Collects diagnostic information into a compressed report, useful when filing "
 "bug reports with NVIDIA."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:24
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:28
 msgid "`nvidia-debugdump`"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:25
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:29
 msgid ""
 "Extracts internal GPU debug data, mainly used by NVIDIA support for low-"
 "level driver debugging."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:27
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:31
 msgid "`nvidia-smi`"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:28
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:32
 msgid "Monitors your GPU utilization, memory usage, fan speed and clock speed."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:30
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:34
 msgid ""
 "For details, refer to [System Management Interface SMI](https://"
 "developer.nvidia.com/system-management-interface)."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:32
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:36
 msgid "`nvidia-xconfig`"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:33
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:37
 msgid ""
 "Generates the X11 server configuration (`xorg.conf`) for NVIDIA driver "
 "settings. Only for legacy Desktop systems."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:35
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:39
 msgid ""
 "Install the tools from the package matching your driver version. For "
 "example, on a Server system using the driver version 535:"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:46
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:50
 msgid "Driver/library version mismatch error"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:48
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:80
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:52
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:84
 msgid ""
 "If you encounter the following error when running the `nvidia-smi` command:"
 msgstr ""
@@ -113,7 +121,7 @@ msgstr ""
 msgid "Failed to initialize NVML: Driver/library version mismatch"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:55
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:59
 msgid ""
 "This typically indicates that the user-space driver packages were upgraded "
 "while the kernel module is still on the older version (for example, the "
@@ -122,7 +130,7 @@ msgid ""
 "the kernel logs:"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:65
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:69
 msgid "Look for error messages similar to:"
 msgstr ""
 
@@ -134,13 +142,13 @@ msgid ""
 "NVRM: components have the same version."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:75
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:79
 msgid ""
 "**Solution**: Rebooting the system will load the updated kernel module and "
 "bring the versions back in sync."
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:78
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:82
 msgid "No devices were found error"
 msgstr ""
 
@@ -148,19 +156,19 @@ msgstr ""
 msgid "No devices were found"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:87
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:91
 msgid ""
 "This may occur if the open-source NVIDIA kernel driver [`nouveau`](https://"
 "nouveau.freedesktop.org/) is pre-installed and loaded, which conflicts with "
 "the proprietary NVIDIA driver. To check whether `nouveau` is loaded:"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:97
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:101
 msgid ""
 "**Solution**: If `nouveau` kernel module is loaded, blocklist it and rebuild "
 "the `initramfs`:"
 msgstr ""
 
-#: ../../../how-to/graphics/troubleshoot-nvidia.md:110
+#: ../../../how-to/graphics/troubleshoot-nvidia.md:114
 msgid "Then reboot the system for the changes to take effect."
 msgstr ""

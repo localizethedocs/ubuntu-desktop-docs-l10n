@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,17 +27,25 @@ msgstr ""
 msgid "About Ubuntu Desktop"
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:10
+#: ../../../explanation/about-ubuntu-desktop.md:11
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/explanation/about-ubuntu/about-"
+"ubuntu-desktop)."
+msgstr ""
+
+#: ../../../explanation/about-ubuntu-desktop.md:14
 msgid ""
 "Ubuntu Desktop is the most popular open-source operating system powering "
 "millions of PCs and laptops around the world."
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:12
+#: ../../../explanation/about-ubuntu-desktop.md:16
 msgid "What can it do?"
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:14
+#: ../../../explanation/about-ubuntu-desktop.md:18
 msgid ""
 "Ubuntu Desktop supports all your daily computing needs. It offers "
 "applications for web browsing, messaging, gaming and content creation, "
@@ -45,11 +53,11 @@ msgid ""
 "platform for all major IDEs, game development tools and AI/ML software."
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:16
+#: ../../../explanation/about-ubuntu-desktop.md:20
 msgid "How is it different?"
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:18
+#: ../../../explanation/about-ubuntu-desktop.md:22
 msgid ""
 "Compared to other mainstream operating systems, Ubuntu Desktop prioritizes "
 "your privacy and security. It's free to download, use, modify and share. "
@@ -58,17 +66,17 @@ msgid ""
 "commercial support, Ubuntu Desktop is a reliable and predictable platform."
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:20
+#: ../../../explanation/about-ubuntu-desktop.md:24
 msgid "Is it for me?"
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:22
+#: ../../../explanation/about-ubuntu-desktop.md:26
 msgid ""
 "Ubuntu Desktop is used by millions of users at home, for development and in "
 "enterprise. Anyone with a laptop or a PC is welcome to use Ubuntu Desktop."
 msgstr ""
 
-#: ../../../explanation/about-ubuntu-desktop.md:24
+#: ../../../explanation/about-ubuntu-desktop.md:28
 msgid ""
 "If you aren't sure, you can try Ubuntu Desktop without making any permanent "
 "changes on your computer: {ref}`run it from a USB stick <try-ubuntu-"

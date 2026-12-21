@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,14 @@ msgstr ""
 msgid "Accessibility"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:13
+#: ../../../how-to/accessibility/index.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/)."
+msgstr ""
+
+#: ../../../how-to/accessibility/index.md:17
 msgid ""
 "Ubuntu aims at making the operating system, and its derivatives, usable by "
 "as many people as possible across ages, languages and physical abilities. "
@@ -41,20 +48,20 @@ msgid ""
 "and special needs, and to interact with common assistive devices."
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:22
+#: ../../../how-to/accessibility/index.md:26
 msgid "Visual impairments"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:24
+#: ../../../how-to/accessibility/index.md:28
 msgid "Blindness"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:26
+#: ../../../how-to/accessibility/index.md:30
 msgid ""
 "Orca is screen reading software suitable for vision impaired and blind users."
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:28
+#: ../../../how-to/accessibility/index.md:32
 msgid ""
 "Orca is an assistive technology for people with visual impairments. Using "
 "various combinations of speech synthesis and Braille, Orca helps provide "
@@ -62,38 +69,38 @@ msgid ""
 "service provider interface (AT-SPI), e.g. the GNOME desktop."
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:36
+#: ../../../how-to/accessibility/index.md:40
 msgid "Low vision"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:48
+#: ../../../how-to/accessibility/index.md:52
 msgid "Hearing impairments"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:58
+#: ../../../how-to/accessibility/index.md:62
 msgid "Mobility impairments"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:60
+#: ../../../how-to/accessibility/index.md:64
 msgid "Mouse movement"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:69
+#: ../../../how-to/accessibility/index.md:73
 msgid "Clicking and dragging"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:79
+#: ../../../how-to/accessibility/index.md:83
 msgid "Keyboard use"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:92
+#: ../../../how-to/accessibility/index.md:96
 msgid "Additional resources"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:94
+#: ../../../how-to/accessibility/index.md:98
 msgid "{ref}`what-is-the-menu-key`"
 msgstr ""
 
-#: ../../../how-to/accessibility/index.md:95
+#: ../../../how-to/accessibility/index.md:99
 msgid "{ref}`accessibility-stack`"
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,19 +21,27 @@ msgstr ""
 msgid "org.a11y.atspi.Registry"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:5
-msgid "Methods"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Registry)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:7
-msgid "org.a11y.atspi.Registry.RegisterEvent"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:9
+msgid "Methods"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:11
+msgid "org.a11y.atspi.Registry.RegisterEvent"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:15
 msgid ""
 "RegisterEvent (\n"
 "  IN event s,\n"
@@ -42,54 +50,54 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:17
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:21
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:35
 msgid "event"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:19
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:23
 msgid "properties"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:21
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:25
 msgid "app_bus_name"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:23
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:27
 msgid "org.a11y.atspi.Registry.DeregisterEvent"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:27
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:31
 msgid ""
 "DeregisterEvent (\n"
 "  IN event s\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:33
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:37
 msgid "org.a11y.atspi.Registry.GetRegisteredEvents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:37
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:41
 msgid ""
 "GetRegisteredEvents (\n"
 "  OUT events a(ss)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:41
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:45
 msgid "events"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:47
 msgid "Signals"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:45
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:49
 msgid "org.a11y.atspi.Registry::EventListenerRegistered"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:49
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:53
 msgid ""
 "EventListenerRegistered (\n"
 "  bus s,\n"
@@ -97,21 +105,21 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:54
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:67
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:71
 msgid "bus"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:56
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:69
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:60
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:73
 msgid "path"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:62
 msgid "org.a11y.atspi.Registry::EventListenerDeregistered"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:62
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Registry.md:66
 msgid ""
 "EventListenerDeregistered (\n"
 "  bus s,\n"

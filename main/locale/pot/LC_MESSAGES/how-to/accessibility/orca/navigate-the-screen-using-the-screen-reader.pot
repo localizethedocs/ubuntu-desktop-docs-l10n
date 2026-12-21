@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,44 +31,52 @@ msgstr ""
 msgid "Navigate the screen using the screen reader"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:13
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-"
+"impairments/navigate-the-screen-using-the-screen-reader)."
+msgstr ""
+
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:17
 msgid ""
 "You can use the following screen reader commands to identify windows, "
 "interact with interface elements and read text in applications."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:15
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:19
 msgid ""
 "To start the screen reader and learn its basic control, go to {ref}`get-"
 "started-with-the-screen-reader`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:19
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:23
 msgid ""
 "Ubuntu Desktop might present some challenges when using the screen reader. "
 "If you experience difficulty, refer to {ref}`improve-screen-reader-"
 "usability`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:19
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:23
 msgid "Where am I?"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:21
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:25
 msgid ""
 "Orca provides context-sensitive commands that describe the active window and "
 "the active object on the screen."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:23
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:27
 msgid "Window information"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:25
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:29
 msgid "Find out which window is active."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:27
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:31
 msgid "Present the title bar:"
 msgstr ""
 
@@ -76,7 +84,7 @@ msgstr ""
 msgid "Laptop layout"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:34
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:38
 msgid "{kbd}`CapsLock+/`"
 msgstr ""
 
@@ -84,64 +92,64 @@ msgstr ""
 msgid "Desktop layout"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:40
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:44
 msgid "{kbd}`Insert+Enter` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:43
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:47
 msgid "Present the status bar:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:50
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:54
 msgid "{kbd}`CapsLock` + double-press {kbd}`/`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:56
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:60
 msgid "{kbd}`Insert` + double-press {kbd}`Enter` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:59
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:63
 msgid "Basic information"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:61
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:65
 msgid ""
 "You can ask Orca for the _basic Where Am I_ with any object on the screen. "
 "For most widgets, Orca at least tells you the label or name, the type or "
 "role of the widget, and the mnemonic or accelerator key if they exist."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:63
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:67
 msgid ""
 "For example, in tables, basic Where Am I gives you details about the table "
 "cell that you are in. In text, it presents the current line along with any "
 "text which is selected."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:65
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:69
 msgid "Perform basic Where Am I:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:72
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:76
 msgid "{kbd}`CapsLock+Enter`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:78
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:82
 msgid "{kbd}`Insert+Enter`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:81
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:85
 msgid "Detailed information"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:83
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:87
 msgid ""
 "Only certain objects provide the _detailed Where Am I_ information. These "
 "objects contain a lot of information that you may wish to know, but only on "
 "demand."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:85
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:89
 msgid ""
 "For example, if you are in the spell checker of an application where Orca "
 "provides enhanced support, the basic Where Am I repeats the spelling error. "
@@ -151,23 +159,23 @@ msgid ""
 "link or the cell coordinates in a table."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:87
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:91
 msgid "Perform detailed Where Am I:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:94
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:98
 msgid "{kbd}`CapsLock` + double-press {kbd}`Enter`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:100
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:104
 msgid "{kbd}`Insert` + double-press {kbd}`Enter`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:105
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:109
 msgid "Examine a window"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:107
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:111
 msgid ""
 "With the **Flat Review** feature, you can review the text and widgets of the "
 "active window. In this mode, Orca treats the window as a two-dimensional "
@@ -176,13 +184,13 @@ msgid ""
 "window elements that are currently off-screen."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:109
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:113
 msgid ""
 "You can navigate the \"flattened\" content by line, by word, by character, "
 "and by object."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:111
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:115
 msgid ""
 "When you enter Flat Review mode, it captures the state of the window at that "
 "moment. If the content of the window changes, Flat Review doesn't update "
@@ -190,379 +198,379 @@ msgid ""
 "Review off and back on."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:113
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:117
 msgid ""
 "If you use the application's navigation commands to move the caret or to "
 "give focus to another object, you automatically leave Flat Review."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:115
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:119
 msgid "Toggle Flat Review (refreshes the window content):"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:122
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:126
 msgid "{kbd}`CapsLock+P`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:128
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:132
 msgid "{kbd}`Insert+-` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:131
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:135
 msgid "Review the current item or widget:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:138
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:142
 msgid "{kbd}`CapsLock+Ctrl+K`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:144
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:148
 msgid "{kbd}`Insert+5` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:147
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:151
 msgid "Use Say All to review the current dialog or window:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:154
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:158
 msgid "{kbd}`CapsLock` + double-press {kbd}`;`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:160
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:164
 msgid "Double-press {kbd}`+` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:164
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:168
 msgid "Review the window by line"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:166
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:170
 msgid "First line (the \"home\" position):"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:173
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:177
 msgid "{kbd}`CapsLock+Ctrl+U`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:179
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:183
 msgid "{kbd}`Insert+7` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:182
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:186
 msgid "Previous line:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:189
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:193
 msgid "{kbd}`CapsLock+U`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:195
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:199
 msgid "{kbd}`7` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:198
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:202
 msgid "Current line:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:205
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:209
 msgid "{kbd}`CapsLock+I`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:211
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:215
 msgid "{kbd}`8` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:214
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:218
 msgid "Spell current line:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:221
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:225
 msgid "{kbd}`CapsLock` + double-press {kbd}`I`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:227
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:231
 msgid "Double-press {kbd}`8` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:230
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:234
 msgid "Phonetically spell current line:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:237
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:241
 msgid "{kbd}`CapsLock` + triple-press {kbd}`I`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:243
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:247
 msgid "Triple-press {kbd}`8` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:246
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:250
 msgid "Next line:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:253
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:257
 msgid "{kbd}`CapsLock+O`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:259
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:263
 msgid "{kbd}`9` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:262
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:266
 msgid "Last line (the \"end\" position):"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:269
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:273
 msgid "{kbd}`CapsLock+Ctrl+O`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:275
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:279
 msgid "{kbd}`Insert+9` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:278
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:282
 msgid "Review the window by word"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:280
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:284
 msgid "Word above:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:287
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:291
 msgid "{kbd}`CapsLock+Ctrl+J`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:293
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:297
 msgid "{kbd}`Insert+4` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:296
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:300
 msgid "Previous word:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:303
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:307
 msgid "{kbd}`CapsLock+J`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:309
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:313
 msgid "{kbd}`4` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:312
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:316
 msgid "Current word:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:319
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:323
 msgid "{kbd}`CapsLock+K`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:325
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:329
 msgid "{kbd}`5` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:328
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:332
 msgid "Spell current word:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:335
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:339
 msgid "{kbd}`CapsLock` + double-press {kbd}`K`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:341
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:345
 msgid "Double-press {kbd}`5` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:344
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:348
 msgid "Phonetically spell current word:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:351
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:355
 msgid "{kbd}`CapsLock` + triple-press {kbd}`K`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:357
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:361
 msgid "Triple-press {kbd}`5` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:360
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:364
 msgid "Next word:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:367
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:371
 msgid "{kbd}`CapsLock+L`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:373
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:377
 msgid "{kbd}`6` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:376
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:380
 msgid "Word below:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:383
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:387
 msgid "{kbd}`CapsLock+Ctrl+L`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:389
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:393
 msgid "{kbd}`Insert+6` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:392
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:396
 msgid "Review the window by character"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:394
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:398
 msgid "Previous character:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:401
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:405
 msgid "{kbd}`CapsLock+M`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:407
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:411
 msgid "{kbd}`1` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:410
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:414
 msgid "Current character:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:417
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:421
 msgid "{kbd}`CapsLock+,`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:423
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:427
 msgid "{kbd}`2` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:426
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:430
 msgid "Phonetically speak current character:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:433
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:437
 msgid "{kbd}`CapsLock` + double-press {kbd}`,`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:439
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:443
 msgid "Double-press {kbd}`2` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:442
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:446
 msgid "Speak the Unicode value of the current character:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:449
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:453
 msgid "{kbd}`CapsLock` + triple-press {kbd}`,`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:455
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:459
 msgid "Triple-press {kbd}`2` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:458
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:462
 msgid "Next character:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:465
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:469
 msgid "{kbd}`CapsLock+.`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:471
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:475
 msgid "{kbd}`3` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:474
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:478
 msgid "Last character on the current line:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:481
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:485
 msgid "{kbd}`CapsLock+Ctrl+M`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:487
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:491
 msgid "{kbd}`Insert+1` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:491
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:495
 msgid "Find objects in a window"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:493
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:497
 msgid ""
 "You can use Orca's Find feature to quickly locate objects that are visible "
 "on-screen within the current window."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:495
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:499
 msgid ""
 "Orca Find is based on the {ref}`Flat Review <orca-examine-a-window>` feature."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:497
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:501
 msgid "Open the Orca Find dialog:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:504
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:508
 msgid "{kbd}`CapsLock+[`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:510
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:514
 msgid "{kbd}`Delete` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:513
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:517
 msgid "A dialog box opens. Enter the search term."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:515
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:519
 msgid ""
 "You can specify several options such as case sensitivity, where the search "
 "starts or whether it wraps around the end of the document back to the start."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:517
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:521
 msgid ""
 "When the search finds a match, Flat Review automatically activates and the "
 "matching item or text becomes the current review item."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:519
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:523
 msgid ""
 "Note that the search doesn't modify the focus within the application and it "
 "doesn't reposition the caret. If you need to accomplish either, please see "
 "Orca's Mouse/Pointer-Related Commands."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:521
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:525
 msgid "You can quickly search for the next or previous match:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:523
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:527
 msgid "Move flat review to the next instance of a string:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:530
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:534
 msgid "{kbd}`CapsLock+]`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:536
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:540
 msgid "{kbd}`Insert+Delete` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:539
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:543
 msgid "Move flat review to the previous instance of a string:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:546
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:550
 msgid "{kbd}`CapsLock+Ctrl+]`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:552
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:556
 msgid "{kbd}`Insert+Shift+Delete` on the numeric keypad"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:556
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:560
 msgid ""
 "<!--\n"
 "This feature doesn't work at all and leaves Orca in a stuck, unusable state. "
@@ -604,62 +612,62 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:583
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:587
 msgid "Bookmark an object for later"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:585
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:589
 msgid ""
 "You can indicate that an object on the screen is of interest and return to "
 "it later."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:587
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:591
 msgid ""
 "Orca provides several commands which can be used to \"bookmark\" a given "
 "object for the purpose of navigating back to it later."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:589
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:593
 msgid "Save a bookmark"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:591
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:595
 msgid ""
 "You can set up to six bookmarks per environment. These can be objects such "
 "as widgets within an application or objects on a web page. You can also save "
 "bookmarks so that they persist between Orca sessions."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:593
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:597
 msgid "Save a bookmark to the numbered slot:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:600
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:604
 msgid "{kbd}`CapsLock+Alt` + a number from {kbd}`1` to {kbd}`6`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:606
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:610
 msgid "{kbd}`Insert+Alt` + a number from {kbd}`1` to {kbd}`6`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:609
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:613
 msgid "Save the defined bookmarks for the application or page:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:616
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:620
 msgid "{kbd}`CapsLock+Alt+B`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:622
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:626
 msgid "{kbd}`Insert+Alt+B`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:625
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:629
 msgid "Return to a bookmark"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:627
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:631
 msgid ""
 "You can navigate to the bookmark later, even if you haven't permanently "
 "saved the bookmarks associated with your current environment. You can find "
@@ -667,7 +675,7 @@ msgid ""
 "like Structural Navigation objects."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:629
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:633
 msgid ""
 "When you select a bookmark, the exact behavior depends on the current "
 "environment. If you are in web content, the caret moves to the bookmark so "
@@ -675,93 +683,93 @@ msgid ""
 "bookmark becomes the current review item."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:631
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:635
 msgid "Go to a specific, numbered bookmark:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:638
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:642
 msgid "{kbd}`CapsLock` + a number from {kbd}`1` to {kbd}`6`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:644
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:648
 msgid "{kbd}`Insert` + a number from {kbd}`1` to {kbd}`6`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:647
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:651
 msgid "Go to the previous bookmark for the application or page:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:654
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:658
 msgid "{kbd}`CapsLock+Shift+B`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:660
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:664
 msgid "{kbd}`Insert+Shift+B`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:663
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:667
 msgid "Go to the next bookmark for the application or page:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:670
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:674
 msgid "{kbd}`CapsLock+B`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:676
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:680
 msgid "{kbd}`Insert+B`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:679
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:683
 msgid "Obtain the time and date"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:681
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:685
 msgid "Say the current time:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:688
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:692
 msgid "{kbd}`CapsLock+T`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:694
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:698
 msgid "{kbd}`Insert+T`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:697
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:701
 msgid "Say today's date:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:704
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:708
 msgid "{kbd}`CapsLock` + double-press {kbd}`T`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:710
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:714
 msgid "{kbd}`Insert` + double-press {kbd}`T`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:714
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:718
 msgid "Read chat room messages"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:716
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:720
 msgid ""
 "In IRC (Internet Relay Chat) clients and other supported chat applications, "
 "you can browse the latest messages:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:723
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:727
 msgid "{kbd}`CapsLock` + {kbd}`F1` through {kbd}`F9`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:729
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:733
 msgid "{kbd}`Insert` + {kbd}`F1` through {kbd}`F9`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:733
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:737
 msgid "Keyboard navigation shortcuts"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:735
+#: ../../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader.md:739
 msgid ""
 "For keyboard shortcuts that launch applications, switch between desktop "
 "elements and navigate desktop menus, refer to {ref}`navigate-the-interface-"

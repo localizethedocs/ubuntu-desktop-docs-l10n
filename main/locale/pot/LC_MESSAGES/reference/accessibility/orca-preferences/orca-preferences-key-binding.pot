@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,49 +27,57 @@ msgstr ""
 msgid "Key bindings preferences"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:9
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:10
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-"
+"preferences/orca-preferences-key-binding)."
+msgstr ""
+
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:13
 msgid "Orca Modifier Keys"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:11
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:15
 msgid ""
 "The Screen Reader Modifier Key(s) combo box allows you to select which key "
 "or keys will serve as the Orca Modifier. The available options are:"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:13
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:17
 msgid "KP_Insert (the same key as the {kbd}`0` on the numeric keypad)"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:15
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:19
 msgid "Insert"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:17
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:21
 msgid "Insert, KP_Insert"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:19
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:23
 msgid "Caps_Lock"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:21
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:25
 msgid "Key bindings table"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:23
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:27
 msgid ""
 "The key bindings table provides a list of Orca operations and the keys that "
 "are bound to them."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:25
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:29
 msgid ""
 "The **Command** column contains a description of the Orca command to be "
 "performed."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:27
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:31
 msgid ""
 "The **Key Binding** column contains the keyboard shortcut currently assigned "
 "to the Orca command. You can modify the value of this column by pressing "
@@ -77,17 +85,17 @@ msgid ""
 "`Return` again."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:29
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:33
 msgid ""
 "The **Modified** column serves both as an indicator to what has been changed "
 "and as a way to restore the default bindings associated with that command."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:31
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:35
 msgid "Unbound commands"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:33
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-key-binding.md:37
 msgid ""
 "Beneath the list of Orca keybindings, you will find a group of unbound "
 "commands. These are commands can be useful for some users but are unassigned "

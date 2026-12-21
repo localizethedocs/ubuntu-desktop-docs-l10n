@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,15 @@ msgstr ""
 msgid "Install Ubuntu Desktop"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:14
+#: ../../../tutorial/install-ubuntu-desktop.md:15
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/tutorial/install-ubuntu/install-"
+"ubuntu-desktop)."
+msgstr ""
+
+#: ../../../tutorial/install-ubuntu-desktop.md:18
 msgid ""
 "<!--\n"
 "Original source: <https://discourse.ubuntu.com/t/install-ubuntu-desktop/"
@@ -40,13 +48,13 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:19
+#: ../../../tutorial/install-ubuntu-desktop.md:23
 msgid ""
 "In this tutorial, we'll download and install Ubuntu Desktop 26.04 LTS on "
 "your laptop or PC."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:21
+#: ../../../tutorial/install-ubuntu-desktop.md:25
 msgid ""
 "If you've never installed an operating system, don't worry: Ubuntu makes the "
 "process very easy. You'll encounter a guided installer that will ask you a "
@@ -55,23 +63,23 @@ msgid ""
 "Ubuntu installation. No deep technical knowledge is required."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:23
+#: ../../../tutorial/install-ubuntu-desktop.md:27
 msgid "What you'll need:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:25
+#: ../../../tutorial/install-ubuntu-desktop.md:29
 msgid "A laptop or PC with at least 25GB of storage space."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:27
+#: ../../../tutorial/install-ubuntu-desktop.md:31
 msgid "A flash drive, 8GB or above recommended."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:30
+#: ../../../tutorial/install-ubuntu-desktop.md:34
 msgid "Will Ubuntu work on my computer?"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:32
+#: ../../../tutorial/install-ubuntu-desktop.md:36
 msgid ""
 "While Ubuntu works on a wide range of devices, it's best to use a device "
 "listed on the [Ubuntu certified hardware](https://ubuntu.com/certified?"
@@ -79,7 +87,7 @@ msgid ""
 "tested and confirmed to work well with Ubuntu."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:34
+#: ../../../tutorial/install-ubuntu-desktop.md:38
 msgid ""
 "If you can't see your device there, you can always just {ref}`try-ubuntu-"
 "desktop` and check if everything works as expected."
@@ -100,30 +108,30 @@ msgid ""
 "system using [Multipass](https://documentation.ubuntu.com/multipass/)."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:39
+#: ../../../tutorial/install-ubuntu-desktop.md:43
 msgid ""
 "For guidance on installing Ubuntu on platforms based on architectures other "
 "than x86 (including **ARM** or **RISC-V** boards, such as **Raspberry Pi**), "
 "see {external+hw:doc}`index`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:43
+#: ../../../tutorial/install-ubuntu-desktop.md:47
 msgid "Back up your data"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:45
+#: ../../../tutorial/install-ubuntu-desktop.md:49
 msgid ""
 "If you're installing Ubuntu on a PC or laptop that you've used previously, "
 "back up your data before you start the installation:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:47
+#: ../../../tutorial/install-ubuntu-desktop.md:51
 msgid ""
 "Move any **files** that you want to keep to another storage device, such as "
 "an external disk or a USB drive."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:49
+#: ../../../tutorial/install-ubuntu-desktop.md:53
 msgid ""
 "To back up your **web browser**, connect your browser to an online account, "
 "such as a Firefox account or a Google account. After the Ubuntu "
@@ -131,12 +139,12 @@ msgid ""
 "account. Note that the Safari browser doesn't work on Ubuntu."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:51
+#: ../../../tutorial/install-ubuntu-desktop.md:55
 msgid ""
 "Back up your files from the **USB flash drive**. The drive will be erased."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:54
+#: ../../../tutorial/install-ubuntu-desktop.md:58
 msgid ""
 "<!--\n"
 "The docs/reuse/boot-ubuntu-from-usb.txt file is reused between the live "
@@ -646,81 +654,81 @@ msgstr ""
 msgid "Boot device selection"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:61
+#: ../../../tutorial/install-ubuntu-desktop.md:65
 msgid "Follow the installer"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:63
+#: ../../../tutorial/install-ubuntu-desktop.md:67
 msgid "The Ubuntu Desktop installer opens."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:65
+#: ../../../tutorial/install-ubuntu-desktop.md:69
 msgid "Choose your language."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:67
+#: ../../../tutorial/install-ubuntu-desktop.md:71
 msgid ""
 "![The Choose your language page](/images/installer/choose-your-language.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:67
+#: ../../../tutorial/install-ubuntu-desktop.md:71
 msgid "The Choose your language page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:69
+#: ../../../tutorial/install-ubuntu-desktop.md:73
 msgid "Select any accessibility settings that your require."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:71
+#: ../../../tutorial/install-ubuntu-desktop.md:75
 msgid "![The Accessibility page](/images/installer/accessibility.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:71
+#: ../../../tutorial/install-ubuntu-desktop.md:75
 msgid "The Accessibility page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:73
+#: ../../../tutorial/install-ubuntu-desktop.md:77
 msgid "Select your keyboard layout."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:75
+#: ../../../tutorial/install-ubuntu-desktop.md:79
 msgid "![The Keyboard layout page](/images/installer/keyboard-layout.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:75
+#: ../../../tutorial/install-ubuntu-desktop.md:79
 msgid "The Keyboard layout page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:77
+#: ../../../tutorial/install-ubuntu-desktop.md:81
 msgid "Connect to your network."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:79
+#: ../../../tutorial/install-ubuntu-desktop.md:83
 msgid ""
 "This allows Ubuntu to download updates and third party drivers, such as "
 "NVIDIA graphics drivers, during installation."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:81
+#: ../../../tutorial/install-ubuntu-desktop.md:85
 msgid ""
 "![The Internet connection page](/images/installer/internet-connection.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:81
+#: ../../../tutorial/install-ubuntu-desktop.md:85
 msgid "The Internet connection page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:83
+#: ../../../tutorial/install-ubuntu-desktop.md:87
 msgid ""
 "The network connection is optional. If you can't connect, the Ubuntu "
 "installation will still work."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:85
+#: ../../../tutorial/install-ubuntu-desktop.md:89
 msgid "The installer gives you the choice to try or install Ubuntu."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:87
+#: ../../../tutorial/install-ubuntu-desktop.md:91
 msgid ""
 "If you click {guilabel}`Try Ubuntu`, you can preview Ubuntu without making "
 "any changes to your PC. You can use the preview to test if your hardware "
@@ -728,53 +736,53 @@ msgid ""
 "any time by clicking the {guilabel}`Install Ubuntu` shortcut on the desktop."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:89
+#: ../../../tutorial/install-ubuntu-desktop.md:93
 msgid ""
 "![The Try or install Ubuntu page](/images/installer/try-or-install-"
 "ubuntu.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:89
+#: ../../../tutorial/install-ubuntu-desktop.md:93
 msgid "The Try or install Ubuntu page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:91
+#: ../../../tutorial/install-ubuntu-desktop.md:95
 msgid "To proceed, click {guilabel}`Install Ubuntu`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:94
+#: ../../../tutorial/install-ubuntu-desktop.md:98
 msgid ""
 "Some PCs use Intel RST (Rapid Storage Technology), which is not supported by "
 "Ubuntu. If this is the case, you won't be able to proceed with the "
 "installation unless you disable RST on your machine."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:96
+#: ../../../tutorial/install-ubuntu-desktop.md:100
 msgid ""
 "If you encounter this alert, see {ref}`reconfigure-windows-to-use-ahci` to "
 "resolve the issue. To learn more, see {ref}`intel-rst-during-ubuntu-"
 "installation`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:100
+#: ../../../tutorial/install-ubuntu-desktop.md:104
 msgid "Type of installation"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:102
+#: ../../../tutorial/install-ubuntu-desktop.md:106
 msgid ""
 "Here, you can select how you want to be guided through the installation and "
 "what software you want to install."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:104
+#: ../../../tutorial/install-ubuntu-desktop.md:108
 msgid "Choose between an interactive and automated installation."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:106
+#: ../../../tutorial/install-ubuntu-desktop.md:110
 msgid "The **interactive** option is the standard route for most users."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:108
+#: ../../../tutorial/install-ubuntu-desktop.md:112
 msgid ""
 "With the **automated** installation options, advanced users can define their "
 "installation beforehand to standardize multiple systems and add further "
@@ -786,200 +794,200 @@ msgid ""
 "with-autoinstall-on-ubuntu-desktop-24-04-lts-147a1defb2de)."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:110
+#: ../../../tutorial/install-ubuntu-desktop.md:114
 msgid ""
 "![The Type of installation page](/images/installer/type-of-installation.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:110
+#: ../../../tutorial/install-ubuntu-desktop.md:114
 msgid "The Type of installation page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:112
+#: ../../../tutorial/install-ubuntu-desktop.md:116
 msgid "In this tutorial, we'll follow the **interactive** installation."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:114
+#: ../../../tutorial/install-ubuntu-desktop.md:118
 msgid ""
 "Choose between the {guilabel}`Default selection` and {guilabel}`Extended "
 "selection` options."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:116
+#: ../../../tutorial/install-ubuntu-desktop.md:120
 msgid ""
 "The default installation comes with the basic essentials to get started, "
 "which you can then expand on after install using the App Center. The "
 "extended selection contains additional office tools and utilities."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:118
+#: ../../../tutorial/install-ubuntu-desktop.md:122
 msgid ""
 "You can always install all these applications later if you have an internet "
 "connection."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:120
+#: ../../../tutorial/install-ubuntu-desktop.md:124
 msgid "![The Applications page](/images/installer/applications.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:120
+#: ../../../tutorial/install-ubuntu-desktop.md:124
 msgid "The Applications page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:122
+#: ../../../tutorial/install-ubuntu-desktop.md:126
 msgid ""
 "Here, you can install third-party software. It can improve device support "
 "and performance (for example, NVIDIA graphics drivers) and adds support for "
 "additional media formats."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:124
+#: ../../../tutorial/install-ubuntu-desktop.md:128
 msgid "We recommend that you enable both options."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:126
+#: ../../../tutorial/install-ubuntu-desktop.md:130
 msgid ""
 "![The Optimise your computer page](/images/installer/optimise-your-"
 "computer.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:126
+#: ../../../tutorial/install-ubuntu-desktop.md:130
 msgid "The Optimise your computer page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:129
+#: ../../../tutorial/install-ubuntu-desktop.md:133
 msgid "Disk setup"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:131
+#: ../../../tutorial/install-ubuntu-desktop.md:135
 msgid "Select how Ubuntu should be installed on the disk:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:133
+#: ../../../tutorial/install-ubuntu-desktop.md:137
 msgid ""
 "If you'd like Ubuntu to be the only operating system on your hard drive, "
 "select {guilabel}`Erase disk and install Ubuntu`. This is the easiest option."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:135
+#: ../../../tutorial/install-ubuntu-desktop.md:139
 msgid "{guilabel}`Manual installation` is intended for expert users."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:137
+#: ../../../tutorial/install-ubuntu-desktop.md:141
 msgid ""
 "If your device currently has another operating system installed, you also "
 "have the options to install Ubuntu alongside that system."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:139
+#: ../../../tutorial/install-ubuntu-desktop.md:143
 msgid "![The Disk setup page](/images/installer/disk-setup.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:139
+#: ../../../tutorial/install-ubuntu-desktop.md:143
 msgid "The Disk setup page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:141
+#: ../../../tutorial/install-ubuntu-desktop.md:145
 msgid "Let’s take a moment to review all of the above options in detail."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:143
+#: ../../../tutorial/install-ubuntu-desktop.md:147
 msgid "Erase disk and install Ubuntu"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:145
+#: ../../../tutorial/install-ubuntu-desktop.md:149
 msgid ""
 "If you select this option, Ubuntu takes up the entire disk space on the "
 "selected drive."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:147
+#: ../../../tutorial/install-ubuntu-desktop.md:151
 msgid ""
 "If your PC has multiple hard drives, you can select where Ubuntu is "
 "installed. This option allows you to install Ubuntu alongside an existing OS "
 "as long as they each have their own drive."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:150
+#: ../../../tutorial/install-ubuntu-desktop.md:154
 msgid "Ensure that you're selecting the right drive in this case."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:153
+#: ../../../tutorial/install-ubuntu-desktop.md:157
 msgid "Encrypt your data"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:155
+#: ../../../tutorial/install-ubuntu-desktop.md:159
 msgid ""
 "If you want to encrypt your data, you can enable disk encryption after you "
 "select the {guilabel}`Erase disk and install Ubuntu` option:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:157
+#: ../../../tutorial/install-ubuntu-desktop.md:161
 msgid ""
 "![The Encryption and file system page](/images/installer/encryption-and-file-"
 "system.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:157
+#: ../../../tutorial/install-ubuntu-desktop.md:161
 msgid "The Encryption and file system page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:159
+#: ../../../tutorial/install-ubuntu-desktop.md:163
 msgid "Select a disk encryption method:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:161
+#: ../../../tutorial/install-ubuntu-desktop.md:165
 msgid ""
 "{guilabel}`Encrypt with a passphrase` is the recommended encryption option."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:163
+#: ../../../tutorial/install-ubuntu-desktop.md:167
 msgid ""
 "{guilabel}`Use hardware-backed encryption` is a more convenient encryption "
 "method that only works on recent PCs."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:165
+#: ../../../tutorial/install-ubuntu-desktop.md:169
 msgid "See {ref}`hardware-backed-disk-encryption`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:167
+#: ../../../tutorial/install-ubuntu-desktop.md:171
 msgid ""
 "Other encryption options are available when you click {guilabel}`Advanced "
 "options`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:169
+#: ../../../tutorial/install-ubuntu-desktop.md:173
 msgid "See {ref}`advanced-disk-setup-features`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:171
+#: ../../../tutorial/install-ubuntu-desktop.md:175
 msgid ""
 "Depending on which encryption you've selected, the installer might ask you "
 "to create a passphrase that you'll need to enter during every system startup "
 "to unlock the disk."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:173
+#: ../../../tutorial/install-ubuntu-desktop.md:177
 msgid "![The Disk passphrase page](/images/installer/disk-passphrase.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:173
+#: ../../../tutorial/install-ubuntu-desktop.md:177
 msgid "The Disk passphrase page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:176
+#: ../../../tutorial/install-ubuntu-desktop.md:180
 msgid ""
 "Keep your passphrase safe and don't lose it. Write it down and store it in a "
 "safe place outside of your local system. **You won't be able to recover your "
 "data without the password.**"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:179
+#: ../../../tutorial/install-ubuntu-desktop.md:183
 msgid "Manual partitioning"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:181
+#: ../../../tutorial/install-ubuntu-desktop.md:185
 msgid ""
 "Manual partitioning is designed for **advanced users** who want to create a "
 "specific configuration for their use case. If that's you, we assume that you "
@@ -987,32 +995,32 @@ msgid ""
 "interface."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:183
+#: ../../../tutorial/install-ubuntu-desktop.md:187
 msgid ""
 "Here, you can see all existing drives and partitions. You can create and "
 "manage new partition tables and configurations."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:185
+#: ../../../tutorial/install-ubuntu-desktop.md:189
 msgid ""
 "![The Manual partitioning page](/images/installer/manual-partitioning.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:185
+#: ../../../tutorial/install-ubuntu-desktop.md:189
 msgid "The Manual partitioning page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:187
+#: ../../../tutorial/install-ubuntu-desktop.md:191
 msgid ""
 "If the interface doesn't make sense, we recommend that you pick one of the "
 "automated disk setup options instead."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:189
+#: ../../../tutorial/install-ubuntu-desktop.md:193
 msgid "Installing Ubuntu alongside another operating system"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:191
+#: ../../../tutorial/install-ubuntu-desktop.md:195
 msgid ""
 "If you select this option, you'll be able to select the drive where you want "
 "to install Ubuntu and the amount of disk space that you'd like Ubuntu to "
@@ -1020,34 +1028,34 @@ msgid ""
 "occupy. Ubuntu will preserve all existing files."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:193
+#: ../../../tutorial/install-ubuntu-desktop.md:197
 msgid ""
 "This view automatically selects the largest partition on the drive. For more "
 "control, you can switch to the {guilabel}`Manual partitioning` option."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:195
+#: ../../../tutorial/install-ubuntu-desktop.md:199
 msgid ""
 "![The Install Ubuntu alongside other partitions page](/images/installer/"
 "install-ubuntu-alongside-other-partitions.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:195
+#: ../../../tutorial/install-ubuntu-desktop.md:199
 msgid "The Install Ubuntu alongside other partitions page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:197
+#: ../../../tutorial/install-ubuntu-desktop.md:201
 msgid "Alert: Windows BitLocker is enabled"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:199
+#: ../../../tutorial/install-ubuntu-desktop.md:203
 msgid ""
 "If your device has Windows BitLocker Drive Encryption enabled, the installer "
 "can't access the encrypted Windows installation. Because of that, it can't "
 "install Ubuntu safely alongside Windows."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:201
+#: ../../../tutorial/install-ubuntu-desktop.md:205
 msgid ""
 "<!--\n"
 "If the installer detects BitLocker, it points you to the help.ubuntu.com/"
@@ -1061,16 +1069,16 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:210
+#: ../../../tutorial/install-ubuntu-desktop.md:214
 msgid ""
 "![The BitLocker is enabled page](/images/installer/bitlocker-is-enabled.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:210
+#: ../../../tutorial/install-ubuntu-desktop.md:214
 msgid "The BitLocker is enabled page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:212
+#: ../../../tutorial/install-ubuntu-desktop.md:216
 msgid ""
 "You can either erase Windows and replace it with Ubuntu, or you can disable "
 "BitLocker and install Ubuntu alongside Windows. To disable BitLocker, see "
@@ -1078,301 +1086,301 @@ msgid ""
 "during-ubuntu-installation`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:214
+#: ../../../tutorial/install-ubuntu-desktop.md:218
 msgid ""
 "Alternatively, you can install Ubuntu to a separate, unencrypted disk if "
 "it's available on the system."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:217
+#: ../../../tutorial/install-ubuntu-desktop.md:221
 msgid "User and password"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:219
+#: ../../../tutorial/install-ubuntu-desktop.md:223
 msgid ""
 "On this screen, enter your name and pick a name for your computer as it will "
 "appear on the network. Enter your user name and a strong password."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:221
+#: ../../../tutorial/install-ubuntu-desktop.md:225
 msgid ""
 "You can choose to log in automatically or require a password. If you use "
 "your device while traveling, it's recommended to keep {guilabel}`Require my "
 "password to log in` enabled."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:223
+#: ../../../tutorial/install-ubuntu-desktop.md:227
 msgid ""
 "![The Create your account page](/images/installer/create-your-account.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:223
+#: ../../../tutorial/install-ubuntu-desktop.md:227
 msgid "The Create your account page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:226
+#: ../../../tutorial/install-ubuntu-desktop.md:230
 msgid "Select your timezone"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:228
+#: ../../../tutorial/install-ubuntu-desktop.md:232
 msgid ""
 "Select your location and timezone from the map screen. Ubuntu can detect "
 "your location automatically if you're connected to the internet."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:230
+#: ../../../tutorial/install-ubuntu-desktop.md:234
 msgid ""
 "![The Select your timezone page](/images/installer/select-your-timezone.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:230
+#: ../../../tutorial/install-ubuntu-desktop.md:234
 msgid "The Select your timezone page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:233
+#: ../../../tutorial/install-ubuntu-desktop.md:237
 msgid "Ready to install"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:235
+#: ../../../tutorial/install-ubuntu-desktop.md:239
 msgid ""
 "Here, you can see a summary of your installation configuration. Review  your "
 "setup before clicking {guilabel}`Install`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:237
+#: ../../../tutorial/install-ubuntu-desktop.md:241
 msgid "![The Ready to install page](/images/installer/ready-to-install.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:237
+#: ../../../tutorial/install-ubuntu-desktop.md:241
 msgid "The Ready to install page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:240
+#: ../../../tutorial/install-ubuntu-desktop.md:244
 msgid ""
 "If you choose to import an autoinstall configuration at the start of the "
 "installation process, the installer takes you directly to this screen to "
 "confirm that your configuration is correct."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:243
+#: ../../../tutorial/install-ubuntu-desktop.md:247
 msgid "Once you proceed, Ubuntu begins the installation process."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:246
+#: ../../../tutorial/install-ubuntu-desktop.md:250
 msgid "Complete the installation"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:248
+#: ../../../tutorial/install-ubuntu-desktop.md:252
 msgid "Sit back and enjoy the slideshow as Ubuntu installs in the background."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:250
+#: ../../../tutorial/install-ubuntu-desktop.md:254
 msgid "![The installation slideshow](/images/installer/slideshow.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:250
+#: ../../../tutorial/install-ubuntu-desktop.md:254
 msgid "The installation slideshow"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:252
+#: ../../../tutorial/install-ubuntu-desktop.md:256
 msgid ""
 "Alternatively, you can watch a detailed output of the installation process "
 "by clicking the icon in the lower right corner of the window."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:254
+#: ../../../tutorial/install-ubuntu-desktop.md:258
 msgid ""
 "When the installation has completed, the installer prompts you to restart "
 "your machine. Click {guilabel}`Restart Now`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:256
+#: ../../../tutorial/install-ubuntu-desktop.md:260
 msgid ""
 "![The Installation complete page](/images/installer/installation-"
 "complete.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:256
+#: ../../../tutorial/install-ubuntu-desktop.md:260
 msgid "The Installation complete page"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:258
+#: ../../../tutorial/install-ubuntu-desktop.md:262
 msgid ""
 "When you restart, Ubuntu asks you to remove your USB flash drive from the "
 "device. Then, press {guilabel}`Enter`."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:260
+#: ../../../tutorial/install-ubuntu-desktop.md:264
 msgid ""
 "![The Remove the installation medium prompt](/images/installer/remove-the-"
 "installation-medium.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:260
+#: ../../../tutorial/install-ubuntu-desktop.md:264
 msgid "The Remove the installation medium prompt"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:263
+#: ../../../tutorial/install-ubuntu-desktop.md:267
 msgid "Your new system is starting"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:265
+#: ../../../tutorial/install-ubuntu-desktop.md:269
 msgid "Enter your disk encryption passphrase if you created one."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:267
+#: ../../../tutorial/install-ubuntu-desktop.md:271
 msgid "![The disk passphrase prompt](/images/installer/unlock-disk.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:267
+#: ../../../tutorial/install-ubuntu-desktop.md:271
 msgid "The disk passphrase prompt"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:269
+#: ../../../tutorial/install-ubuntu-desktop.md:273
 msgid "At the login screen, enter your user name and password."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:271
+#: ../../../tutorial/install-ubuntu-desktop.md:275
 msgid "![The Ubuntu login screen](/images/installer/login-screen.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:271
+#: ../../../tutorial/install-ubuntu-desktop.md:275
 msgid "The Ubuntu login screen"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:273
+#: ../../../tutorial/install-ubuntu-desktop.md:277
 msgid "And that’s it. Welcome to your new Ubuntu Desktop!"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:275
+#: ../../../tutorial/install-ubuntu-desktop.md:279
 msgid "![The Ubuntu 26.04 desktop](/images/installer/ubuntu-26-04-desktop.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:275
+#: ../../../tutorial/install-ubuntu-desktop.md:279
 msgid "The Ubuntu 26.04 desktop"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:277
+#: ../../../tutorial/install-ubuntu-desktop.md:281
 msgid "The Initial Setup app will help you with some additional setup options:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:279
+#: ../../../tutorial/install-ubuntu-desktop.md:283
 msgid "Enabling location services."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:281
+#: ../../../tutorial/install-ubuntu-desktop.md:285
 msgid ""
 "Opting into sending device information to Canonical to help improve Ubuntu."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:283
+#: ../../../tutorial/install-ubuntu-desktop.md:287
 msgid "By default, Canonical doesn’t collect device information."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:285
+#: ../../../tutorial/install-ubuntu-desktop.md:289
 msgid "Customizing the color scheme."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:287
+#: ../../../tutorial/install-ubuntu-desktop.md:291
 msgid "Downloading additional apps from App Center."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:290
+#: ../../../tutorial/install-ubuntu-desktop.md:294
 msgid "Don't forget to update"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:292
+#: ../../../tutorial/install-ubuntu-desktop.md:296
 msgid ""
 "It’s always good practice to ensure your system is up to date, especially "
 "after a fresh install."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:294
+#: ../../../tutorial/install-ubuntu-desktop.md:298
 msgid ""
 "The easiest way to do this is via the **Software Updater** app. Search for "
 "Software Updater via the app menu (the Ubuntu icon in the bottom corner of "
 "your screen). It will check for updates and apply them."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:296
+#: ../../../tutorial/install-ubuntu-desktop.md:300
 msgid "![The Ubuntu Software Updater](/images/software-updater.png)"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:296
+#: ../../../tutorial/install-ubuntu-desktop.md:300
 msgid "The Ubuntu Software Updater"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:298
+#: ../../../tutorial/install-ubuntu-desktop.md:302
 msgid "You can also update Ubuntu using the terminal:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:300
+#: ../../../tutorial/install-ubuntu-desktop.md:304
 msgid "Press {kbd}`Ctrl+Alt+T` to bring up a Terminal window."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:302
+#: ../../../tutorial/install-ubuntu-desktop.md:306
 msgid "Type in:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:312
+#: ../../../tutorial/install-ubuntu-desktop.md:316
 msgid "You will be prompted to enter your login password."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:314
+#: ../../../tutorial/install-ubuntu-desktop.md:318
 msgid ""
 "This will check for updates and tell you if there are any that need applying."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:316
+#: ../../../tutorial/install-ubuntu-desktop.md:320
 msgid "To apply any updates, type:"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:326
+#: ../../../tutorial/install-ubuntu-desktop.md:330
 msgid ""
 "Type **Y**, then press {kbd}`Enter` to confirm to finish the update process."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:328
+#: ../../../tutorial/install-ubuntu-desktop.md:332
 msgid ""
 "For details, see [Updating the system with APT](https://"
 "documentation.ubuntu.com/server/tutorial/managing-software/#updating-the-"
 "system-with-apt) in the Ubuntu Server documentation."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:330
+#: ../../../tutorial/install-ubuntu-desktop.md:334
 msgid "You've installed Ubuntu"
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:332
+#: ../../../tutorial/install-ubuntu-desktop.md:336
 msgid "We hope you enjoy your new desktop."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:334
+#: ../../../tutorial/install-ubuntu-desktop.md:338
 msgid ""
 "If you backed up your data, you can now move them back into Ubuntu. If you "
 "backed up your web browser account, log in to synchronize your data."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:336
+#: ../../../tutorial/install-ubuntu-desktop.md:340
 msgid ""
 "Keep your system safe. Consider enabling [Ubuntu Pro](https://ubuntu.com/"
 "pro) in the Security Center to receive extended security updates. Ubuntu Pro "
 "is free for personal use on up to 5 machines."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:338
+#: ../../../tutorial/install-ubuntu-desktop.md:342
 msgid ""
 "If you have any issues, please contact us via the [Ubuntu Discourse](https://"
 "discourse.ubuntu.com/)."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:340
+#: ../../../tutorial/install-ubuntu-desktop.md:344
 msgid ""
 "You can also read the latest news about Ubuntu Desktop on the [Ubuntu Blog]"
 "(https://ubuntu.com/blog/desktop)."
 msgstr ""
 
-#: ../../../tutorial/install-ubuntu-desktop.md:342
+#: ../../../tutorial/install-ubuntu-desktop.md:346
 msgid ""
 "If you need to run both Ubuntu and Windows, you can [install Ubuntu on "
 "Windows Subsystem for Linux (WSL)](https://documentation.ubuntu.com/wsl/"

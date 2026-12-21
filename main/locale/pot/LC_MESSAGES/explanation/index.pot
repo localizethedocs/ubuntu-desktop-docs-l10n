@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,65 +21,72 @@ msgstr ""
 msgid "Explanation"
 msgstr ""
 
-#: ../../../explanation/index.md:4
+#: ../../../explanation/index.md:5
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/explanation/)."
+msgstr ""
+
+#: ../../../explanation/index.md:8
 msgid ""
 "Our explanatory and conceptual guides are written to provide a better "
 "understanding of how Ubuntu Desktop works and how it can be used and "
 "configured."
 msgstr ""
 
-#: ../../../explanation/index.md:6
+#: ../../../explanation/index.md:10
 msgid "Introduction"
 msgstr ""
 
-#: ../../../explanation/index.md:8
+#: ../../../explanation/index.md:12
 msgid ""
 "Learn what Ubuntu Desktop is and what makes it different from other "
 "operating systems."
 msgstr ""
 
-#: ../../../explanation/index.md:16
+#: ../../../explanation/index.md:20
 msgid "User interfaces"
 msgstr ""
 
-#: ../../../explanation/index.md:18
+#: ../../../explanation/index.md:22
 msgid ""
 "Learn about the graphical, command-line and physical user interfaces tied to "
 "Ubuntu Desktop."
 msgstr ""
 
-#: ../../../explanation/index.md:27
+#: ../../../explanation/index.md:31
 msgid "Accessibility"
 msgstr ""
 
-#: ../../../explanation/index.md:29
+#: ../../../explanation/index.md:33
 msgid "Learn how accessibility features work on Ubuntu Desktop."
 msgstr ""
 
-#: ../../../explanation/index.md:37
+#: ../../../explanation/index.md:41
 msgid "Software and package management"
 msgstr ""
 
-#: ../../../explanation/index.md:39
+#: ../../../explanation/index.md:43
 msgid ""
 "Learn how applications and other software are installed on Ubuntu Desktop."
 msgstr ""
 
-#: ../../../explanation/index.md:47
+#: ../../../explanation/index.md:51
 msgid "Security"
 msgstr ""
 
-#: ../../../explanation/index.md:49
+#: ../../../explanation/index.md:53
 msgid ""
 "Learn about the security features of Ubuntu Desktop, including disk "
 "encryption."
 msgstr ""
 
-#: ../../../explanation/index.md:57
+#: ../../../explanation/index.md:61
 msgid "Desktop hardware"
 msgstr ""
 
-#: ../../../explanation/index.md:59
+#: ../../../explanation/index.md:63
 msgid ""
 "Learn about the hardware that you can connect to your system and how it's "
 "supported by Ubuntu Desktop."

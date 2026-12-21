@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,56 +21,64 @@ msgstr ""
 msgid "org.a11y.atspi.Application"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:3
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Application)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:7
 msgid "Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:5
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:9
 msgid ""
 "Interface that must be implemented by the root object of an application."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:7
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:11
 msgid "Properties"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:9
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:13
 msgid "org.a11y.atspi.Application:ToolkitName"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:13
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:17
 msgid "ToolkitName readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:17
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:21
 msgid "Name of the GUI toolkit used by the application, for example GTK or Qt."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:19
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:23
 msgid "org.a11y.atspi.Application:Version"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:23
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:27
 msgid "Version readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:27
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:31
 msgid "Version of the GUI toolkit used by the application."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:29
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:33
 msgid "org.a11y.atspi.Application:AtspiVersion"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:33
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:37
 msgid "AtspiVersion readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:37
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:41
 msgid "Version of the AT-SPI that the application supports."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:39
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:43
 msgid ""
 "<!---\n"
 "Original description: \n"
@@ -81,21 +89,21 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:48
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:52
 msgid "org.a11y.atspi.Application:Id"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:52
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:56
 msgid "Id readwrite i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:56
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:60
 msgid ""
 "A numerical ID of the application, generated when an application uses "
 "``org.a11y.atspi.Socket.Embed`` to register with the accessibility registry."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:62
 msgid ""
 "<!---\n"
 "Original description: \n"
@@ -114,15 +122,15 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:74
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:78
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:76
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:80
 msgid "org.a11y.atspi.Application.GetLocale"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:80
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:84
 msgid ""
 "GetLocale (\n"
 "  IN lctype u,\n"
@@ -130,25 +138,25 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:87
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:91
 msgid ""
 "Returns a locale of the application in a POSIX locale format. Use it to "
 "adjust behavior of the software such as speech output or formatting "
 "according to the application's language and regional settings."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:89
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:93
 msgid "org.a11y.atspi.Application.GetApplicationBusAddress"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:93
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:97
 msgid ""
 "GetApplicationBusAddress (\n"
 "  OUT unnamed_arg0 s\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:99
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Application.md:103
 msgid ""
 "Returns a D-Bus address for the main D-Bus connection of the application."
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,23 +21,31 @@ msgstr ""
 msgid "org.a11y.atspi.Socket"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:5
-msgid "Interface to register an application on the registry."
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Socket)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:7
-msgid "Methods"
+msgid "Description"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:9
-msgid "org.a11y.atspi.Socket.Embed"
+msgid "Interface to register an application on the registry."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:11
+msgid "Methods"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:13
+msgid "org.a11y.atspi.Socket.Embed"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:17
 msgid ""
 "Embed (\n"
 "  IN plug (so),\n"
@@ -45,125 +53,125 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:18
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:66
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:22
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:70
 msgid "for the application\\'s\\' root object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:20
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:24
 msgid ""
 "This is the entry point for an application that wants to register itself "
 "against the accessibility registry. The application\\'s root object, which "
 "it passes in `plug`, must support the org.a11y.atspi.Application interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:25
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:29
 msgid ""
 "When an application calls this method on the registry, the following "
 "handshake happens:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:28
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:32
 msgid "Application calls this method on the registry to identify itself."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:29
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:33
 msgid ""
 "The registry sets the \\\"Id\\\" property on the org.a11y.atspi.Application "
 "interface on the `plug` object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:35
 msgid ""
 "The Embed method returns with the bus name and object path for the "
 "registry\\'s root object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:34
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:38
 msgid "Returns: the bus name and object path of the registry\\'s root object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:36
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:72
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:40
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:76
 msgid "plug"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:38
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:74
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:42
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:78
 msgid ""
 "a string for the unique bus name of the application, and an object   path"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:41
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:91
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:45
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:95
 msgid "socket"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:47
 msgid "org.a11y.atspi.Socket.Embedded"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:47
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:51
 msgid ""
 "Embedded (\n"
 "  IN path s\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:55
 msgid ""
 "This method is called by a socket to inform the plug that it is being "
 "embedded. The plug should register the embedding socket as its parent."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:54
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:58
 msgid "path"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:56
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:60
 msgid "the object path of the socket."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:62
 msgid "org.a11y.atspi.Socket.Unembed"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:62
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:66
 msgid ""
 "Unembed (\n"
 "  IN plug (so)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:68
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:72
 msgid ""
 "Unregisters an application from the accessibility registry. It is not "
 "necessary to call this method; the accessibility registry detects when an "
 "application disconnects from the bus."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:77
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:81
 msgid "Signals {#org.a11y.atspi.Socket Signals}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:79
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:83
 msgid "org.a11y.atspi.Socket::Available"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:83
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:87
 msgid ""
 "Available (\n"
 "  socket (so)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:87
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:91
 msgid ""
 "The accessibility registry emits this signal early during startup, when it "
 "has registered with the D-Bus daemon and is available for calls from "
 "applications."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:93
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Socket.md:97
 msgid "application and object path for the registry\\'s root object."
 msgstr ""

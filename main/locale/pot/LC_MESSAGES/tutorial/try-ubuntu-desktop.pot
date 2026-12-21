@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,35 +31,42 @@ msgstr ""
 msgid "Try Ubuntu Desktop"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:14
+#: ../../../tutorial/try-ubuntu-desktop.md:15
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/tutorial/try-ubuntu-desktop)."
+msgstr ""
+
+#: ../../../tutorial/try-ubuntu-desktop.md:18
 msgid ""
 "In this tutorial, you'll try Ubuntu Desktop 26.04 LTS on your computer "
 "without making any permanent changes. Ubuntu Desktop will run from a USB "
 "drive and your data will be safe."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:17
+#: ../../../tutorial/try-ubuntu-desktop.md:21
 msgid "What you’ll need:"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:19
+#: ../../../tutorial/try-ubuntu-desktop.md:23
 msgid "A laptop or PC."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:21
+#: ../../../tutorial/try-ubuntu-desktop.md:25
 msgid "A flash drive, 8GB or above recommended."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:24
+#: ../../../tutorial/try-ubuntu-desktop.md:28
 msgid "Will Ubuntu work on my computer?"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:26
+#: ../../../tutorial/try-ubuntu-desktop.md:30
 msgid ""
 "You can test Ubuntu from a USB drive on any computer to see if it works."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:28
+#: ../../../tutorial/try-ubuntu-desktop.md:32
 msgid ""
 "You can also try to find your computer on the [Ubuntu certified hardware]"
 "(https://ubuntu.com/certified?q=&category=Laptop&category=Desktop&limit=20) "
@@ -81,14 +88,14 @@ msgid ""
 "system using [Multipass](https://documentation.ubuntu.com/multipass/)."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:33
+#: ../../../tutorial/try-ubuntu-desktop.md:37
 msgid ""
 "For guidance on installing Ubuntu on platforms based on architectures other "
 "than x86 (including **ARM** or **RISC-V** boards, such as **Raspberry Pi**), "
 "see {external+hw:doc}`index`."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:36
+#: ../../../tutorial/try-ubuntu-desktop.md:40
 msgid ""
 "<!--\n"
 "The docs/reuse/boot-ubuntu-from-usb.txt file is reused between the live "
@@ -598,113 +605,113 @@ msgstr ""
 msgid "Boot device selection"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:43
+#: ../../../tutorial/try-ubuntu-desktop.md:47
 msgid "Follow the installer"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:45
+#: ../../../tutorial/try-ubuntu-desktop.md:49
 msgid ""
 "The Ubuntu Desktop installer opens. We'll use it to set a couple of options. "
 "Then we'll close it without installing anything on your computer."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:47
+#: ../../../tutorial/try-ubuntu-desktop.md:51
 msgid "Choose your language."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:49
+#: ../../../tutorial/try-ubuntu-desktop.md:53
 msgid ""
 "![The Choose your language page](/images/installer/choose-your-language.png)"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:49
+#: ../../../tutorial/try-ubuntu-desktop.md:53
 msgid "The Choose your language page"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:51
+#: ../../../tutorial/try-ubuntu-desktop.md:55
 msgid "Select any accessibility settings that your require."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:53
+#: ../../../tutorial/try-ubuntu-desktop.md:57
 msgid "![The Accessibility page](/images/installer/accessibility.png)"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:53
+#: ../../../tutorial/try-ubuntu-desktop.md:57
 msgid "The Accessibility page"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:55
+#: ../../../tutorial/try-ubuntu-desktop.md:59
 msgid "Select your keyboard layout."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:57
+#: ../../../tutorial/try-ubuntu-desktop.md:61
 msgid "![The Keyboard layout page](/images/installer/keyboard-layout.png)"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:57
+#: ../../../tutorial/try-ubuntu-desktop.md:61
 msgid "The Keyboard layout page"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:59
+#: ../../../tutorial/try-ubuntu-desktop.md:63
 msgid "Connect to your network."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:61
+#: ../../../tutorial/try-ubuntu-desktop.md:65
 msgid ""
 "This allows Ubuntu to download updates and third party drivers, such as "
 "NVIDIA graphics drivers, during installation."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:63
+#: ../../../tutorial/try-ubuntu-desktop.md:67
 msgid "It also allows you to use a web browser in the Ubuntu preview."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:65
+#: ../../../tutorial/try-ubuntu-desktop.md:69
 msgid ""
 "![The Internet connection page](/images/installer/internet-connection.png)"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:65
+#: ../../../tutorial/try-ubuntu-desktop.md:69
 msgid "The Internet connection page"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:67
+#: ../../../tutorial/try-ubuntu-desktop.md:71
 msgid ""
 "The network connection is optional. If you can't connect, the Ubuntu preview "
 "will still work."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:69
+#: ../../../tutorial/try-ubuntu-desktop.md:73
 msgid "The installer gives you the choice to try or install Ubuntu."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:71
+#: ../../../tutorial/try-ubuntu-desktop.md:75
 msgid ""
 "Click {guilabel}`Try Ubuntu` so that you can preview Ubuntu without making "
 "any changes to your PC."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:73
+#: ../../../tutorial/try-ubuntu-desktop.md:77
 msgid ""
 "![The Try or install Ubuntu page](/images/installer/try-or-install-"
 "ubuntu.png)"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:73
+#: ../../../tutorial/try-ubuntu-desktop.md:77
 msgid "The Try or install Ubuntu page"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:76
+#: ../../../tutorial/try-ubuntu-desktop.md:80
 msgid "Test the Ubuntu preview"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:78
+#: ../../../tutorial/try-ubuntu-desktop.md:82
 msgid ""
 "The installer closes. Use the preview to test if your hardware works "
 "correctly with Ubuntu."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:80
+#: ../../../tutorial/try-ubuntu-desktop.md:84
 msgid ""
 "Note that this preview of Ubuntu only uses open-source drivers. If your "
 "hardware requires proprietary drivers, such as for NVIDIA graphics cards, "
@@ -712,17 +719,17 @@ msgid ""
 "installation or later."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:82
+#: ../../../tutorial/try-ubuntu-desktop.md:86
 msgid ""
 "Look around the interface. Try out how Ubuntu is controlled. See what "
 "applications are available."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:85
+#: ../../../tutorial/try-ubuntu-desktop.md:89
 msgid "Install Ubuntu or return to your system"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:87
+#: ../../../tutorial/try-ubuntu-desktop.md:91
 msgid ""
 "If you decide to install Ubuntu, return to the installer menu at any time by "
 "clicking the {guilabel}`Install Ubuntu` shortcut on the desktop. See {ref}"
@@ -731,40 +738,40 @@ msgid ""
 "data <installation-back-up-your-data>` first."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:89
+#: ../../../tutorial/try-ubuntu-desktop.md:93
 msgid ""
 "When you're done testing Ubuntu and you don't want to install it, you can "
 "reboot the computer and return to your regular system:"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:91
+#: ../../../tutorial/try-ubuntu-desktop.md:95
 msgid "Click the menu in the upper right corner of the screen on the top bar."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:93
+#: ../../../tutorial/try-ubuntu-desktop.md:97
 msgid "Click the power button."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:95
+#: ../../../tutorial/try-ubuntu-desktop.md:99
 msgid "Select {guilabel}`Restart` and confirm."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:97
+#: ../../../tutorial/try-ubuntu-desktop.md:101
 msgid ""
 "Ubuntu asks you to remove your USB flash drive from the device. Once you’ve "
 "done this, press {guilabel}`Enter`."
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:99
+#: ../../../tutorial/try-ubuntu-desktop.md:103
 msgid ""
 "![The Remove the installation medium prompt](/images/installer/remove-the-"
 "installation-medium.png)"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:99
+#: ../../../tutorial/try-ubuntu-desktop.md:103
 msgid "The Remove the installation medium prompt"
 msgstr ""
 
-#: ../../../tutorial/try-ubuntu-desktop.md:101
+#: ../../../tutorial/try-ubuntu-desktop.md:105
 msgid "Your computer restarts and loads your regular system."
 msgstr ""

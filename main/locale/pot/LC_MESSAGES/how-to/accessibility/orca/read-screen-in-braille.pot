@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,27 +31,35 @@ msgstr ""
 msgid "Read the screen in Braille"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:13
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-"
+"impairments/read-screen-in-braille)."
+msgstr ""
+
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:17
 msgid ""
 "The Orca screen reader can display the user interface on a refreshable "
 "Braille display. It uses the BRLTTY service, which provides access to the "
 "Linux console for a blind person using a refreshable Braille display."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:15
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:19
 msgid ""
 "To learn the basic control of the screen reader, go to {ref}`get-started-"
 "with-the-screen-reader`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:19
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:23
 msgid ""
 "Ubuntu Desktop might present some challenges when using the screen reader. "
 "If you experience difficulty, refer to {ref}`improve-screen-reader-"
 "usability`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:20
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:24
 msgid "Start the Orca screen reader. If it's already enabled, restart it:"
 msgstr ""
 
@@ -59,7 +67,7 @@ msgstr ""
 msgid "Keyboard shortcut"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:27
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:31
 msgid "{kbd}`Super+Alt+S`"
 msgstr ""
 
@@ -67,14 +75,14 @@ msgstr ""
 msgid "Accessibility menu"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:33
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:37
 msgid ""
 "In the {ref}`accessibility menu <find-the-accessibility-menu>` in the top "
 "bar, select {guilabel}`Screen Reader`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:36
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:167
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:40
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:171
 msgid "Open Orca preferences:"
 msgstr ""
 
@@ -82,8 +90,8 @@ msgstr ""
 msgid "Laptop layout"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:43
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:174
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:47
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:178
 msgid "{kbd}`CapsLock+Space`"
 msgstr ""
 
@@ -91,8 +99,8 @@ msgstr ""
 msgid "Desktop layout"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:49
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:180
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:53
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:184
 msgid "{kbd}`Insert+Space`"
 msgstr ""
 
@@ -100,293 +108,293 @@ msgstr ""
 msgid "Command"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:64
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:68
 msgid ""
 "Under the {guilabel}`Braille` tab, make sure that {guilabel}`Enable Braille "
 "support` is on."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:66
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:70
 msgid "Click {guilabel}`OK` to confirm."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:68
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:72
 msgid ""
 "Connect your Braille device to the system over USB, serial port or Bluetooth."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:70
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:74
 msgid ""
 "If you use Firefox, close it and reopen it. Orca can then read the browser "
 "content."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:73
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:77
 msgid "Disable speech"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:75
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:79
 msgid ""
 "The screen reader speaks at the same time as it presents text on your "
 "Braille device. You can disable speech:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:82
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:86
 msgid "{kbd}`CapsLock+S`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:88
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:92
 msgid "{kbd}`Insert+S`"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:92
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:96
 msgid "Braille display commands"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:94
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:98
 msgid ""
 "You can control the screen reader from your Braille device. Use the "
 "following commands:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:99
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:103
 msgid "Action"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:100
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:104
 msgid "Key"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:102
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:106
 msgid "Pan Braille display to the left"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:103
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:107
 msgid "Line Left"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:105
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:109
 msgid "Pan Braille display to the right"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:106
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:110
 msgid "Line Right"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:108
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:112
 msgid "Toggle Flat Review mode"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:109
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:113
 msgid "Freeze"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:111
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:115
 msgid "Review the word above"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:112
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:116
 msgid "Line Up"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:114
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:118
 msgid "Review the word below"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:115
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:119
 msgid "Line Down"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:117
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:121
 msgid "Review bottom left"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:118
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:122
 msgid "Bottom Right"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:120
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:124
 msgid "Review the home position"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:121
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:125
 msgid "Top Left"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:123
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:127
 msgid "Contracted Braille"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:124
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:128
 msgid "Six Dots"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:126
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:130
 msgid "Mark the beginning of a text selection"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:127
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:131
 msgid "Cut Begin"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:129
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:133
 msgid "Mark the end of a text selection"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:130
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:134
 msgid "Cut Line"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:132
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:136
 msgid "Process a cursor routing key"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:133
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:137
 msgid "Cursor Routing"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:135
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:139
 msgid "Return to the object with keyboard focus"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:136
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:140
 msgid "Cursor Position"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:139
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:143
 msgid "Read a document in a different language"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:141
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:145
 msgid ""
 "If you're reading a document in a language different than your system "
 "language, set the language text table in BRLTTY."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:143
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:147
 msgid ""
 "Browse the available text tables. They're stored in the `/etc/brltty/Text/` "
 "directory:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:153
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:157
 msgid "Select the code of the language that you need for your document."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:155
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:159
 msgid ""
 "For example, if you want to read a document in Italian, the text table file "
 "is `/etc/brltty/Text/it.ttb` and the language code is `it`."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:157
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:161
 msgid ""
 "In the `/etc/brltty.conf` file, set the language code in the `text-table` "
 "directive. For example, to set the Italian text table:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:159
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:163
 msgid "text-table\tit\n"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:163
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:167
 msgid "Configure the Braille screen reader"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:165
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:169
 msgid "You can configure how Orca presents information on the Braille display."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:195
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:199
 msgid "Go to the {guilabel}`Braille` tab."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:197
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:201
 msgid ""
 "For an explanation of the Orca Braille settings, see [Braille Preferences]"
 "(https://help.gnome.org/users/orca/stable/preferences_braille.html.en) in "
 "the Orca documentation."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:200
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:204
 msgid "Troubleshooting"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:202
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:206
 msgid "Fix common issues with the Braille screen reader."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:204
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:208
 msgid "The screen reader isn't installed"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:206
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:210
 msgid ""
 "Orca and Braille support are installed by default on Ubuntu Desktop. If "
 "you're using a custom desktop or package set, they might not be installed."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:208
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:212
 msgid "Make sure that Orca is installed:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:218
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:222
 msgid "Make sure that the BRLTTY service is installed:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:228
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:232
 msgid "My Braille device isn't detected"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:230
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:234
 msgid ""
 "If your Braille devices isn't detected, make sure that the BRLTTY service is "
 "properly configured:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:232
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:236
 msgid ""
 "Add your user to the `brlapi` group to allow access to the Braille device:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:242
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:246
 msgid "Enable the BRLTTY service:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:252
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:256
 msgid "If that didn't help, configure the connection to your Braille device:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:254
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:258
 msgid "Manually set the driver for your Braille device:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:256
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:260
 msgid "In the `/etc/brltty.conf` file, find the `braille-driver` directive."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:258
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:262
 msgid "Uncomment the line that lists your Braille device driver."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:260
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:264
 msgid "Manually set the connection method:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:262
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:266
 msgid "In the `/etc/brltty.conf` file, find the `braille-device` directive."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:264
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:268
 msgid "Uncomment the line that matches your connection method."
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:266
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:270
 msgid ""
 "For example, to connect to the first paired Bluetooth device that matches "
 "your Braille driver, use the following line:"
 msgstr ""
 
-#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:268
+#: ../../../how-to/accessibility/orca/read-screen-in-braille.md:272
 msgid "braille-device bluetooth:\n"
 msgstr ""

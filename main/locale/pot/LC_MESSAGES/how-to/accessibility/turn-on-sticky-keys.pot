@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,15 @@ msgstr ""
 msgid "Turn on sticky keys"
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:13
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-"
+"impairments/turn-on-sticky-keys)."
+msgstr ""
+
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:17
 msgid ""
 "*Sticky keys* allows you to type keyboard shortcuts one key at a time rather "
 "than having to hold down all of the keys at once. For example, the {kbd}"
@@ -40,38 +48,38 @@ msgid ""
 "turned on, you would press {kbd}`Super` and then {kbd}`Tab` to do the same."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:15
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:19
 msgid ""
 "You might want to turn on sticky keys if you find it difficult to hold down "
 "several keys at once."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:17
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:21
 msgid "Open the Activities overview and start typing **accessibility**."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:18
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:22
 msgid "Click {guilabel}`Accessibility` to open the panel."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:19
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:23
 msgid "Open the {guilabel}`Typing` section."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:20
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:24
 msgid ""
 "In the {guilabel}`Typing Assist` section, enable the {guilabel}`Sticky Keys` "
 "option."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:23
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:27
 msgid ""
 "Select the {guilabel}`Enable by Keyboard` option to turn sticky keys on and "
 "off from the keyboard. When this option is selected, you can press {kbd}"
 "`Shift` five times in a row to enable or disable sticky keys."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:25
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:29
 msgid ""
 "You can also turn sticky keys on and off by clicking the {ref}`accessibility "
 "icon <find-the-accessibility-menu>` on the top bar and selecting {guilabel}"
@@ -79,13 +87,13 @@ msgid ""
 "have been enabled from the {guilabel}`Accessibility` panel."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:28
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:32
 msgid ""
 "If you press two keys at once, you can have sticky keys turn itself off "
 "temporarily to let you enter a keyboard shortcut in the normal way."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:30
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:34
 msgid ""
 "For example, if you have sticky keys turned on but press {kbd}`Super` and "
 "{kbd}`Tab` simultaneously, sticky keys would not wait for you to press "
@@ -95,13 +103,13 @@ msgid ""
 "together), but not others."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:32
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:36
 msgid ""
 "Select {guilabel}`Disable if two keys are pressed together` to enable this "
 "behavior."
 msgstr ""
 
-#: ../../../how-to/accessibility/turn-on-sticky-keys.md:34
+#: ../../../how-to/accessibility/turn-on-sticky-keys.md:38
 msgid ""
 "You can have the computer make a “beep” sound when you start typing a "
 "keyboard shortcut with sticky keys turned on. This is useful if you want to "

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,19 +21,27 @@ msgstr ""
 msgid "org.a11y.atspi.Event.Mouse"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:5
-msgid "Signals"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Event.Mouse)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:7
-msgid "org.a11y.atspi.Event.Mouse::Abs"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:9
+msgid "Signals"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:11
+msgid "org.a11y.atspi.Event.Mouse::Abs"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:15
 msgid ""
 "Abs (\n"
 "  unnamed_arg0 s,\n"
@@ -44,38 +52,38 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:19
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:41
-msgid "unnamed_arg0"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:21
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:43
-msgid "x"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:23
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:45
-msgid "y"
+msgid "unnamed_arg0"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:25
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:47
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:69
-msgid "unnamed_arg3"
+msgid "x"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:27
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:49
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:71
-msgid "properties"
+msgid "y"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:29
-msgid "org.a11y.atspi.Event.Mouse::Rel"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:73
+msgid "unnamed_arg3"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:53
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:75
+msgid "properties"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:33
+msgid "org.a11y.atspi.Event.Mouse::Rel"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:37
 msgid ""
 "Rel (\n"
 "  unnamed_arg0 s,\n"
@@ -86,11 +94,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:55
 msgid "org.a11y.atspi.Event.Mouse::Button"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:55
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:59
 msgid ""
 "Button (\n"
 "  detail s,\n"
@@ -101,14 +109,14 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:63
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:67
 msgid "detail"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:65
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:69
 msgid "mouse_x"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:67
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse.md:71
 msgid "mouse_y"
 msgstr ""

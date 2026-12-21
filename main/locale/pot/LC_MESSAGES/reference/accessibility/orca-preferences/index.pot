@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,14 +31,22 @@ msgstr ""
 msgid "Screen reader preferences"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:13
+#: ../../../reference/accessibility/orca-preferences/index.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-"
+"preferences/)."
+msgstr ""
+
+#: ../../../reference/accessibility/orca-preferences/index.md:17
 msgid ""
 "Orca preferences allow you to customize functionality in Orca which applies "
 "to all applications. An example of an Orca preference is key echo because "
 "key echo is something that applies to all applications."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:15
+#: ../../../reference/accessibility/orca-preferences/index.md:19
 msgid ""
 "Orca preferences can be configured globally or on the application level. "
 "Application-level preferences allow you to customize Orca functionality that "
@@ -48,7 +56,7 @@ msgid ""
 "which these options apply."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:17
+#: ../../../reference/accessibility/orca-preferences/index.md:21
 msgid "Keyboard shortcuts to open preferences dialogs"
 msgstr ""
 
@@ -56,21 +64,21 @@ msgstr ""
 msgid "Laptop layout"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:24
+#: ../../../reference/accessibility/orca-preferences/index.md:28
 msgid "{kbd}`CapsLock+Space`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:25
-#: ../../../reference/accessibility/orca-preferences/index.md:35
+#: ../../../reference/accessibility/orca-preferences/index.md:29
+#: ../../../reference/accessibility/orca-preferences/index.md:39
 msgid "Open Orca's Preferences"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:27
+#: ../../../reference/accessibility/orca-preferences/index.md:31
 msgid "{kbd}`Ctrl+CapsLock+Space`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:28
-#: ../../../reference/accessibility/orca-preferences/index.md:38
+#: ../../../reference/accessibility/orca-preferences/index.md:32
+#: ../../../reference/accessibility/orca-preferences/index.md:42
 msgid "Open Orca's Preferences for the current application"
 msgstr ""
 
@@ -78,57 +86,57 @@ msgstr ""
 msgid "Desktop layout"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:34
+#: ../../../reference/accessibility/orca-preferences/index.md:38
 msgid "{kbd}`Insert+Space`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:37
+#: ../../../reference/accessibility/orca-preferences/index.md:41
 msgid "{kbd}`Ctrl+Insert+Space`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:44
+#: ../../../reference/accessibility/orca-preferences/index.md:48
 msgid "General preferences and profiles"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:53
+#: ../../../reference/accessibility/orca-preferences/index.md:57
 msgid "Key bindings"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:55
+#: ../../../reference/accessibility/orca-preferences/index.md:59
 msgid "Orca's keyboard shortcuts."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:63
+#: ../../../reference/accessibility/orca-preferences/index.md:67
 msgid "Voice and speech"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:65
+#: ../../../reference/accessibility/orca-preferences/index.md:69
 msgid ""
 "Configure the voice used by Orca, what gets spoken, and what gets spoken as "
 "you type."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:75
+#: ../../../reference/accessibility/orca-preferences/index.md:79
 msgid "See also {ref}`add-dictionary-entries`."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:77
+#: ../../../reference/accessibility/orca-preferences/index.md:81
 msgid "Braille"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:79
+#: ../../../reference/accessibility/orca-preferences/index.md:83
 msgid "Configure Orca's braille display support."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:87
+#: ../../../reference/accessibility/orca-preferences/index.md:91
 msgid "Text and documents processing"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:98
+#: ../../../reference/accessibility/orca-preferences/index.md:102
 msgid "Chat clients"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/index.md:100
+#: ../../../reference/accessibility/orca-preferences/index.md:104
 msgid ""
 "Configure how Orca behaves when providing access to instant messaging and "
 "internet relay chat clients."

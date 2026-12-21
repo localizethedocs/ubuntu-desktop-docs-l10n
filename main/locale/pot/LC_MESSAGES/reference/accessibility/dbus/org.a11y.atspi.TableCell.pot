@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,56 +21,64 @@ msgstr ""
 msgid "org.a11y.atspi.TableCell"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:5
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.TableCell)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:9
 msgid ""
 "Properties[]{#org.a11y.atspi.TableCell Description} "
 "{#org.a11y.atspi.TableCell Properties}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:7
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:11
 msgid ""
 "org.a11y.atspi.TableCell:ColumnSpan {#org.a11y.atspi.TableCell:ColumnSpan}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:9
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:13
 msgid "ColumnSpan readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:11
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:15
 msgid "org.a11y.atspi.TableCell:Position {#org.a11y.atspi.TableCell:Position}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:13
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:17
 msgid "Position readable (ii)\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:15
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:19
 msgid "org.a11y.atspi.TableCell:RowSpan {#org.a11y.atspi.TableCell:RowSpan}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:17
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:21
 msgid "RowSpan readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:19
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:23
 msgid "org.a11y.atspi.TableCell:Table {#org.a11y.atspi.TableCell:Table}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:21
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:25
 msgid "Table readable (so)\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:23
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:27
 msgid "Methods {#org.a11y.atspi.TableCell Methods}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:25
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:29
 msgid ""
 "org.a11y.atspi.TableCell.GetRowColumnSpan "
 "{#org.a11y.atspi.TableCell.GetRowColumnSpan}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:27
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:31
 msgid ""
 "GetRowColumnSpan (\n"
 "  OUT unnamed_arg0 b,\n"
@@ -81,58 +89,58 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:35
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:53
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:63
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:39
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:57
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:67
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:37
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:41
 msgid "row"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:39
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:43
 msgid "col"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:41
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:45
 msgid "row_extents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:47
 msgid "col_extents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:45
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:49
 msgid ""
 "org.a11y.atspi.TableCell.GetColumnHeaderCells "
 "{#org.a11y.atspi.TableCell.GetColumnHeaderCells}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:47
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:51
 msgid ""
 "GetColumnHeaderCells (\n"
 "  OUT unnamed_arg0 a(so)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:55
 msgid "Returns a list of the table cell\\'s column header cells."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:55
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:59
 msgid ""
 "org.a11y.atspi.TableCell.GetRowHeaderCells "
 "{#org.a11y.atspi.TableCell.GetRowHeaderCells}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:57
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:61
 msgid ""
 "GetRowHeaderCells (\n"
 "  OUT unnamed_arg0 a(so)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:61
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.TableCell.md:65
 msgid "Returns a list of the table cell\\'s row header cells."
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,47 +31,55 @@ msgstr ""
 msgid "Use an on-screen keyboard"
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:13
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/mobility-"
+"impairments/use-an-on-screen-keyboard)."
+msgstr ""
+
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:17
 msgid ""
 "If you do not have a keyboard attached to your computer or prefer not to use "
 "it, you can turn on the *on-screen keyboard* to enter text."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:16
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:20
 msgid ""
 "The on-screen keyboard is automatically enabled if you use a touchscreen"
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:19
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:23
 msgid "Open the Activities overview and start typing **accessibility**."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:20
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:24
 msgid "Click {guilabel}`Accessibility` to open the panel."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:21
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:25
 msgid "Open the {guilabel}`Typing` section."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:22
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:26
 msgid "Enable the {guilabel}`Screen Keyboard` option."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:24
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:28
 msgid ""
 "When you next have the opportunity to type, the on-screen keyboard will open "
 "at the bottom of the screen."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:26
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:30
 msgid ""
 "Press the {guilabel}`?123` button to enter numbers and symbols. More symbols "
 "are available if you then press the {guilabel}`=/<` button. To return to the "
 "alphabet keyboard, press the {guilabel}`ABC` button."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:28
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:32
 msgid ""
 "You can press the {guilabel}`⏷⌨` button to hide the keyboard temporarily. "
 "The keyboard will show again automatically when you next press on something "
@@ -79,7 +87,7 @@ msgid ""
 "dragging up from the bottom edge."
 msgstr ""
 
-#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:30
+#: ../../../how-to/accessibility/use-an-on-screen-keyboard.md:34
 msgid ""
 "Press the {guilabel}`⛭` button to change your settings for Language or Input "
 "Sources."

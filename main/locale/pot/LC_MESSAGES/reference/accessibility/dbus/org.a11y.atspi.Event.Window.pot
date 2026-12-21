@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,19 +21,27 @@ msgstr ""
 msgid "org.a11y.atspi.Event.Window"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:5
-msgid "Signals"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Event.Window)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:7
-msgid "org.a11y.atspi.Event.Window::PropertyChange"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:9
+msgid "Signals"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:11
+msgid "org.a11y.atspi.Event.Window::PropertyChange"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:15
 msgid ""
 "PropertyChange (\n"
 "  property s,\n"
@@ -44,52 +52,8 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:19
-msgid "property"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:21
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:43
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:65
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:87
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:109
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:131
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:153
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:175
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:197
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:219
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:241
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:263
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:285
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:307
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:329
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:351
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:373
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:395
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:417
-msgid "unnamed_arg1"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:23
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:45
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:67
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:89
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:111
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:133
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:155
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:177
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:199
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:221
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:243
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:265
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:287
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:309
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:331
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:353
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:375
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:397
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:419
-msgid "unnamed_arg2"
+msgid "property"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:25
@@ -111,7 +75,7 @@ msgstr ""
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:377
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:399
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:421
-msgid "unnamed_arg3"
+msgid "unnamed_arg1"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:27
@@ -133,14 +97,58 @@ msgstr ""
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:379
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:401
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:423
-msgid "properties"
+msgid "unnamed_arg2"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:29
-msgid "org.a11y.atspi.Event.Window::Minimize"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:73
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:95
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:117
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:139
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:161
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:183
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:205
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:227
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:249
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:271
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:293
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:315
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:337
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:359
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:381
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:403
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:425
+msgid "unnamed_arg3"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:53
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:75
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:97
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:119
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:141
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:163
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:185
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:207
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:229
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:251
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:273
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:295
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:317
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:339
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:361
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:383
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:405
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:427
+msgid "properties"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:33
+msgid "org.a11y.atspi.Event.Window::Minimize"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:37
 msgid ""
 "Minimize (\n"
 "  unnamed_arg0 s,\n"
@@ -151,32 +159,32 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:41
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:63
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:85
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:107
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:129
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:151
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:173
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:195
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:217
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:239
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:261
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:283
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:305
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:327
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:349
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:371
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:393
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:415
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:45
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:67
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:89
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:111
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:133
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:155
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:177
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:199
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:221
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:243
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:265
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:287
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:309
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:331
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:353
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:375
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:397
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:419
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:55
 msgid "org.a11y.atspi.Event.Window::Maximize"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:55
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:59
 msgid ""
 "Maximize (\n"
 "  unnamed_arg0 s,\n"
@@ -187,11 +195,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:73
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:77
 msgid "org.a11y.atspi.Event.Window::Restore"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:77
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:81
 msgid ""
 "Restore (\n"
 "  unnamed_arg0 s,\n"
@@ -202,11 +210,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:95
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:99
 msgid "org.a11y.atspi.Event.Window::Close"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:99
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:103
 msgid ""
 "Close (\n"
 "  unnamed_arg0 s,\n"
@@ -217,11 +225,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:117
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:121
 msgid "org.a11y.atspi.Event.Window::Create"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:121
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:125
 msgid ""
 "Create (\n"
 "  unnamed_arg0 s,\n"
@@ -232,11 +240,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:139
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:143
 msgid "org.a11y.atspi.Event.Window::Reparent"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:143
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:147
 msgid ""
 "Reparent (\n"
 "  unnamed_arg0 s,\n"
@@ -247,11 +255,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:161
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:165
 msgid "org.a11y.atspi.Event.Window::DesktopCreate"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:165
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:169
 msgid ""
 "DesktopCreate (\n"
 "  unnamed_arg0 s,\n"
@@ -262,11 +270,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:183
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:187
 msgid "org.a11y.atspi.Event.Window::DesktopDestroy"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:187
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:191
 msgid ""
 "DesktopDestroy (\n"
 "  unnamed_arg0 s,\n"
@@ -277,11 +285,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:205
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:209
 msgid "org.a11y.atspi.Event.Window::Destroy"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:209
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:213
 msgid ""
 "Destroy (\n"
 "  unnamed_arg0 s,\n"
@@ -292,11 +300,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:227
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:231
 msgid "org.a11y.atspi.Event.Window::Activate"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:231
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:235
 msgid ""
 "Activate (\n"
 "  unnamed_arg0 s,\n"
@@ -307,11 +315,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:249
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:253
 msgid "org.a11y.atspi.Event.Window::Deactivate"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:253
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:257
 msgid ""
 "Deactivate (\n"
 "  unnamed_arg0 s,\n"
@@ -322,11 +330,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:271
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:275
 msgid "org.a11y.atspi.Event.Window::Raise"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:275
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:279
 msgid ""
 "Raise (\n"
 "  unnamed_arg0 s,\n"
@@ -337,11 +345,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:293
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:297
 msgid "org.a11y.atspi.Event.Window::Lower"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:297
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:301
 msgid ""
 "Lower (\n"
 "  unnamed_arg0 s,\n"
@@ -352,11 +360,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:315
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:319
 msgid "org.a11y.atspi.Event.Window::Move"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:319
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:323
 msgid ""
 "Move (\n"
 "  unnamed_arg0 s,\n"
@@ -367,11 +375,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:337
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:341
 msgid "org.a11y.atspi.Event.Window::Resize"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:341
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:345
 msgid ""
 "Resize (\n"
 "  unnamed_arg0 s,\n"
@@ -382,11 +390,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:359
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:363
 msgid "org.a11y.atspi.Event.Window::Shade"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:363
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:367
 msgid ""
 "Shade (\n"
 "  unnamed_arg0 s,\n"
@@ -397,11 +405,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:381
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:385
 msgid "org.a11y.atspi.Event.Window::uUshade"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:385
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:389
 msgid ""
 "uUshade (\n"
 "  unnamed_arg0 s,\n"
@@ -412,11 +420,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:403
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:407
 msgid "org.a11y.atspi.Event.Window::Restyle"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:407
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Window.md:411
 msgid ""
 "Restyle (\n"
 "  unnamed_arg0 s,\n"

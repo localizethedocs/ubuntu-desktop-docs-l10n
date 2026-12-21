@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,19 +21,27 @@ msgstr ""
 msgid "org.a11y.atspi.Event.Keyboard"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:5
-msgid "Signals"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Event.Keyboard)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:7
-msgid "org.a11y.atspi.Event.Keyboard::Modifiers"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:9
+msgid "Signals"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:11
+msgid "org.a11y.atspi.Event.Keyboard::Modifiers"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:15
 msgid ""
 "Modifiers (\n"
 "  unnamed_arg0 s,\n"
@@ -44,22 +52,22 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:19
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:23
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:21
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:25
 msgid "previous_modifiers"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:23
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:27
 msgid "current_modifiers"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:25
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:29
 msgid "unnamed_arg3"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:27
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard.md:31
 msgid "properties"
 msgstr ""

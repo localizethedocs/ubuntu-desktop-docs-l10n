@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,19 +17,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../../../index.md:11
+#: ../../../index.md:17
 msgid "Tutorials"
 msgstr ""
 
-#: ../../../index.md:11
+#: ../../../index.md:17
 msgid "How-to guides"
 msgstr ""
 
-#: ../../../index.md:11
+#: ../../../index.md:17
 msgid "Reference"
 msgstr ""
 
-#: ../../../index.md:11
+#: ../../../index.md:17
 msgid "Explanation"
 msgstr ""
 
@@ -50,7 +50,21 @@ msgid ""
 "professional content creation, software development and AI/ML use cases."
 msgstr ""
 
-#: ../../../index.md:21
+#: ../../../index.md:11
+msgid "Home page:"
+msgstr ""
+
+#: ../../../index.md:13
+msgid ""
+"This documentation will move to its new home, [the Ubuntu OS documentation]"
+"(https://ubuntu.com/os/docs/latest/), in early 2027. Please update your "
+"bookmarks and links. After December 12th, all updates to the Desktop content "
+"will be made in the OS documentation. See our [announcement on Discourse]"
+"(https://discourse.ubuntu.com/t/announcement-the-ubuntu-os-documentation/"
+"92776) for more details."
+msgstr ""
+
+#: ../../../index.md:27
 msgid ""
 "<!--\n"
 ":::{toctree}\n"
@@ -63,17 +77,17 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../index.md:32
+#: ../../../index.md:38
 msgid "In this documentation"
 msgstr ""
 
-#: ../../../index.md:34
+#: ../../../index.md:40
 msgid ""
 "**Introduction**: {ref}`about-ubuntu-desktop` • {ref}`try-ubuntu-desktop` • "
 "{ref}`the-linux-command-line-for-beginners`"
 msgstr ""
 
-#: ../../../index.md:35
+#: ../../../index.md:41
 msgid ""
 "**Installation**: {ref}`create-a-bootable-usb-stick` • {ref}`install-ubuntu-"
 "desktop` • {ref}`bitlocker-during-ubuntu-installation` • {ref}`turn-off-"
@@ -81,7 +95,7 @@ msgid ""
 "`reconfigure-windows-to-use-ahci`"
 msgstr ""
 
-#: ../../../index.md:36
+#: ../../../index.md:42
 msgid ""
 "**Accessibility**: {ref}`Screen reader tutorial <get-started-with-the-screen-"
 "reader>` • {ref}`Enable accessibility features <how-to-accessibility>` • "
@@ -89,167 +103,167 @@ msgid ""
 "`Reference <reference-accessibility>`"
 msgstr ""
 
-#: ../../../index.md:37
+#: ../../../index.md:43
 msgid ""
 "**Security**: {ref}`hardware-backed-disk-encryption` • {ref}`Smart card "
 "login <log-in-using-a-smart-card>` • {ref}`Smart card in your web browser "
 "<enable-smart-cards-in-snapped-browsers>`"
 msgstr ""
 
-#: ../../../index.md:38
+#: ../../../index.md:44
 msgid ""
 "**Software and versions**: {ref}`install-or-remove-software` • {ref}`upgrade-"
 "ubuntu-desktop` • {ref}`switch-between-an-lts-and-interim-release`"
 msgstr ""
 
-#: ../../../index.md:39
+#: ../../../index.md:45
 msgid ""
 "**Remote access**: {ref}`share-your-desktop-remotely` • {ref}`access-a-"
 "remote-desktop`"
 msgstr ""
 
-#: ../../../index.md:40
+#: ../../../index.md:46
 msgid ""
 "**Customization**: {ref}`change-the-default-terminal` • {ref}`start-an-"
 "application-at-login`"
 msgstr ""
 
-#: ../../../index.md:43
+#: ../../../index.md:49
 msgid "How this documentation is organized"
 msgstr ""
 
-#: ../../../index.md:45
+#: ../../../index.md:51
 msgid ""
 "This documentation uses the [Diátaxis documentation structure](https://"
 "diataxis.fr/)."
 msgstr ""
 
-#: ../../../index.md:47
+#: ../../../index.md:53
 msgid ""
 "{ref}`tutorials` take you step-by-step through installing Ubuntu Desktop and "
 "exploring the user interface."
 msgstr ""
 
-#: ../../../index.md:48
+#: ../../../index.md:54
 msgid ""
 "{ref}`how-to` assume you have basic familiarity with Ubuntu Desktop. They "
 "cover various common tasks and specialized use cases."
 msgstr ""
 
-#: ../../../index.md:49
+#: ../../../index.md:55
 msgid ""
 "{ref}`reference` provides cheat sheets, specifications and details on the "
 "Ubuntu Desktop architecture."
 msgstr ""
 
-#: ../../../index.md:50
+#: ../../../index.md:56
 msgid ""
 "{ref}`explanation` includes topic overviews, background and context and "
 "detailed discussion."
 msgstr ""
 
-#: ../../../index.md:54
+#: ../../../index.md:60
 msgid "Project and community"
 msgstr ""
 
-#: ../../../index.md:56
+#: ../../../index.md:62
 msgid ""
 "Ubuntu Desktop is one of the main versions of the Ubuntu operating system, "
 "alongside [Ubuntu Server](https://ubuntu.com/server), [Ubuntu on WSL]"
 "(https://ubuntu.com/wsl) and [Ubuntu Core](https://ubuntu.com/core)."
 msgstr ""
 
-#: ../../../index.md:58
+#: ../../../index.md:64
 msgid ""
 "As an open source project, Ubuntu Desktop warmly welcomes community "
 "projects, contributions, suggestions, fixes and constructive feedback."
 msgstr ""
 
-#: ../../../index.md:60
+#: ../../../index.md:66
 msgid "Get involved"
 msgstr ""
 
-#: ../../../index.md:62
+#: ../../../index.md:68
 msgid "Get [community support](https://ubuntu.com/support/community-support)"
 msgstr ""
 
-#: ../../../index.md:63
+#: ../../../index.md:69
 msgid ""
 "Join our [Discourse forum](https://discourse.ubuntu.com/c/project/desktop/)"
 msgstr ""
 
-#: ../../../index.md:64
+#: ../../../index.md:70
 msgid ""
 "Join our [online chat on Matrix](https://matrix.to/#/#desktop-dev:ubuntu.com)"
 msgstr ""
 
-#: ../../../index.md:65
+#: ../../../index.md:71
 msgid ""
 "[Contribute to this documentation](https://github.com/ubuntu/ubuntu-desktop-"
 "documentation/blob/main/CONTRIBUTING.md)"
 msgstr ""
 
-#: ../../../index.md:67
+#: ../../../index.md:73
 msgid "Releases"
 msgstr ""
 
-#: ../../../index.md:69
+#: ../../../index.md:75
 msgid ""
 "{external:ref}`Release notes for Ubuntu 26.10 <ubuntu-26.10-release-notes>`"
 msgstr ""
 
-#: ../../../index.md:70
+#: ../../../index.md:76
 msgid ""
 "{external:ref}`Release notes for Ubuntu 26.04 LTS <ubuntu-26.04-lts-release-"
 "notes>`"
 msgstr ""
 
-#: ../../../index.md:71
+#: ../../../index.md:77
 msgid ""
 "{external:ref}`Release notes for Ubuntu 24.04 LTS <ubuntu-24.04-lts-release-"
 "notes>`"
 msgstr ""
 
-#: ../../../index.md:73
+#: ../../../index.md:79
 msgid "Governance and policies"
 msgstr ""
 
-#: ../../../index.md:75
+#: ../../../index.md:81
 msgid "[Code of conduct](https://ubuntu.com/community/code-of-conduct)"
 msgstr ""
 
-#: ../../../index.md:77
+#: ../../../index.md:83
 msgid "Commercial support"
 msgstr ""
 
-#: ../../../index.md:79
+#: ../../../index.md:85
 msgid ""
 "Get a subscription for security fixes and compliance profiles with [Ubuntu "
 "Pro](https://ubuntu.com/pro)."
 msgstr ""
 
-#: ../../../index.md:82
+#: ../../../index.md:88
 msgid "Credits"
 msgstr ""
 
-#: ../../../index.md:84
+#: ../../../index.md:90
 msgid ""
 "Large parts of this guide are based on documentation written by open-source "
 "communities. We wish to thank them for their work:"
 msgstr ""
 
-#: ../../../index.md:86
+#: ../../../index.md:92
 msgid ""
 "The [GNOME User Documentation](https://gitlab.gnome.org/GNOME/gnome-user-"
 "docs) project"
 msgstr ""
 
-#: ../../../index.md:87
+#: ../../../index.md:93
 msgid ""
 "The [Orca screen reader](https://gitlab.gnome.org/GNOME/orca) documentation"
 msgstr ""
 
-#: ../../../index.md:88
+#: ../../../index.md:94
 msgid ""
 "The [Ubuntu Desktop Guide](https://launchpad.net/ubuntu/+source/ubuntu-docs) "
 "project"
