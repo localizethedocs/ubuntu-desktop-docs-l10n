@@ -1,0 +1,1207 @@
+<!doctype html>
+<html class="no-js" lang="zh-CN" data-content_root="../../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta content="Configure smart card login on Ubuntu Desktop with SSSD, GDM and GNOME Settings Daemon, map certificates to users and troubleshoot." name="description" />
+<meta property="og:title" content="使用智能卡登录" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ubuntu.com/desktop/docs/en/latest/how-to/log-in-using-a-smart-card/" />
+<meta property="og:site_name" content="Ubuntu Desktop" />
+<meta property="og:description" content="主题：安全 了解如何使用 SSSD 作为安全服务守护进程，在 Ubuntu 桌面中配置智能卡身份验证 概述: 如果您有智能卡，可以配置 Ubuntu 桌面接受智能卡而非密码进行用户身份验证。之后您就可以使用智能卡登录。 您将学习如何在 SSSD 身份验证守护进程、GDM 登录界面、GNOME 设置守护进程以及无头环境常用的组件中配置智能卡身份验证。 如果您想以其他方式使用智能卡： 要在 服务..." />
+<meta property="og:image" content="https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg" />
+<meta property="og:image:alt" content="Ubuntu Desktop" />
+
+    <meta property="article:modified_time" content="2026-10-13T10:48:22+00:00" /><link rel="index" title="索引" href="../../genindex/"><link rel="search" title="搜索" href="../../search/"><link rel="next" title="在 snap 版浏览器中启用智能卡" href="../enable-smart-cards-in-snapped-browsers/"><link rel="prev" title="录制屏幕" href="../record-the-screen/">
+        <link rel="canonical" href="https://projects.localizethedocs.org/ubuntu-desktop-docs-l10nhow-to/log-in-using-a-smart-card/">
+
+    <link rel="shortcut icon" href="../../_static/favicon.png"><!-- Generated with Sphinx 7.4.7 and Furo 2025.12.19 -->
+        <title>使用智能卡登录 - Ubuntu Desktop documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/config-options.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/contributors.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/related-links.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/terminal.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/youtube.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/cookie-banner.css?v=3810d303" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=022106c6" />
+    <link rel="stylesheet" type="text/css" href="../../_static/header.css?v=a8078839" />
+    <link rel="stylesheet" type="text/css" href="../../_static/github_issue_links.css?v=3d761185" />
+    <link rel="stylesheet" type="text/css" href="../../_static/furo_colors.css?v=4cd1adcf" />
+    
+
+
+<script type="text/javascript" src="../../ltd-provenance.js"></script>
+<script type="text/javascript" src="../../ltd-current.js"></script>
+<script type="text/javascript" src="../../../../ltd-config.js"></script>
+<script type="text/javascript" src="../../../../ltd-flyout.js"></script>
+</head>
+  <body>
+    <header id="header" class="p-navigation">
+
+  <div class="p-navigation__nav" role="menubar">
+
+    <ul class="p-navigation__links" role="menu">
+
+      <li>
+        
+        <a class="p-logo" href="https://ubuntu.com/desktop" aria-current="page">
+          <img src="../../_static/tag.png" alt="Logo" class="p-logo-image">
+          <div class="p-logo-text p-heading--4">Ubuntu Desktop
+          </div>
+        </a>
+        
+      </li>
+
+      <li class="nav-ubuntu-com">
+        
+        <a href="https://ubuntu.com/desktop" class="p-navigation__link">ubuntu.com/desktop</a>
+        
+      </li>
+
+      <li class="nav-dropdown">
+        <a href="#" class="p-navigation__link nav-more-links"
+           id="more-resources-toggle"
+           aria-haspopup="true"
+           aria-expanded="false">
+          More resources
+        </a>
+        <ul class="more-links-dropdown" aria-labelledby="more-resources-toggle">
+          
+          <li>
+            <a href="https://discourse.ubuntu.com/c/project/desktop/" class="p-navigation__sub-link p-dropdown__link">Discourse</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://chat.canonical.com/canonical/channels/desktop" class="p-navigation__sub-link p-dropdown__link">Mattermost</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://matrix.to/#/#desktop-dev:ubuntu.com" class="p-navigation__sub-link p-dropdown__link">Matrix</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://github.com/ubuntu/ubuntu-desktop-documentation" class="p-navigation__sub-link p-dropdown__link">GitHub</a>
+          </li>
+          
+
+        </ul>
+      </li>
+
+    </ul>
+  </div>
+</header>
+   
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../../"><div class="brand">Ubuntu Desktop documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../../">
+  
+  <span class="sidebar-brand-text">Ubuntu Desktop documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../../search/" role="search">
+    <input class="sidebar-search" placeholder="搜索" name="q" aria-label="搜索">
+    <input type="submit" value="Go">
+    <input type="hidden" name="check_keywords" value="yes">
+    <input type="hidden" name="area" value="default">
+  </form>
+  <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../tutorial/">Tutorials</a><input aria-label="Toggle navigation of Tutorials" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../tutorial/try-ubuntu-desktop/">试用 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../tutorial/install-ubuntu-desktop/">安装 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../tutorial/get-started-with-the-screen-reader/">开始使用屏幕阅读器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../tutorial/the-linux-command-line-for-beginners/">Linux 命令行入门</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../">操作指南</a><input aria-label="Toggle navigation of 操作指南" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../create-a-bootable-usb-stick/">创建一个可启动 U 盘</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reconfigure-windows-to-use-ahci/">重新配置 Windows 以使用 AHCI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../turn-off-bitlocker-in-windows/">在 Windows 中关闭 BitLocker</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../encrypt-your-disk-with-tpm/">使用 TPM 加密磁盘</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../accessibility/">Accessibility</a><input aria-label="Toggle navigation of Accessibility" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/find-the-accessibility-menu/">Find the accessibility menu</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../accessibility/orca/">屏幕阅读器</a><input aria-label="Toggle navigation of 屏幕阅读器" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../accessibility/orca/read-screen-aloud/">Read the screen aloud</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../accessibility/orca/read-screen-in-braille/">Read the screen in Braille</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../accessibility/orca/navigate-the-screen-using-the-screen-reader/">Navigate the screen using the screen reader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../accessibility/orca/read-documents-and-web-pages-using-the-screen-reader/">Read documents and web pages using the screen reader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../accessibility/orca/add-dictionary-entries/">Add, edit, or remove dictionary entries</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/adjust-the-contrast/">Adjust the contrast</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/change-text-size-on-the-screen/">Change text size on the screen</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/magnify-a-screen-area/">Magnify a screen area</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/make-the-keyboard-cursor-blink/">Make the keyboard cursor blink</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/flash-the-screen-for-alert-sounds/">Flash the screen for alert sounds</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/adjust-the-speed-of-the-mouse-and-touchpad/">Adjust the speed of the mouse and touchpad</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/click-and-move-the-mouse-pointer-using-the-keypad/">Click and move the mouse pointer using the keypad</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/adjust-the-double-click-speed/">Adjust the double-click speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/simulate-a-right-mouse-click/">Simulate a right mouse click</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/simulate-clicking-by-hovering/">Simulate clicking by hovering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/navigate-the-interface-using-the-keyboard/">Navigate the interface using the keyboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/manage-repeated-key-presses/">Manage repeated key presses</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/turn-on-bounce-keys/">Turn on bounce keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/turn-on-slow-keys/">Turn on slow keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/turn-on-sticky-keys/">Turn on sticky keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../accessibility/use-an-on-screen-keyboard/">Use an on-screen keyboard</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../software/">Install or remove software</a><input aria-label="Toggle navigation of Install or remove software" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../software/install-an-application/">Install an application</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../software/remove-an-application/">Remove an application</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../software/install-languages/">Install languages</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../software/add-a-software-repository/">Add a software repository</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../graphics/">Graphics</a><input aria-label="Toggle navigation of Graphics" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../graphics/install-nvidia-drivers/">Install NVIDIA drivers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../graphics/build-your-own-nvidia-modules-using-the-dkms-package/">Build your own NVIDIA modules using the DKMS package</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../graphics/troubleshoot-nvidia/">Troubleshoot your NVIDIA GPU and drivers</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../record-the-screen/">录制屏幕</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">使用智能卡登录</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../enable-smart-cards-in-snapped-browsers/">在 snap 版浏览器中启用智能卡</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../configure-hardware-backed-disk-encryption/">配置硬件支持的磁盘加密</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../recover-data-from-hardware-backed-disk-encryption/">Recover data from hardware-backed disk encryption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../share-your-desktop-remotely/">远程共享您的桌面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../access-a-remote-desktop/">访问远程桌面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../change-the-default-terminal/">更改默认终端</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../start-an-application-at-login/">在登录时启动应用程序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../upgrade-ubuntu-desktop/">升级 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../switch-between-an-lts-and-interim-release/">在 LTS 和过渡版本之间切换</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../troubleshoot/">Common problems</a><input aria-label="Toggle navigation of Common problems" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../troubleshoot/bluetooth/">Bluetooth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../troubleshoot/improve-screen-reader-usability/">Improve screen reader usability</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../reference/">Reference</a><input aria-label="Toggle navigation of Reference" class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" role="switch" type="checkbox"/><label for="toctree-checkbox-8"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/advanced-disk-setup-features/">Advanced disk setup features</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/hardware-backed-disk-encryption-requirements/">Hardware-backed disk encryption requirements</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/intel-rst-during-ubuntu-installation/">Intel RST during Ubuntu installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/bitlocker-during-ubuntu-installation/">BitLocker during Ubuntu installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/keyboard-navigation-shortcuts/">Keyboard navigation shortcuts</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../reference/accessibility/">Accessibility</a><input aria-label="Toggle navigation of Accessibility" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../reference/accessibility/orca-preferences/">Screen reader preferences</a><input aria-label="Toggle navigation of Screen reader preferences" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-general/">General preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-profile/">Profiles</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-key-binding/">Key bindings preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-voice/">Voice preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-speech/">Speech preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-key-echo/">Key echo preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-braille/">Braille preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-text-attributes/">Text attributes preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-table-navigation/">Table navigation preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-spellcheck/">Spellcheck preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-chat/">Chat preferences</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../reference/accessibility/orca-structural-navigation-commands/">Orca Structural Navigation commands</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../reference/accessibility/dbus/">AT-SPI DBus XML interfaces</a><input aria-label="Toggle navigation of AT-SPI DBus XML interfaces" class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" role="switch" type="checkbox"/><label for="toctree-checkbox-11"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Accessible/">org.a11y.atspi.Accessible</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Action/">org.a11y.atspi.Action</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Application/">org.a11y.atspi.Application</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Cache/">org.a11y.atspi.Cache</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Collection/">org.a11y.atspi.Collection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Component/">org.a11y.atspi.Component</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController/">org.a11y.atspi.DeviceEventController</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventListener/">org.a11y.atspi.DeviceEventListener</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Document/">org.a11y.atspi.Document</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.EditableText/">org.a11y.atspi.EditableText</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Document/">org.a11y.atspi.Event.Document</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Focus/">org.a11y.atspi.Event.Focus</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard/">org.a11y.atspi.Event.Keyboard</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse/">org.a11y.atspi.Event.Mouse</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Object/">org.a11y.atspi.Event.Object</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal/">org.a11y.atspi.Event.Terminal</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Window/">org.a11y.atspi.Event.Window</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Hyperlink/">org.a11y.atspi.Hyperlink</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Hypertext/">org.a11y.atspi.Hypertext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Image/">org.a11y.atspi.Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Registry/">org.a11y.atspi.Registry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Selection/">org.a11y.atspi.Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Socket/">org.a11y.atspi.Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Table/">org.a11y.atspi.Table</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.TableCell/">org.a11y.atspi.TableCell</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Text/">org.a11y.atspi.Text</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Value/">org.a11y.atspi.Value</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../explanation/">Explanation</a><input aria-label="Toggle navigation of Explanation" class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" role="switch" type="checkbox"/><label for="toctree-checkbox-12"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/about-ubuntu-desktop/">About Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/why-we-use-the-terminal-on-linux/">Why we use the terminal on Linux</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/what-is-the-menu-key/">What is the Menu key?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/accessibility-stack/">Accessibility stack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/snap-and-deb-packages/">Snap and deb packages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/hardware-backed-disk-encryption/">Hardware-backed disk encryption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/hardware-stack/">Hardware stack</a></li>
+</ul>
+</li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="edit-this-page">
+  <a class="muted-link" href="https://github.com/ubuntu/ubuntu-desktop-documentation/edit/main/docs/how-to/log-in-using-a-smart-card.md" title="Contribute to this page">
+    <svg><use href="#svg-pencil"></use></svg>
+    <span class="visually-hidden">Contribute to this page</span>
+  </a>
+</div><div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <p class="tags">主题：安全</p>
+<section id="log-in-using-a-smart-card">
+<span id="id1"></span><h1>使用智能卡登录<a class="headerlink" href="#log-in-using-a-smart-card" title="Link to this heading">¶</a></h1>
+<!--
+Author: Marco Trevisan <marco.trevisan@canonical.com>
+-->
+<p>了解如何使用 SSSD 作为安全服务守护进程，在 Ubuntu 桌面中配置智能卡身份验证</p>
+<section id="overview">
+<h2>概述<a class="headerlink" href="#overview" title="Link to this heading">¶</a></h2>
+<p>如果您有智能卡，可以配置 Ubuntu 桌面接受智能卡而非密码进行用户身份验证。之后您就可以使用智能卡登录。</p>
+<p>您将学习如何在 SSSD 身份验证守护进程、GDM 登录界面、GNOME 设置守护进程以及无头环境常用的组件中配置智能卡身份验证。</p>
+<p>如果您想以其他方式使用智能卡：</p>
+<ul class="simple">
+<li><p>要在<strong>服务器</strong>上启用智能卡，请参阅 Ubuntu Server 文档中的 <a class="reference external" href="https://ubuntu.com/server/docs/how-to/security/smart-card-authentication/#smart-card-authentication" title="（在 Ubuntu Server）"><span>Smart card authentication</span></a>。</p></li>
+<li><p>要使用智能卡在<strong>网络浏览器</strong>中签署内容，请参阅 <a class="reference internal" href="../enable-smart-cards-in-snapped-browsers/#enable-smart-cards-in-snapped-browsers"><span class="std std-ref">在 snap 版浏览器中启用智能卡</span></a>。</p></li>
+</ul>
+<section id="what-you-ll-learn">
+<h3>您将学到什么<a class="headerlink" href="#what-you-ll-learn" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>如何获取智能卡证书，以及它们如何用于身份验证</p></li>
+<li><p>如何为本地用户启用 GDM 智能卡身份验证</p></li>
+<li><p>如何调试配置问题</p></li>
+</ul>
+</section>
+<section id="what-you-ll-need">
+<h3>您需要准备的内容<a class="headerlink" href="#what-you-ll-need" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>Ubuntu 20.04 或更高版本</p></li>
+<li><p>一张智能卡和一个智能卡读卡器（有时读卡器就内置于卡片本身，例如 YubiKey）</p></li>
+<li><p>由 <a class="reference external" href="https://p11-glue.github.io/p11-glue/p11-kit.html"><code class="docutils literal notranslate"><span class="pre">p11-kit</span></code></a> 支持的智能卡模块。在本指南中，我们使用由 <a class="reference external" href="https://github.com/OpenSC/OpenSC/wiki">OpenSC</a> 支持的卡片。</p></li>
+<li><p>PEM 格式的智能卡证书的证书颁发机构证书</p></li>
+<li><p>已安装 <code class="docutils literal notranslate"><span class="pre">libpam-sss</span></code> 软件包（在高于 Ubuntu 20.04 的版本中已默认如此）。</p></li>
+</ul>
+</section>
+</section>
+<section id="prerequisites">
+<h2>前提条件<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h2>
+<p>所用的智能卡应包含一个或多个 X.509 证书，以及用于身份验证的相应私钥。</p>
+<p>基于智能卡的身份验证基于这样一个原则：此类证书与某个用户相关联，解锁卡片即授予该用户访问系统的权限。</p>
+<p>本指南假设您有一个受 <a class="reference external" href="https://github.com/OpenSC/OpenSC/wiki">OpenSC</a> 支持的智能卡读卡器，但针对 <a class="reference external" href="https://p11-glue.github.io/p11-glue/p11-kit.html"><code class="docutils literal notranslate"><span class="pre">p11-kit</span></code></a> 支持的其他库的设置也不应有太大差异。</p>
+<ol class="arabic">
+<li><p>身份验证所需的 SSSD PAM 模块，在 20.04 之后已默认安装：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">libpam-sss</span></code></span></div>
+</div>
+</li>
+<li><p>智能卡模块：请将其替换为支持您设备的 PKCS#11 驱动程序：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">opensc-pkcs11</span></code></span></div>
+</div>
+</li>
+<li><p>这是暴露智能卡读卡器所必需的，在 20.04 之后已默认安装：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">pcscd</span></code></span></div>
+</div>
+</li>
+</ol>
+<section id="smart-card-pkcs-11-modules">
+<h3>智能卡 PKCS#11 模块<a class="headerlink" href="#smart-card-pkcs-11-modules" title="Link to this heading">¶</a></h3>
+<p>虽然 <code class="docutils literal notranslate"><span class="pre">opensc-pkcs11</span></code> 支持大量智能卡，但其中一些可能需要由卡片制造商提供的特定 PKCS#11 模块，您必须联系供应商以安装合适的模块。</p>
+<p>可以使用 <a class="reference external" href="https://p11-glue.github.io/p11-glue/p11-kit.html"><code class="docutils literal notranslate"><span class="pre">p11-kit</span></code></a> 支持的所有模块。</p>
+<p>如果使用自定义 PKCS#11 模块，您需要确保 <code class="docutils literal notranslate"><span class="pre">p11-kit</span></code> 已正确<a class="reference external" href="https://p11-glue.github.io/p11-glue/p11-kit/manual/config.html">配置</a>，以便能够找到它们。</p>
+<p>无论如何，<code class="docutils literal notranslate"><span class="pre">p11-kit</span></code> 命令都会提供有关所有已配置模块（以及插入且可读时的相关令牌）的信息，这些模块可用于身份验证：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">p11-kit</span> <span class="pre">list-modules</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>p11-kit-trust: p11-kit-trust.so
+    library-description: PKCS#11 Kit Trust Module
+    library-manufacturer: PKCS#11 Kit
+    library-version: 0.23
+    token: System Trust
+        manufacturer: PKCS#11 Kit
+        model: p11-kit-trust
+        serial-number: 1
+        hardware-version: 0.23
+        flags:
+               write-protected
+               token-initialized
+opensc-pkcs11: opensc-pkcs11.so
+    library-description: OpenSC smartcard framework
+    library-manufacturer: OpenSC Project
+    library-version: 0.20
+    token: MARCO TREVISAN (PIN CNS0)
+        manufacturer: IC: STMicroelectronics; mask:...
+        model: PKCS#15 emulated
+        serial-number: 6090010669298009
+        flags:
+               login-required
+               user-pin-initialized
+               token-initialized
+               user-pin-locked
+</pre></div>
+</div>
+</div>
+</section>
+<section id="extracting-smart-card-x-509-certificate">
+<h3>提取智能卡 X.509 证书<a class="headerlink" href="#extracting-smart-card-x-509-certificate" title="Link to this heading">¶</a></h3>
+<p>虽然卡片证书本身并非必需，但将其保存到 <code class="docutils literal notranslate"><span class="pre">card-cert.pem</span></code> 文件中，便于在本指南过程中进行调试。</p>
+<p>提取证书的步骤在 <a class="reference external" href="https://documentation.ubuntu.com/server/how-to/security/smart-card-authentication/index.html#x-509-smart-card-certificates">Ubuntu Server 智能卡身份验证指南</a>中已有说明，我们不会在此重复，从现在起，我们只假定卡片证书已保存到名为 <code class="docutils literal notranslate"><span class="pre">card-cert.pem</span></code> 的文件中。</p>
+<p>身份验证正常工作后，可以安全地删除此文件。</p>
+</section>
+<section id="certificate-authority-verification">
+<h3>证书颁发机构验证<a class="headerlink" href="#certificate-authority-verification" title="Link to this heading">¶</a></h3>
+<p>卡片证书必须获得某个证书颁发机构的认可，并且该 CA 证书文件应以 PEM 格式提供（此处我们假定其名为 <code class="docutils literal notranslate"><span class="pre">CA-Auth-cert.pem</span></code>）。</p>
+<p>您可以这样检查：</p>
+<ol class="arabic">
+<li><p>列出证书：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pkcs15-tool</span> <span class="pre">--list-certificates</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>Using reader with a card: Alcor Micro AU9560 00 00
+X.509 Certificate [CNS1]
+	Object Flags   : [0x00]
+	Authority      : no
+	Path           : 3f00140090012002
+	ID             : 02
+	Encoded serial : 02 10 0357B1EC0EB725BA67BD2D838DDF93D5
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pkcs15-tool</span> <span class="pre">--read-certificate</span> <span class="pre">2</span> <span class="pre">&gt;</span> <span class="pre">card-cert.pem</span></code></span></div>
+</div>
+</li>
+<li><p>查看证书内容：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">openssl</span> <span class="pre">x509</span> <span class="pre">-text</span> <span class="pre">-noout</span> <span class="pre">-in</span> <span class="pre">card-cert.pem</span></code></span></div>
+</div>
+</li>
+<li><p>验证它对给定的 CA 是否有效：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">openssl</span> <span class="pre">verify</span> <span class="pre">-verbose</span> <span class="pre">-CAfile</span> <span class="pre">CA-Auth-cert.pem</span> <span class="pre">card-cert.pem</span></code></span></div>
+</div>
+</li>
+</ol>
+</section>
+</section>
+<section id="configure-sssd">
+<h2>配置 SSSD<a class="headerlink" href="#configure-sssd" title="Link to this heading">¶</a></h2>
+<section id="disclaimer">
+<h3>免责声明<a class="headerlink" href="#disclaimer" title="Link to this heading">¶</a></h3>
+<p>SSSD 是 Ubuntu 中的默认身份验证守护进程，支持多种身份管理服务。配置它们（例如 FreeIPA、LDAP、Kerberos 等）不在本指南的范围内，但您可以参考 <em class="manpage"><a class="manpage reference external" href="https://manpages.ubuntu.com/manpages/lts/en/man5/sssd.conf.5.html">sssd.conf(5)</a></em> 和 <a class="reference external" href="https://sssd.io/docs/introduction.html">SSSD 官方文档</a>以进一步了解该主题。</p>
+<p>就本指南而言，我们将展示如何为本地用户访问配置 SSSD，这仍然有助于增强台式计算机的安全性，使用户登录受到更强身份验证机制的保护。</p>
+<p>在接下来的步骤中，当我们提到更改 <code class="docutils literal notranslate"><span class="pre">sssd.conf</span></code> 文件时，我们指的是必须更改 <code class="docutils literal notranslate"><span class="pre">/etc/sssd/sssd.conf</span></code> 中的文件。请注意，这些只是示例，可以使用以下方式完成：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudoedit</span> <span class="pre">/etc/sssd/sssd.conf</span></code></span></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p><code class="docutils literal notranslate"><span class="pre">sssd.conf</span></code> 文件<strong>必须</strong>归 <code class="docutils literal notranslate"><span class="pre">root</span></code> 所有，且权限设置为 <code class="docutils literal notranslate"><span class="pre">600</span></code>。</p>
+<p>如果不是这样，SSSD 将不会加载该文件。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>每次更改配置后，都<strong>必须</strong>重启 SSSD。</p>
+<p>可以使用 <code class="docutils literal notranslate"><span class="pre">systemctl</span> <span class="pre">restart</span> <span class="pre">sssd</span></code> 完成。</p>
+<p>可以通过临时以 <code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">sssd</span> <span class="pre">-d9</span> <span class="pre">-i</span></code> 启动守护进程来检查配置是否正确。</p>
+</div>
+</section>
+<section id="include-the-ca-certificates-in-the-sssd-ca-database">
+<h3>将 CA 证书纳入 SSSD CA 数据库<a class="headerlink" href="#include-the-ca-certificates-in-the-sssd-ca-database" title="Link to this heading">¶</a></h3>
+<p>由于 SSSD 底层使用 OpenSSL，我们需要以 PEM 格式将证书添加到 SSSD 的已知证书路径中（如果未通过 <code class="docutils literal notranslate"><span class="pre">sssd.certificate_verification</span></code> 选项更改），因此将 CA 证书（可以是一个证书链）复制到 <code class="docutils literal notranslate"><span class="pre">/etc/sssd/pki/sssd_auth_ca_db.pem</span></code> 即可：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">mkdir</span> <span class="pre">-p</span> <span class="pre">/etc/sssd/pki</span> <span class="pre">-m</span> <span class="pre">600</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">cat</span> <span class="pre">Ca-Auth-root-CERT.pem</span> <span class="pre">Ca-Auth-leaf-CERT.pem</span> <span class="pre">&gt;&gt;</span> <span class="pre">/etc/sssd/pki/sssd_auth_ca_db.pem</span></code></span></div>
+</div>
+<section id="ca-certificate-verification-options">
+<h4>CA 证书验证选项<a class="headerlink" href="#ca-certificate-verification-options" title="Link to this heading">¶</a></h4>
+<p>可以使用各种 <code class="docutils literal notranslate"><span class="pre">sssd.conf</span></code> 选项调整智能卡证书针对其证书颁发机构证书的验证方式。</p>
+<p>例如：</p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[sssd]</span>
+<span class="c1"># To validate a certificate against an incomplete CA chain</span>
+<span class="na">certificate_verification</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">partial_chain</span>
+
+<span class="k">[pam]</span>
+<span class="c1"># To define a custom ca-certificates path</span>
+<span class="na">pam_cert_db_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/etc/ssl/certs/ca-certificates.crt</span>
+</pre></div>
+</div>
+</section>
+<section id="troubleshooting">
+<h4>故障排查<a class="headerlink" href="#troubleshooting" title="Link to this heading">¶</a></h4>
+<p>可以直接使用 SSSD 工具，通过 SSSD 的 <code class="docutils literal notranslate"><span class="pre">p11_child</span></code> 命令来模拟卡片证书验证：</p>
+<ul>
+<li><p>在 Ubuntu 20.04 中：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">/usr/libexec/sssd/p11_child</span> <span class="pre">--pre</span> <span class="pre">-d</span> <span class="pre">10</span> <span class="pre">--debug-fd=2</span> <span class="pre">--nssdb=/etc/sssd/pki/sssd_auth_ca_db.pem</span></code></span></div>
+</div>
+</li>
+<li><p>在 Ubuntu 22.04 及更高版本中：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">/usr/libexec/sssd/p11_child</span> <span class="pre">--pre</span> <span class="pre">-d</span> <span class="pre">10</span> <span class="pre">--debug-fd=2</span> <span class="pre">--ca_db=/etc/sssd/pki/sssd_auth_ca_db.pem</span></code></span></div>
+</div>
+</li>
+</ul>
+<p>如果证书验证成功，该工具应输出卡片证书名称、其 ID 以及 base64 格式的证书本身（调试数据除外）：</p>
+<div class="terminal docutils container">
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>(Mon Sep 11 16:33:32:129558 2023) [p11_child[1965]] [do_card] (0x4000): Found certificate has key id [02].
+MARCO TREVISAN (PIN CNS1)
+/usr/lib/x86_64-linux-gnu/pkcs11/opensc-pkcs11.so
+02
+CNS1
+MIIHXDCCBUSgAwIBAgIQA1ex7....
+</pre></div>
+</div>
+</div>
+<p>要检查智能卡是否正常工作而又不进行任何验证检查（因此此选项也用于调试），可以使用 <code class="docutils literal notranslate"><span class="pre">--verify=no_ocsp</span></code>；而 <code class="docutils literal notranslate"><span class="pre">--verify=partial_chain</span></code> 可用于执行不完整的 CA 验证。</p>
+</section>
+</section>
+<section id="enable-pam-service">
+<h3>启用 PAM 服务<a class="headerlink" href="#enable-pam-service" title="Link to this heading">¶</a></h3>
+<p>SSSD 是多种服务的协调者，为了支持 PAM，我们需要在 <code class="docutils literal notranslate"><span class="pre">sssd.conf</span></code> 中显式启用它：</p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[sssd]</span>
+<span class="na">services</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">pam</span><span class="w"> </span><span class="c1"># This line can contain a list of other services</span>
+
+<span class="k">[pam]</span>
+<span class="na">pam_cert_auth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">True</span>
+</pre></div>
+</div>
+</section>
+<section id="certificates-mapping">
+<h3>证书映射<a class="headerlink" href="#certificates-mapping" title="Link to this heading">¶</a></h3>
+<p>如前所述，为了让用户通过智能卡安全地访问系统，我们需要将卡片中存在的某个 X.509 证书与某个系统用户关联起来。</p>
+<p>具体做法会因所使用的身份验证提供程序而略有不同，但如前所述，我们将展示本地用户的情况，这应与更复杂设置中的做法没有太大差异。</p>
+<p>更复杂配置的映射可以按照官方 <a class="reference external" href="https://sssd.io/design-pages/matching_and_mapping_certificates.html">SSSD 文档</a>根据<a class="reference external" href="https://sssd.io/design-pages/certmaps_for_LDAP_AD_file.html">提供程序</a>来完成。</p>
+<section id="for-local-users">
+<h4>对于本地用户<a class="headerlink" href="#for-local-users" title="Link to this heading">¶</a></h4>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>这仅<strong>是一个示例</strong>。</p>
+<p>此处展示的配置必须根据具体情况进行调整。</p>
+</div>
+<p>当仅使用本地用户时，可以将 SSSD 配置为定义一个映射所有本地用户的 <code class="docutils literal notranslate"><span class="pre">local</span></code> 域。</p>
+<p>可以使用卡片证书的使用者（subject）将证书与用户关联，因此在我们的示例中：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">openssl</span> <span class="pre">x509</span> <span class="pre">-noout</span> <span class="pre">-subject</span> <span class="pre">-in</span> <span class="pre">card-cert.pem</span> <span class="pre">|</span> <span class="pre">sed</span> <span class="pre">&quot;s/,</span> <span class="pre">/,/g;s/</span> <span class="pre">=</span> <span class="pre">/=/g&quot;</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>subject=C=IT,O=Some Organization,OU=REGIONE TOSCANA,SN=TREVISAN,GN=MARCO,CN=TRVMRC[...data-removed...]/6090033068507002.UyMnHxfF3gkAeBYHhxa6V1Edazs=
+</pre></div>
+</div>
+</div>
+<p>用户 <code class="docutils literal notranslate"><span class="pre">foo</span></code> 的 <code class="docutils literal notranslate"><span class="pre">sssd.conf</span></code> 配置如下：</p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[sssd]</span>
+<span class="na">services</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">pam</span>
+<span class="na">domains</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">local</span>
+
+<span class="k">[certmap/local/foo]</span>
+<span class="na">matchrule</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&lt;SUBJECT&gt;.*CN=TRVMRC[A-Z0-9]+/6090033068507002\.UyMnHxfF3gkAeBYHhxa6V1Edazs=.*</span>
+
+<span class="k">[domain/local]</span>
+<span class="na">id_provider</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">proxy</span>
+<span class="na">proxy_lib_name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">files</span>
+<span class="na">local_auth_policy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">only</span>
+
+<span class="k">[pam]</span>
+<span class="na">pam_cert_auth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">True</span>
+</pre></div>
+</div>
+<p>请注意，包含 <code class="docutils literal notranslate"><span class="pre">matchrule</span></code> 正则表达式的部分应采用 <code class="docutils literal notranslate"><span class="pre">[certmap/$PROVIDER/$USER_ID]</span></code> 的形式。</p>
+</section>
+<section id="id2">
+<h4>故障排查<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h4>
+<p>在高于 Ubuntu 20.04 的版本中，可以这样测试用户映射是否正常工作：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">dbus-send</span> <span class="pre">--system</span> <span class="pre">--print-reply</span> <span class="pre">\</span>
+<span class="pre">&gt;</span>&#160;&#160;&#160;&#160; <span class="pre">--dest=org.freedesktop.sssd.infopipe</span> <span class="pre">\</span>
+<span class="pre">&gt;</span>&#160;&#160;&#160;&#160; <span class="pre">/org/freedesktop/sssd/infopipe/Users</span> <span class="pre">\</span>
+<span class="pre">&gt;</span>&#160;&#160;&#160;&#160; <span class="pre">org.freedesktop.sssd.infopipe.Users.ListByCertificate</span> <span class="pre">\</span>
+<span class="pre">&gt;</span>&#160;&#160;&#160;&#160; <span class="pre">string:&quot;$(cat</span> <span class="pre">card-cert.pem)&quot;</span> <span class="pre">uint32:10</span></code></span></div>
+</div>
+<p>这应返回包含预期用户 ID 的对象路径：</p>
+<div class="terminal docutils container">
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>method return time=1605127192.698667 sender=:1.1628 -&gt; destination=:1.1629 serial=6 reply_serial=2
+   array [
+      object path "/org/freedesktop/sssd/infopipe/Users/implicit_5ffiles/1000"
+   ]
+</pre></div>
+</div>
+</div>
+</section>
+<section id="example-of-sssd-configuration">
+<h4>SSSD 配置示例<a class="headerlink" href="#example-of-sssd-configuration" title="Link to this heading">¶</a></h4>
+<p>用于访问系统的 SSSD 配置不在本文档范围内，但用于智能卡登录时，它至少应包含以下值：</p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[sssd]</span>
+<span class="c1"># Comma separated list of domains</span>
+<span class="c1">;domains = your-domain1, your-domain2</span>
+
+<span class="c1"># comma-separated list of SSSD services</span>
+<span class="c1"># pam might be implicitly loaded already, so the line is optional</span>
+<span class="na">services</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">pam</span>
+
+<span class="c1"># You can enable debug of the SSSD daemon</span>
+<span class="c1"># Logs will be in /var/log/sssd/sssd.log</span>
+<span class="c1">;debug_level = 10</span>
+
+<span class="c1"># A mapping between the Smart Card certificate and users</span>
+<span class="c1">;[certmap/your-domain1/&lt;username1&gt;]</span>
+<span class="c1">;matchrule = &lt;SUBJECT&gt;.*CN=&lt;REGEX MATCHING CARD1 CN&gt;.*</span>
+
+<span class="c1">;[certmap/your-domain2/&lt;username2&gt;]</span>
+<span class="c1">;matchrule = &lt;SUBJECT&gt;.*CN=&lt;REGEX MATCHING CARD2 CN&gt;.*</span>
+
+<span class="k">[pam]</span>
+<span class="na">pam_cert_auth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">True</span>
+
+<span class="c1"># The Certificate DB to be used:</span>
+<span class="c1"># - Needs to be an openSSL CA certificates list</span>
+<span class="c1">;pam_cert_db_path = /etc/ssl/certs/ca-certificates.crt</span>
+
+<span class="c1"># You can enable debug infos for the PAM module</span>
+<span class="c1"># Logs will be in /var/log/sssd/sssd_pam.log</span>
+<span class="c1"># p11 child logs are in /var/log/sssd/p11_child.log</span>
+<span class="c1"># standard auth logs are in /var/log/auth.log</span>
+<span class="c1">;pam_verbosity = 10</span>
+<span class="c1">;debug_level = 10</span>
+</pre></div>
+</div>
+<p>一般来说，配置文件中的内容会影响 SSSD 调用 <code class="docutils literal notranslate"><span class="pre">p11_child</span></code> 工具（即负责实际身份验证的工具）的方式。详情请参阅 <em class="manpage"><a class="manpage reference external" href="https://manpages.ubuntu.com/manpages/lts/en/man5/sssd.conf.5.html">sssd.conf(5)</a></em>。</p>
+<p>每次更改配置后都应重启 SSSD（<code class="docutils literal notranslate"><span class="pre">systemctl</span> <span class="pre">restart</span> <span class="pre">sssd</span></code>）。</p>
+</section>
+</section>
+</section>
+<section id="configure-gdm">
+<h2>配置 GDM<a class="headerlink" href="#configure-gdm" title="Link to this heading">¶</a></h2>
+<p>GDM 是 GNOME 和 Ubuntu 中的默认桌面管理器。您可以配置 GDM 是要求密码身份验证还是智能卡身份验证，或者是否让您在登录时选择身份验证方法。</p>
+<p>该配置保存在 <code class="docutils literal notranslate"><span class="pre">/etc/pam.d/gdm-smartcard</span></code> PAM 文件中。</p>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>从 Ubuntu 26.10 开始，登录界面提供了一个菜单按钮，您可以在所有已启用的身份验证方法之间进行选择。</p>
+</div>
+<section id="require-smart-card-authentication">
+<h3>要求智能卡身份验证<a class="headerlink" href="#require-smart-card-authentication" title="Link to this heading">¶</a></h3>
+<p>使用此 PAM 配置，用户需要智能卡才能登录。</p>
+<p>这是默认配置，但我们将其记录下来以保持完整：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">gdm-config</span> <span class="pre">smartcard</span> <span class="pre">--required</span></code></span></div>
+</div>
+</section>
+<section id="enable-smart-card-access-with-password-fallback">
+<h3>启用智能卡访问并回退到密码<a class="headerlink" href="#enable-smart-card-access-with-password-fallback" title="Link to this heading">¶</a></h3>
+<p>使用此 PAM 配置时，将首先尝试智能卡访问；如果没有可用的智能卡或智能卡验证失败，则改用密码身份验证：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">gdm-config</span> <span class="pre">smartcard</span> <span class="pre">--enable</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">gdm-config</span> <span class="pre">password</span> <span class="pre">--enable</span></code></span></div>
+</div>
+</section>
+<section id="disable-password-access-in-gdm-settings">
+<h3>在 GDM 设置中禁用密码访问<a class="headerlink" href="#disable-password-access-in-gdm-settings" title="Link to this heading">¶</a></h3>
+<p>这样做可以防止加载 <code class="docutils literal notranslate"><span class="pre">gdm-password</span></code> PAM 配置。通常并不需要，因为我们已经有了避免这种情况的配置文件，但在某些场景下可能有用：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">gdm-config</span> <span class="pre">password</span> <span class="pre">--disable</span></code></span></div>
+</div>
+</section>
+<section id="disable-smart-card-access-in-gdm-settings">
+<h3>在 GDM 设置中禁用智能卡访问<a class="headerlink" href="#disable-smart-card-access-in-gdm-settings" title="Link to this heading">¶</a></h3>
+<p>当读卡器中插入了令牌时，始终会使用智能卡身份验证。有些情况下这并不是期望的行为，因此可以将其禁用。</p>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>从 Ubuntu 26.10 开始，即使插入了智能卡，您也可以在登录界面通过菜单选择其他身份验证方法。</p>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">gdm-config</span> <span class="pre">smartcard</span> <span class="pre">--disable</span></code></span></div>
+</div>
+</section>
+<section id="lock-gdm-settings-for-users">
+<h3>为用户锁定 GDM 设置<a class="headerlink" href="#lock-gdm-settings-for-users" title="Link to this heading">¶</a></h3>
+<p>您可以阻止用户更改身份验证设置。这可以通过锁定某些 GSettings 值来实现。</p>
+<p>例如，您可以配置为登录需要智能卡，但解锁时禁用智能卡。或者，您可以阻止用户为解锁禁用智能卡身份验证。</p>
+<p>如果不应用此锁定，用户就有可能设置自己的配置，从而覆盖系统范围的身份验证设置。</p>
+<p>在以下示例中，启用了智能卡登录，禁用了密码登录，并锁定了这些设置：</p>
+<ol class="arabic">
+<li><p>如果 <code class="docutils literal notranslate"><span class="pre">/etc/dconf/profile/user</span></code> 文件尚不存在，请使用以下内容创建它：</p>
+<div class="literal-block-wrapper docutils container" id="id4">
+<div class="code-block-caption"><span class="caption-text"><code class="docutils literal notranslate"><span class="pre">/etc/dconf/profile/user</span></code></span><a class="headerlink" href="#id4" title="Link to this code">¶</a></div>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="na">user-db</span><span class="o">:</span><span class="s">user</span>
+<span class="na">system-db</span><span class="o">:</span><span class="s">local</span>
+</pre></div>
+</div>
+</div>
+</li>
+<li><p>创建 <code class="docutils literal notranslate"><span class="pre">locks</span></code> 目录：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">mkdir</span> <span class="pre">-p</span> <span class="pre">/etc/dconf/db/local.d/locks</span></code></span></div>
+</div>
+</li>
+<li><p>要禁用密码身份验证，请使用以下内容创建 <code class="docutils literal notranslate"><span class="pre">/etc/dconf/db/local.d/00_gdm-password-disable</span></code> 文件：</p>
+<div class="literal-block-wrapper docutils container" id="id5">
+<div class="code-block-caption"><span class="caption-text"><code class="docutils literal notranslate"><span class="pre">/etc/dconf/db/local.d/00_gdm-password-disable</span></code></span><a class="headerlink" href="#id5" title="Link to this code">¶</a></div>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[org/gnome/login-screen]</span>
+<span class="na">enable-password-authentication</span><span class="o">=</span><span class="s">false</span>
+</pre></div>
+</div>
+</div>
+</li>
+<li><p>要启用智能卡身份验证，请使用以下内容创建 <code class="docutils literal notranslate"><span class="pre">/etc/dconf/db/local.d/00_gdm-smartcard-enable</span></code> 文件：</p>
+<div class="literal-block-wrapper docutils container" id="id6">
+<div class="code-block-caption"><span class="caption-text"><code class="docutils literal notranslate"><span class="pre">/etc/dconf/db/local.d/00_gdm-smartcard-enable</span></code></span><a class="headerlink" href="#id6" title="Link to this code">¶</a></div>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[org/gnome/login-screen]</span>
+<span class="na">enable-smartcard-authentication</span><span class="o">=</span><span class="s">true</span>
+</pre></div>
+</div>
+</div>
+</li>
+<li><p>要为所有用户锁定这些设置，请使用以下内容创建 <code class="docutils literal notranslate"><span class="pre">/etc/dconf/db/local.d/locks/00_gdm-smartcard-locks</span></code> 文件：</p>
+<div class="literal-block-wrapper docutils container" id="id7">
+<div class="code-block-caption"><span class="caption-text"><code class="docutils literal notranslate"><span class="pre">/etc/dconf/db/local.d/locks/00_gdm-smartcard-locks</span></code></span><a class="headerlink" href="#id7" title="Link to this code">¶</a></div>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="na">/org/gnome/login-screen/enable-password-authentication</span>
+<span class="na">/org/gnome/login-screen/enable-smartcard-authentication</span>
+</pre></div>
+</div>
+</div>
+</li>
+<li><p>更新系统数据库：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">dconf</span> <span class="pre">update</span></code></span></div>
+</div>
+</li>
+</ol>
+<p>有关 GNOME <code class="docutils literal notranslate"><span class="pre">dconf</span></code> 锁定系统的更多信息，请参阅 <em class="manpage"><a class="manpage reference external" href="https://manpages.ubuntu.com/manpages/lts/en/man7/dconf.7.html">dconf(7)</a></em> 或 <a class="reference external" href="https://help.gnome.org/admin/system-admin-guide/stable/dconf-lockdown.html.en">GNOME 文档</a>。</p>
+</section>
+<section id="id3">
+<h3>故障排查<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h3>
+<p>鉴于涉及的组件众多，获得可用的配置可能比较棘手，因此虽然可以独立测试堆栈的较低层级，但也可以使用 <code class="docutils literal notranslate"><span class="pre">pamtester</span></code> 模拟 GDM 的行为。</p>
+<p>要获得更好的调试日志，还可以更改 <code class="docutils literal notranslate"><span class="pre">/etc/sssd/sssd.conf</span></code>，使其包含：</p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[pam]</span>
+<span class="na">pam_verbosity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">10</span>
+<span class="na">debug_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">10</span>
+</pre></div>
+</div>
+<p>并将 <code class="docutils literal notranslate"><span class="pre">/etc/gdm3/custom.conf</span></code> 更改为包含：</p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[debug]</span>
+<span class="na">Enable</span><span class="o">=</span><span class="s">true</span>
+</pre></div>
+</div>
+<p>您可以用它在不必真正登录/注销的情况下检查配置：</p>
+<ol class="arabic">
+<li><p>安装它：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">pamtester</span></code></span></div>
+</div>
+</li>
+<li><p>以独立方式运行身份验证服务：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pamtester</span> <span class="pre">-v</span> <span class="pre">gdm-smartcard</span> <span class="pre">$USER</span> <span class="pre">authenticate</span></code></span></div>
+</div>
+</li>
+<li><p>运行身份验证服务以从证书获取用户：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pamtester</span> <span class="pre">-v</span> <span class="pre">gdm-smartcard</span> <span class="pre">&quot;&quot;</span> <span class="pre">authenticate</span></code></span></div>
+</div>
+</li>
+<li><p>您可以阅读以下日志来检查发生了什么：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">less</span> <span class="pre">/var/log/auth.log</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">less</span> <span class="pre">/var/log/sssd/sssd_pam.log</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">less</span> <span class="pre">/var/log/sssd/p11_child.log</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">journalctl</span> <span class="pre">|</span> <span class="pre">grep</span> <span class="pre">gdm</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">journalctl</span> <span class="pre">--unit='*gdm*'</span></code></span></div>
+</div>
+</li>
+</ol>
+</section>
+</section>
+<section id="configure-gnome-settings-daemon">
+<h2>配置 GNOME 设置守护进程<a class="headerlink" href="#configure-gnome-settings-daemon" title="Link to this heading">¶</a></h2>
+<p>GNOME 设置守护进程负责在 GNOME 中监视智能卡状态，在令牌添加或移除时发出通知。这样可以控制某些操作。</p>
+<section id="set-action-on-card-removal">
+<h3>设置移除卡片时的操作<a class="headerlink" href="#set-action-on-card-removal" title="Link to this heading">¶</a></h3>
+<p>当用于登录的智能卡令牌从系统中移除时，GNOME 可以自动做出反应，例如锁定屏幕，甚至注销用户。</p>
+<section id="user-setting">
+<h4>用户设置<a class="headerlink" href="#user-setting" title="Link to this heading">¶</a></h4>
+<p>这可以通过仅更改以下 GSettings 键来为每个用户在用户级别进行配置：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">gsettings</span> <span class="pre">set</span> <span class="pre">org.gnome.settings-daemon.peripherals.smartcard</span> <span class="pre">removal-action</span> <span class="pre">'lock-screen'</span></code></span></div>
+</div>
+<p>有效值为 <code class="docutils literal notranslate"><span class="pre">none</span></code>、<code class="docutils literal notranslate"><span class="pre">lock-screen</span></code> 或 <code class="docutils literal notranslate"><span class="pre">force-logout</span></code>。</p>
+</section>
+<section id="global-settings">
+<h4>全局设置<a class="headerlink" href="#global-settings" title="Link to this heading">¶</a></h4>
+<p>系统管理员可以在用户级别锁定此值</p>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>这是通过 GNOME <code class="docutils literal notranslate"><span class="pre">dconf</span></code> 锁定系统完成的。您可以在 <em class="manpage"><a class="manpage reference external" href="https://manpages.ubuntu.com/manpages/lts/en/man7/dconf.7.html">dconf(7)</a></em> 或 <a class="reference external" href="https://help.gnome.org/admin/system-admin-guide/stable/dconf-lockdown.html.en">GNOME 文档</a>中了解更多信息。</p>
+</div>
+<p>具体示例可以是：</p>
+<ol class="arabic">
+<li><p>创建 <code class="docutils literal notranslate"><span class="pre">dconf</span></code> 配置文件。如果此类文件已经存在，则可能不需要此步骤：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">&lt;&lt;</span> <span class="pre">EOF</span> <span class="pre">|</span> <span class="pre">sudo</span> <span class="pre">tee</span> <span class="pre">-a</span> <span class="pre">/etc/dconf/profile/user</span>
+<span class="pre">&gt;</span> <span class="pre">user-db:user</span>
+<span class="pre">&gt;</span> <span class="pre">system-db:local</span>
+<span class="pre">&gt;</span> <span class="pre">EOF</span></code></span></div>
+</div>
+</li>
+<li><p>创建 <code class="docutils literal notranslate"><span class="pre">locks</span></code> 目录：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">mkdir</span> <span class="pre">-p</span> <span class="pre">/etc/dconf/db/local.d/locks</span></code></span></div>
+</div>
+</li>
+<li><p>在移除智能卡时锁定屏幕：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">&lt;&lt;</span> <span class="pre">EOF</span> <span class="pre">|</span> <span class="pre">sudo</span> <span class="pre">tee</span> <span class="pre">-a</span> <span class="pre">/etc/dconf/db/local.d/00_gsd-smartcard-action</span>
+<span class="pre">&gt;</span> <span class="pre">[org/gnome/settings-daemon/peripherals/smartcard]</span>
+<span class="pre">&gt;</span> <span class="pre">removal-action='lock-screen'</span>
+<span class="pre">&gt;</span> <span class="pre">EOF</span></code></span></div>
+</div>
+<p>有效选项为 <code class="docutils literal notranslate"><span class="pre">lock-screen</span></code>、<code class="docutils literal notranslate"><span class="pre">force-logout</span></code> 或 <code class="docutils literal notranslate"><span class="pre">none</span></code>。</p>
+</li>
+<li><p>使该操作不可由用户配置：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">&lt;&lt;</span> <span class="pre">EOF</span> <span class="pre">|</span> <span class="pre">sudo</span> <span class="pre">tee</span> <span class="pre">-a</span> <span class="pre">/etc/dconf/db/local.d/locks/00_gsd-smartcard-action</span>
+<span class="pre">&gt;</span> <span class="pre">/org/gnome/settings-daemon/peripherals/smartcard/removal-action</span>
+<span class="pre">&gt;</span> <span class="pre">EOF</span></code></span></div>
+</div>
+</li>
+<li><p>更新系统数据库：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">dconf</span> <span class="pre">update</span></code></span></div>
+</div>
+</li>
+</ol>
+<p>可以安全地删除这些文件以禁用锁定（如果没有设置其他覆盖/锁定，也包括 <code class="docutils literal notranslate"><span class="pre">profile/user</span></code> 文件）。</p>
+</section>
+</section>
+</section>
+<section id="testing-the-configuration">
+<h2>测试配置<a class="headerlink" href="#testing-the-configuration" title="Link to this heading">¶</a></h2>
+<p>现在所有部分都已配置完毕，只需插入智能卡，就应要求使用它进行 GDM 登录和解锁。</p>
+<p>如果不是这样，请逐一查看本指南中各个<em>故障排查</em>部分，找出问题所在；阅读日志输出应该足以弄清需要修复的内容。</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+   
+
+<div class="related-pages">
+  
+  
+    
+  
+  
+  
+</div>
+<div class="bottom-of-page">
+  <div class="left-details">
+    <div class="copyright">
+        &copy; 2026 Canonical Ltd.
+    </div><div class="license">
+        This page is licensed under CC-BY-SA-4.0
+      </div><div class="last-updated">
+      Last updated on 2026 年 10 月 13 日</div>
+  </div>
+  <div>
+   
+  </div>
+  <div class="right-details">
+  </div>
+</div>
+
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+<div class="toc-sticky toc-scroll">
+   
+    <div class="toc-title-container">
+      <span class="toc-title">
+       目录
+      </span>
+    </div>
+    <div class="toc-tree-container">
+      <div class="toc-tree">
+        <ul>
+<li><a class="reference internal" href="#">使用智能卡登录</a><ul>
+<li><a class="reference internal" href="#overview">概述</a><ul>
+<li><a class="reference internal" href="#what-you-ll-learn">您将学到什么</a></li>
+<li><a class="reference internal" href="#what-you-ll-need">您需要准备的内容</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#prerequisites">前提条件</a><ul>
+<li><a class="reference internal" href="#smart-card-pkcs-11-modules">智能卡 PKCS#11 模块</a></li>
+<li><a class="reference internal" href="#extracting-smart-card-x-509-certificate">提取智能卡 X.509 证书</a></li>
+<li><a class="reference internal" href="#certificate-authority-verification">证书颁发机构验证</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#configure-sssd">配置 SSSD</a><ul>
+<li><a class="reference internal" href="#disclaimer">免责声明</a></li>
+<li><a class="reference internal" href="#include-the-ca-certificates-in-the-sssd-ca-database">将 CA 证书纳入 SSSD CA 数据库</a><ul>
+<li><a class="reference internal" href="#ca-certificate-verification-options">CA 证书验证选项</a></li>
+<li><a class="reference internal" href="#troubleshooting">故障排查</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enable-pam-service">启用 PAM 服务</a></li>
+<li><a class="reference internal" href="#certificates-mapping">证书映射</a><ul>
+<li><a class="reference internal" href="#for-local-users">对于本地用户</a></li>
+<li><a class="reference internal" href="#id2">故障排查</a></li>
+<li><a class="reference internal" href="#example-of-sssd-configuration">SSSD 配置示例</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#configure-gdm">配置 GDM</a><ul>
+<li><a class="reference internal" href="#require-smart-card-authentication">要求智能卡身份验证</a></li>
+<li><a class="reference internal" href="#enable-smart-card-access-with-password-fallback">启用智能卡访问并回退到密码</a></li>
+<li><a class="reference internal" href="#disable-password-access-in-gdm-settings">在 GDM 设置中禁用密码访问</a></li>
+<li><a class="reference internal" href="#disable-smart-card-access-in-gdm-settings">在 GDM 设置中禁用智能卡访问</a></li>
+<li><a class="reference internal" href="#lock-gdm-settings-for-users">为用户锁定 GDM 设置</a></li>
+<li><a class="reference internal" href="#id3">故障排查</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#configure-gnome-settings-daemon">配置 GNOME 设置守护进程</a><ul>
+<li><a class="reference internal" href="#set-action-on-card-removal">设置移除卡片时的操作</a><ul>
+<li><a class="reference internal" href="#user-setting">用户设置</a></li>
+<li><a class="reference internal" href="#global-settings">全局设置</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#testing-the-configuration">测试配置</a></li>
+</ul>
+</li>
+</ul>
+
+      </div>
+    </div>
+   
+    
+  </div>
+
+    </aside>
+  </div>
+</div><script src="../../_static/jquery.js?v=5d32c60e"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="../../_static/documentation_options.js?v=7da643a4"></script>
+    <script src="../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=25066c07"></script>
+    <script src="../../_static/config-options.js"></script>
+    <script src="../../_static/contributors.js"></script>
+    <script src="../../_static/translations.js?v=beaddf03"></script>
+    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../_static/js/bundle.js?v=4baf66b4"></script>
+    <script src="../../_static/js/overwrite_links.js?v=d74d9203"></script>
+    <script src="../../_static/header-nav.js?v=e117ad08"></script>
+    <script src="../../_static/github_issue_links.js?v=355d2de4"></script>
+    
+<script>
+  const github_url = "https://github.com/ubuntu/ubuntu-desktop-documentation";
+  const feedback_link = "";
+</script>
+</body>
+</html>

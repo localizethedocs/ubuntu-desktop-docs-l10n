@@ -1,0 +1,725 @@
+<!doctype html>
+<html class="no-js" lang="zh-CN" data-content_root="../../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta content="Learn to start the Orca screen reader, set its keyboard layout and modifier, and read web pages in Firefox with keyboard commands." name="description" />
+<meta property="og:title" content="开始使用屏幕阅读器" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ubuntu.com/desktop/docs/en/latest/tutorial/get-started-with-the-screen-reader/" />
+<meta property="og:site_name" content="Ubuntu Desktop" />
+<meta property="og:description" content="主题：无障碍 Ubuntu Desktop 自带 Orca 屏幕阅读器。Orca 是一款开源工具，它可以朗读屏幕上的文本，并让您使用键盘命令浏览用户界面。 让我们来探索如何启动屏幕阅读器，并在不依赖视觉的情况下使用 Ubuntu Desktop 界面。 启用屏幕阅读器: 首先，关闭所有窗口。最好在干净的桌面上操作，以免某些应用程序截获您的键盘命令。 要启动屏幕阅读器，请按 Super+ Al..." />
+<meta property="og:image" content="https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg" />
+<meta property="og:image:alt" content="Ubuntu Desktop" />
+
+    <meta property="article:modified_time" content="2026-10-13T10:48:22+00:00" /><link rel="index" title="索引" href="../../genindex/"><link rel="search" title="搜索" href="../../search/"><link rel="next" title="Linux 命令行入门" href="../the-linux-command-line-for-beginners/"><link rel="prev" title="安装 Ubuntu Desktop" href="../install-ubuntu-desktop/">
+        <link rel="canonical" href="https://projects.localizethedocs.org/ubuntu-desktop-docs-l10ntutorial/get-started-with-the-screen-reader/">
+
+    <link rel="shortcut icon" href="../../_static/favicon.png"><!-- Generated with Sphinx 7.4.7 and Furo 2025.12.19 -->
+        <title>开始使用屏幕阅读器 - Ubuntu Desktop documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/config-options.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/contributors.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/related-links.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/terminal.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/youtube.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/cookie-banner.css?v=3810d303" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=022106c6" />
+    <link rel="stylesheet" type="text/css" href="../../_static/header.css?v=a8078839" />
+    <link rel="stylesheet" type="text/css" href="../../_static/github_issue_links.css?v=3d761185" />
+    <link rel="stylesheet" type="text/css" href="../../_static/furo_colors.css?v=4cd1adcf" />
+    
+
+
+<script type="text/javascript" src="../../ltd-provenance.js"></script>
+<script type="text/javascript" src="../../ltd-current.js"></script>
+<script type="text/javascript" src="../../../../ltd-config.js"></script>
+<script type="text/javascript" src="../../../../ltd-flyout.js"></script>
+</head>
+  <body>
+    <header id="header" class="p-navigation">
+
+  <div class="p-navigation__nav" role="menubar">
+
+    <ul class="p-navigation__links" role="menu">
+
+      <li>
+        
+        <a class="p-logo" href="https://ubuntu.com/desktop" aria-current="page">
+          <img src="../../_static/tag.png" alt="Logo" class="p-logo-image">
+          <div class="p-logo-text p-heading--4">Ubuntu Desktop
+          </div>
+        </a>
+        
+      </li>
+
+      <li class="nav-ubuntu-com">
+        
+        <a href="https://ubuntu.com/desktop" class="p-navigation__link">ubuntu.com/desktop</a>
+        
+      </li>
+
+      <li class="nav-dropdown">
+        <a href="#" class="p-navigation__link nav-more-links"
+           id="more-resources-toggle"
+           aria-haspopup="true"
+           aria-expanded="false">
+          More resources
+        </a>
+        <ul class="more-links-dropdown" aria-labelledby="more-resources-toggle">
+          
+          <li>
+            <a href="https://discourse.ubuntu.com/c/project/desktop/" class="p-navigation__sub-link p-dropdown__link">Discourse</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://chat.canonical.com/canonical/channels/desktop" class="p-navigation__sub-link p-dropdown__link">Mattermost</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://matrix.to/#/#desktop-dev:ubuntu.com" class="p-navigation__sub-link p-dropdown__link">Matrix</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://github.com/ubuntu/ubuntu-desktop-documentation" class="p-navigation__sub-link p-dropdown__link">GitHub</a>
+          </li>
+          
+
+        </ul>
+      </li>
+
+    </ul>
+  </div>
+</header>
+   
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../../"><div class="brand">Ubuntu Desktop documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../../">
+  
+  <span class="sidebar-brand-text">Ubuntu Desktop documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../../search/" role="search">
+    <input class="sidebar-search" placeholder="搜索" name="q" aria-label="搜索">
+    <input type="submit" value="Go">
+    <input type="hidden" name="check_keywords" value="yes">
+    <input type="hidden" name="area" value="default">
+  </form>
+  <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../">Tutorials</a><input aria-label="Toggle navigation of Tutorials" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../try-ubuntu-desktop/">试用 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../install-ubuntu-desktop/">安装 Ubuntu Desktop</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">开始使用屏幕阅读器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../the-linux-command-line-for-beginners/">Linux 命令行入门</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../how-to/">操作指南</a><input aria-label="Toggle navigation of 操作指南" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/create-a-bootable-usb-stick/">创建一个可启动 U 盘</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/reconfigure-windows-to-use-ahci/">重新配置 Windows 以使用 AHCI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/turn-off-bitlocker-in-windows/">在 Windows 中关闭 BitLocker</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/encrypt-your-disk-with-tpm/">使用 TPM 加密磁盘</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/accessibility/">Accessibility</a><input aria-label="Toggle navigation of Accessibility" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/find-the-accessibility-menu/">Find the accessibility menu</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../how-to/accessibility/orca/">屏幕阅读器</a><input aria-label="Toggle navigation of 屏幕阅读器" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/read-screen-aloud/">Read the screen aloud</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/read-screen-in-braille/">Read the screen in Braille</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader/">Navigate the screen using the screen reader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/read-documents-and-web-pages-using-the-screen-reader/">Read documents and web pages using the screen reader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/add-dictionary-entries/">Add, edit, or remove dictionary entries</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/adjust-the-contrast/">Adjust the contrast</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/change-text-size-on-the-screen/">Change text size on the screen</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/magnify-a-screen-area/">Magnify a screen area</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/make-the-keyboard-cursor-blink/">Make the keyboard cursor blink</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/flash-the-screen-for-alert-sounds/">Flash the screen for alert sounds</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad/">Adjust the speed of the mouse and touchpad</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/click-and-move-the-mouse-pointer-using-the-keypad/">Click and move the mouse pointer using the keypad</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/adjust-the-double-click-speed/">Adjust the double-click speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/simulate-a-right-mouse-click/">Simulate a right mouse click</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/simulate-clicking-by-hovering/">Simulate clicking by hovering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/navigate-the-interface-using-the-keyboard/">Navigate the interface using the keyboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/manage-repeated-key-presses/">Manage repeated key presses</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/turn-on-bounce-keys/">Turn on bounce keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/turn-on-slow-keys/">Turn on slow keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/turn-on-sticky-keys/">Turn on sticky keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/use-an-on-screen-keyboard/">Use an on-screen keyboard</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/software/">Install or remove software</a><input aria-label="Toggle navigation of Install or remove software" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/install-an-application/">Install an application</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/remove-an-application/">Remove an application</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/install-languages/">Install languages</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/add-a-software-repository/">Add a software repository</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/graphics/">Graphics</a><input aria-label="Toggle navigation of Graphics" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/graphics/install-nvidia-drivers/">Install NVIDIA drivers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package/">Build your own NVIDIA modules using the DKMS package</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/graphics/troubleshoot-nvidia/">Troubleshoot your NVIDIA GPU and drivers</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/record-the-screen/">录制屏幕</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/log-in-using-a-smart-card/">使用智能卡登录</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/enable-smart-cards-in-snapped-browsers/">在 snap 版浏览器中启用智能卡</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/configure-hardware-backed-disk-encryption/">配置硬件支持的磁盘加密</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/recover-data-from-hardware-backed-disk-encryption/">Recover data from hardware-backed disk encryption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/share-your-desktop-remotely/">远程共享您的桌面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/access-a-remote-desktop/">访问远程桌面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/change-the-default-terminal/">更改默认终端</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/start-an-application-at-login/">在登录时启动应用程序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/upgrade-ubuntu-desktop/">升级 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/switch-between-an-lts-and-interim-release/">在 LTS 和过渡版本之间切换</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/troubleshoot/">Common problems</a><input aria-label="Toggle navigation of Common problems" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/troubleshoot/bluetooth/">Bluetooth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/troubleshoot/improve-screen-reader-usability/">Improve screen reader usability</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../reference/">Reference</a><input aria-label="Toggle navigation of Reference" class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" role="switch" type="checkbox"/><label for="toctree-checkbox-8"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/advanced-disk-setup-features/">Advanced disk setup features</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/hardware-backed-disk-encryption-requirements/">Hardware-backed disk encryption requirements</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/intel-rst-during-ubuntu-installation/">Intel RST during Ubuntu installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/bitlocker-during-ubuntu-installation/">BitLocker during Ubuntu installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/keyboard-navigation-shortcuts/">Keyboard navigation shortcuts</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../reference/accessibility/">Accessibility</a><input aria-label="Toggle navigation of Accessibility" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../reference/accessibility/orca-preferences/">Screen reader preferences</a><input aria-label="Toggle navigation of Screen reader preferences" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-general/">General preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-profile/">Profiles</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-key-binding/">Key bindings preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-voice/">Voice preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-speech/">Speech preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-key-echo/">Key echo preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-braille/">Braille preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-text-attributes/">Text attributes preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-table-navigation/">Table navigation preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-spellcheck/">Spellcheck preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-chat/">Chat preferences</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../reference/accessibility/orca-structural-navigation-commands/">Orca Structural Navigation commands</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../reference/accessibility/dbus/">AT-SPI DBus XML interfaces</a><input aria-label="Toggle navigation of AT-SPI DBus XML interfaces" class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" role="switch" type="checkbox"/><label for="toctree-checkbox-11"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Accessible/">org.a11y.atspi.Accessible</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Action/">org.a11y.atspi.Action</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Application/">org.a11y.atspi.Application</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Cache/">org.a11y.atspi.Cache</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Collection/">org.a11y.atspi.Collection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Component/">org.a11y.atspi.Component</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController/">org.a11y.atspi.DeviceEventController</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventListener/">org.a11y.atspi.DeviceEventListener</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Document/">org.a11y.atspi.Document</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.EditableText/">org.a11y.atspi.EditableText</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Document/">org.a11y.atspi.Event.Document</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Focus/">org.a11y.atspi.Event.Focus</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard/">org.a11y.atspi.Event.Keyboard</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse/">org.a11y.atspi.Event.Mouse</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Object/">org.a11y.atspi.Event.Object</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal/">org.a11y.atspi.Event.Terminal</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Window/">org.a11y.atspi.Event.Window</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Hyperlink/">org.a11y.atspi.Hyperlink</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Hypertext/">org.a11y.atspi.Hypertext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Image/">org.a11y.atspi.Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Registry/">org.a11y.atspi.Registry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Selection/">org.a11y.atspi.Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Socket/">org.a11y.atspi.Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Table/">org.a11y.atspi.Table</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.TableCell/">org.a11y.atspi.TableCell</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Text/">org.a11y.atspi.Text</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Value/">org.a11y.atspi.Value</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../explanation/">Explanation</a><input aria-label="Toggle navigation of Explanation" class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" role="switch" type="checkbox"/><label for="toctree-checkbox-12"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/about-ubuntu-desktop/">About Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/why-we-use-the-terminal-on-linux/">Why we use the terminal on Linux</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/what-is-the-menu-key/">What is the Menu key?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/accessibility-stack/">Accessibility stack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/snap-and-deb-packages/">Snap and deb packages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/hardware-backed-disk-encryption/">Hardware-backed disk encryption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/hardware-stack/">Hardware stack</a></li>
+</ul>
+</li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="edit-this-page">
+  <a class="muted-link" href="https://github.com/ubuntu/ubuntu-desktop-documentation/edit/main/docs/tutorial/get-started-with-the-screen-reader.md" title="Contribute to this page">
+    <svg><use href="#svg-pencil"></use></svg>
+    <span class="visually-hidden">Contribute to this page</span>
+  </a>
+</div><div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <p class="tags">主题：无障碍</p>
+<section id="get-started-with-the-screen-reader">
+<span id="id1"></span><h1>开始使用屏幕阅读器<a class="headerlink" href="#get-started-with-the-screen-reader" title="Link to this heading">¶</a></h1>
+<p>Ubuntu Desktop 自带 Orca 屏幕阅读器。Orca 是一款开源工具，它可以朗读屏幕上的文本，并让您使用键盘命令浏览用户界面。</p>
+<p>让我们来探索如何启动屏幕阅读器，并在不依赖视觉的情况下使用 Ubuntu Desktop 界面。</p>
+<section id="enable-the-screen-reader">
+<h2>启用屏幕阅读器<a class="headerlink" href="#enable-the-screen-reader" title="Link to this heading">¶</a></h2>
+<p>首先，关闭所有窗口。最好在干净的桌面上操作，以免某些应用程序截获您的键盘命令。</p>
+<p>要启动屏幕阅读器，请按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Super</kbd>+<kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">S</kbd></kbd>。我们所说的 <kbd class="kbd docutils literal notranslate">Super</kbd> 键，在 PC 键盘上是带有 Windows 徽标的按键，在 Apple 键盘上则是 <kbd class="kbd docutils literal notranslate">Cmd</kbd> 键。</p>
+<p>Orca 会立即播报“屏幕阅读器已开启”。</p>
+<p>稍后，您可以使用同一快捷键关闭屏幕阅读器。现在，请让它保持开启。</p>
+</section>
+<section id="determine-your-keyboard-layout">
+<h2>确定您的键盘布局<a class="headerlink" href="#determine-your-keyboard-layout" title="Link to this heading">¶</a></h2>
+<p>Orca 使用的键盘命令因键盘的尺寸和布局而异。在了解 Orca 命令之前，您需要弄清 Orca 正在使用哪种布局。</p>
+<ol class="arabic">
+<li><p>按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">F2</kbd></kbd>。此时会打开 <span class="guilabel">运行命令</span> 对话框，Orca 会将其播报出来。如果对话框没有打开，您可能需要同时按 <kbd class="kbd docutils literal notranslate">Fn</kbd> 键和 <kbd class="kbd docutils literal notranslate">F2</kbd>。</p></li>
+<li><p>在对话框中输入 <code class="docutils literal notranslate"><span class="pre">orca</span> <span class="pre">--setup</span></code>，然后按 <kbd class="kbd docutils literal notranslate">Enter</kbd>。</p>
+<p>此时会打开 <span class="guilabel">屏幕阅读器首选项</span> 窗口，并且 <span class="guilabel">配置文件</span> 标签页处于活动状态。</p>
+</li>
+<li><p>使用 <kbd class="kbd docutils literal notranslate">向下箭头</kbd> 键导航到 <span class="guilabel">命令</span> 标签页。</p></li>
+<li><p>按 <kbd class="kbd docutils literal notranslate">Tab</kbd>。焦点会移到窗口中的第一个元素，即键盘布局选择器。</p>
+<p>Orca 会播报您的布局类型：笔记本布局或桌面布局。</p>
+<p>如果您使用的是笔记本键盘，请确保已选中笔记本布局。您可以按箭头键进行切换。</p>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>如果在笔记本键盘上设置了桌面布局，您将无法输入 Orca 命令。</p>
+</div>
+</li>
+<li><p>现在，请使用 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">F4</kbd></kbd> 关闭首选项窗口。</p>
+<p>如果您更改了键盘布局，应用会要求您保存更改。选择 <span class="guilabel">保存为默认值并关闭</span> 进行确认。</p>
+</li>
+</ol>
+</section>
+<section id="the-orca-modifier-on-your-keyboard">
+<h2>键盘上的 Orca 修饰键<a class="headerlink" href="#the-orca-modifier-on-your-keyboard" title="Link to this heading">¶</a></h2>
+<p>大多数控制 Orca 的键盘命令都以 <em>Orca 修饰键</em> 开头。它是一个作用类似于 <kbd class="kbd docutils literal notranslate">Shift</kbd> 或 <kbd class="kbd docutils literal notranslate">Ctrl</kbd> 的按键：</p>
+<ul>
+<li><p>在笔记本布局下，您可以使用 <kbd class="kbd docutils literal notranslate">CapsLock</kbd> 作为 Orca 修饰键。</p>
+<p>您可能会遇到 <kbd class="kbd docutils literal notranslate">CapsLock</kbd> 修饰键的问题。有时，系统会在它本应充当 Orca 修饰键时将其当作普通的 <kbd class="kbd docutils literal notranslate">CapsLock</kbd>，或者反过来。</p>
+<p>在这种情况下，请连按两次 <kbd class="kbd docutils literal notranslate">CapsLock</kbd> 来切换其状态。或者，按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">CapsLock</kbd>+<kbd class="kbd docutils literal notranslate">Backspace</kbd></kbd>，这会告诉 Orca 忽略下一个按键。然后再按 <kbd class="kbd docutils literal notranslate">CapsLock</kbd>。</p>
+</li>
+<li><p>在桌面布局下，它是 <kbd class="kbd docutils literal notranslate">Insert</kbd>。</p>
+<p>请务必禁用 <kbd class="kbd docutils literal notranslate">NumLock</kbd>。桌面布局下的许多命令都使用数字小键盘上的按键，只有当 <kbd class="kbd docutils literal notranslate">NumLock</kbd> 被禁用时它们才能正常工作。</p>
+</li>
+</ul>
+</section>
+<section id="ask-for-the-time-and-date">
+<h2>询问时间和日期<a class="headerlink" href="#ask-for-the-time-and-date" title="Link to this heading">¶</a></h2>
+<p>现在让我们来试一试某个 Orca 命令。</p>
+<ul>
+<li><p>要让 Orca 告诉您当前时间，请按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">T</kbd>。如果您使用笔记本布局，即为 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">CapsLock</kbd>+<kbd class="kbd docutils literal notranslate">T</kbd></kbd>；如果使用桌面布局，即为 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Insert</kbd>+<kbd class="kbd docutils literal notranslate">T</kbd></kbd>。</p>
+<p>Orca 会告诉您当前的小时、分钟和秒。</p>
+</li>
+<li><p>要了解今天的日期，请在同一快捷键中连按两次 <kbd class="kbd docutils literal notranslate">T</kbd>。在笔记本布局下使用 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">CapsLock</kbd>+<kbd class="kbd docutils literal notranslate">T</kbd>+<kbd class="kbd docutils literal notranslate">T</kbd></kbd>，在桌面布局下使用 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Insert</kbd>+<kbd class="kbd docutils literal notranslate">T</kbd>+<kbd class="kbd docutils literal notranslate">T</kbd></kbd>。</p>
+<p>Orca 只会以数字形式播报日期。例如，如果您听到“07302025”，它表示 2025 年 07 月 30 日。</p>
+</li>
+</ul>
+</section>
+<section id="check-your-internet-connection">
+<h2>检查您的互联网连接<a class="headerlink" href="#check-your-internet-connection" title="Link to this heading">¶</a></h2>
+<p>在接下来的几节中，我们将介绍在网络浏览器中使用 Orca 的一些基本操作。在启动网络浏览器之前，让我们先确保互联网连接已开启。在此过程中，我们将探索如何仅用键盘控制桌面界面。</p>
+<p>网络设置位于顶栏中。按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">Tab</kbd></kbd> 可在用户界面的各个区域之间循环切换。请注意，您还可以将焦点移到包含应用程序启动器的 Dash，以及桌面图标区域。选中“顶栏”，然后松开按键。</p>
+<p>现在，您可以浏览顶栏中的各个元素。按 <kbd class="kbd docutils literal notranslate">Tab</kbd>，直到听到“系统菜单”。</p>
+<p>按 <kbd class="kbd docutils literal notranslate">Enter</kbd> 激活菜单，然后按 <kbd class="kbd docutils literal notranslate">Down</kbd> 进入快速设置菜单。</p>
+<p>在菜单内部，您可以再次使用 <kbd class="kbd docutils literal notranslate">Tab</kbd> 在菜单项之间循环切换。您会听到诸如电池电量、截图按钮、设置按钮、锁屏按钮和关机按钮等项目。</p>
+<p>最终，您可能会到达 <span class="guilabel">有线</span> 切换按钮。如果 Orca 说该按钮处于“按下”状态，则表示您已连接到有线网络。</p>
+<p>您还可能会遇到 <span class="guilabel">Wi-Fi</span> 切换按钮。如果它处于“按下”状态，表示无线子系统已启用。不过，您可能并未连接到任何无线网络。让我们来确认一下：</p>
+<ol class="arabic">
+<li><p>再次按 <kbd class="kbd docutils literal notranslate">Tab</kbd>，转到“打开菜单”按钮。</p></li>
+<li><p>激活它，然后按 <kbd class="kbd docutils literal notranslate">Down</kbd> 进入无线网络列表。</p></li>
+<li><p>如果您已连接到某个无线网络，它会位于列表中的第一位。Orca 会告诉您网络名称、安全性、信号强度，并说“已选中”。</p>
+<p>如果您未连接到任何无线网络，Orca 不会说“已选中”。在这种情况下，请使用 <kbd class="kbd docutils literal notranslate">Up</kbd> 和 <kbd class="kbd docutils literal notranslate">Down</kbd> 浏览网络列表。找到您的网络后，激活它，如果系统提示，请输入密码。</p>
+</li>
+</ol>
+</section>
+<section id="launch-firefox">
+<h2>启动 Firefox<a class="headerlink" href="#launch-firefox" title="Link to this heading">¶</a></h2>
+<p>让我们试着打开一个应用程序并了解我们所在的位置。在这个示例中，我们将使用 Firefox 网络浏览器。</p>
+<p>启动 Firefox：</p>
+<ol class="arabic">
+<li><p>按 <kbd class="kbd docutils literal notranslate">Super</kbd> 打开应用程序概览并进行搜索。</p></li>
+<li><p>开始输入 <em>Firefox</em>。请逐个字母慢慢地输入，并聆听 Orca 的播报。</p>
+<p>Orca 会播报当前与搜索词匹配的应用程序。当您输入“f”时，Firefox 可能已经是当前的匹配项。</p>
+</li>
+<li><p>当 Firefox 成为活动的搜索结果时，按 <kbd class="kbd docutils literal notranslate">Enter</kbd> 打开 Firefox。</p>
+<p>Firefox 打开后，Orca 会说：“Mozilla Firefox 框架”。</p>
+</li>
+</ol>
+<p>在 Firefox 中，打开一个新标签页，以便我们处于同一页面：按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">T</kbd></kbd>。Orca 会播报：“新建标签页标签”。</p>
+<p>让我们探索一下我们所在的位置：</p>
+<ul>
+<li><p>询问窗口标题。在笔记本布局下，按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">CapsLock</kbd>+<kbd class="kbd docutils literal notranslate">/</kbd></kbd>。在桌面布局下，按数字小键盘上的 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Insert</kbd>+<kbd class="kbd docutils literal notranslate">Enter</kbd></kbd>。</p>
+<p>Orca 会播报：“Mozilla Firefox”。</p>
+</li>
+<li><p>询问窗口中当前的活动元素。按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">Enter</kbd>。这也称为 <em>基本“我在哪里”</em>。</p>
+<p>此时，活动元素应该是新标签页中的地址栏。Orca 会播报：“导航工具栏”以及一些其他详细信息。</p>
+</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>您可能使用了多种键盘布局，或使用了与界面语言不同的键盘布局。在这种情况下，Orca 命令遵循的键盘布局可能与预期不同。</p>
+<p>如果某些 Orca 命令有效而另一些无效，请尝试按照另一种键盘布局处于活动状态的方式来输入它们。</p>
+</div>
+</section>
+<section id="read-the-application-content">
+<h2>阅读应用程序内容<a class="headerlink" href="#read-the-application-content" title="Link to this heading">¶</a></h2>
+<p>让我们来阅读一些网页。我们将从一个简单的页面开始。</p>
+<p>在 Firefox 地址栏中输入 <a class="reference external" href="https://example.org"><code class="docutils literal notranslate"><span class="pre">example.org</span></code></a>。</p>
+<p>要阅读整个页面内容，请按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">;</kbd>。该页面包含一个标题、两个段落和一个链接。</p>
+<p>让我们将其与另一种阅读应用程序内容的方式进行比较：平面浏览。要阅读整个窗口，请按 Orca 修饰键并连按两次 <kbd class="kbd docutils literal notranslate">;</kbd>。Orca 会先开始阅读 Firefox 窗口的各个元素，然后再读到网页。</p>
+<p>另一种常见的阅读文本方式是光标导航。按 <kbd class="kbd docutils literal notranslate">F7</kbd>，然后使用 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">Y</kbd></kbd> 确认。使用箭头键在网页上移动文本光标（插入符）：</p>
+<ul class="simple">
+<li><p>按 <kbd class="kbd docutils literal notranslate">Left</kbd> 和 <kbd class="kbd docutils literal notranslate">Right</kbd> 可以逐字母阅读文本。</p></li>
+<li><p>按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Left</kbd></kbd> 和 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Right</kbd></kbd> 可以逐词阅读文本。</p></li>
+<li><p>按 <kbd class="kbd docutils literal notranslate">Up</kbd> 和 <kbd class="kbd docutils literal notranslate">Down</kbd> 可以逐行阅读文本。</p></li>
+</ul>
+<p>试着将光标大致放在文档的中间位置。当您按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">;</kbd> 阅读文档时，它会从您的当前位置开始读到页面末尾。</p>
+</section>
+<section id="focus-elements">
+<h2>聚焦元素<a class="headerlink" href="#focus-elements" title="Link to this heading">¶</a></h2>
+<p><a class="reference external" href="https://example.org"><code class="docutils literal notranslate"><span class="pre">example.org</span></code></a> 页面包含一个链接。按 <kbd class="kbd docutils literal notranslate">Tab</kbd> 将焦点切换到它上面。</p>
+<p>当您再次按 <kbd class="kbd docutils literal notranslate">Tab</kbd> 时，焦点会在 Firefox 界面中的交互式元素之间移动，直到循环回到该链接。</p>
+<p>当您聚焦该链接时，Orca 会告诉您该链接指向何处。要重复该信息，请按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">Enter</kbd>。这是 <em>基本“我在哪里”</em> 命令。要听到更多信息，请按 Orca 修饰键并连按两次 <kbd class="kbd docutils literal notranslate">Enter</kbd>。这是 <em>详细“我在哪里”</em> 命令。</p>
+<p>按 <kbd class="kbd docutils literal notranslate">Enter</kbd> 激活已聚焦的元素。在本例中，即跟随该链接。</p>
+</section>
+<section id="browsing-the-web-using-structural-navigation">
+<h2>使用结构导航浏览网页<a class="headerlink" href="#browsing-the-web-using-structural-navigation" title="Link to this heading">¶</a></h2>
+<p>我们打开了一个更长、更复杂的网页：<a class="reference external" href="https://www.iana.org/help/example-domains">示例域名</a>。</p>
+<p>如果您按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">;</kbd> 收听整个页面，您会注意到自己可能对其中每个部分并不都感兴趣。按 <kbd class="kbd docutils literal notranslate">Escape</kbd> 停止阅读。</p>
+<p>使用结构导航，您可以按标题、链接、列表和其他元素来阅读页面：</p>
+<ul>
+<li><p>要获取此页面上 <strong>标题</strong> 的列表，请按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">H</kbd></kbd>。</p>
+<p>使用 <kbd class="kbd docutils literal notranslate">H</kbd> 和 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">H</kbd></kbd> 在标题之间移动。</p>
+</li>
+<li><p>要获取此页面上 <strong>链接</strong> 的列表，请按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">K</kbd></kbd>。</p>
+<p>使用 <kbd class="kbd docutils literal notranslate">K</kbd> 和 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">K</kbd></kbd> 在链接之间移动。</p>
+</li>
+<li><p>要获取此页面上 <strong>列表</strong> 的清单，请按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">L</kbd></kbd>。</p>
+<p>使用 <kbd class="kbd docutils literal notranslate">L</kbd> 和 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">L</kbd></kbd> 在列表之间移动。</p>
+</li>
+<li><p>要获取此页面上 <strong>段落</strong> 的列表，请按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Alt</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">P</kbd></kbd>。</p>
+<p>使用 <kbd class="kbd docutils literal notranslate">P</kbd> 和 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">P</kbd></kbd> 在段落之间移动。</p>
+</li>
+</ul>
+<p>Orca 还支持许多其他结构导航命令。您可以在 <a class="reference internal" href="../../reference/accessibility/orca-structural-navigation-commands/#orca-structural-navigation-commands"><span class="std std-ref">Orca Structural Navigation commands</span></a> 中找到完整参考。</p>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>如果焦点位于表单字段或另一种文本输入框中，结构导航命令将无法工作，因为您正在输入文本。要重新启用结构导航，请按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">Z</kbd>。或者，使用 <kbd class="kbd docutils literal notranslate">Tab</kbd> 离开该字段。</p>
+</div>
+</section>
+<section id="other-applications">
+<h2>其他应用程序<a class="headerlink" href="#other-applications" title="Link to this heading">¶</a></h2>
+<p>在其他应用程序中，您可以使用我们介绍过的大多数命令：</p>
+<ul class="simple">
+<li><p>通常，您会希望使用 <kbd class="kbd docutils literal notranslate">Tab</kbd> 来浏览交互式元素。</p></li>
+<li><p>在文本编辑器中，光标导航默认可用。在某些其他应用程序如文档查看器中，您可以使用 <kbd class="kbd docutils literal notranslate">F7</kbd> 启用它。</p></li>
+<li><p>尝试使用阅读文档和阅读窗口的命令：Orca 修饰键 + <kbd class="kbd docutils literal notranslate">;</kbd> 以及 Orca 修饰键 + <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">;</kbd>+<kbd class="kbd docutils literal notranslate">;</kbd></kbd>。在某些应用程序如文本编辑器和其他文本输入框中，这些命令可能无法工作。</p></li>
+<li><p>只有少数几个应用程序支持结构导航：Firefox、LibreOffice、Thunderbird 和 Pidgin。在 LibreOffice 中，您只能使用结构导航来浏览 Writer 中的表格。在可编辑文档中，请使用 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">Z</kbd> 启用结构导航。</p></li>
+</ul>
+<p>如果您在某些应用程序中遇到困难，可以在 <a class="reference internal" href="../../how-to/troubleshoot/improve-screen-reader-usability/#improve-screen-reader-usability"><span class="std std-ref">改善屏幕阅读器的可用性</span></a> 中找到提示。</p>
+</section>
+<section id="learn-more">
+<h2>了解更多<a class="headerlink" href="#learn-more" title="Link to this heading">¶</a></h2>
+<p>Orca 有一种学习模式，在该模式下，按键和命令只会告诉您它们的功能是什么。</p>
+<p>要进入学习模式，请按 Orca 修饰键 + <kbd class="kbd docutils literal notranslate">H</kbd>。尝试各种您记得的 Orca 命令。尝试用 Orca 修饰键搭配其他按键。每次 Orca 都会告诉您该命令的作用。</p>
+<p>按 <kbd class="kbd docutils literal notranslate">F2</kbd> 可打开 Orca 键盘命令列表。您可以使用 <kbd class="kbd docutils literal notranslate">Up</kbd> 和 <kbd class="kbd docutils literal notranslate">Down</kbd> 浏览该列表。</p>
+<p>要退出学习模式，请按 <kbd class="kbd docutils literal notranslate">Escape</kbd>。</p>
+<p>如需更多指导，请转到以下页面：</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader/#navigate-the-screen-using-the-screen-reader"><span class="std std-ref">Navigate the screen using the screen reader</span></a></p></li>
+<li><p><a class="reference internal" href="../../how-to/accessibility/orca/read-documents-and-web-pages-using-the-screen-reader/#read-documents-and-web-pages-using-the-screen-reader"><span class="std std-ref">Read documents and web pages using the screen reader</span></a></p></li>
+<li><p><a class="reference internal" href="../../how-to/accessibility/orca/read-screen-in-braille/#read-screen-in-braille"><span class="std std-ref">Read the screen in Braille</span></a></p></li>
+<li><p><a class="reference internal" href="../../how-to/accessibility/navigate-the-interface-using-the-keyboard/#navigate-the-interface-using-the-keyboard"><span class="std std-ref">Navigate the interface using the keyboard</span></a></p></li>
+<li><p><a class="reference internal" href="../../reference/keyboard-navigation-shortcuts/#keyboard-navigation-shortcuts"><span class="std std-ref">Keyboard navigation shortcuts</span></a></p></li>
+<li><p><a class="reference internal" href="../../how-to/troubleshoot/improve-screen-reader-usability/#improve-screen-reader-usability"><span class="std std-ref">Improve screen reader usability</span></a></p></li>
+</ul>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+   
+
+<div class="related-pages">
+  
+  
+    
+      
+    
+  
+  
+  <a class="next-page" href="../the-linux-command-line-for-beginners/">
+        <div class="page-info">
+          <div class="context">
+            <span>Next</span>
+          </div>
+          <div class="title">Linux 命令行入门</div>
+        </div>
+        <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+      </a>
+    <a class="prev-page" href="../install-ubuntu-desktop/">
+        <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+        <div class="page-info">
+          <div class="context">
+            <span>Previous</span>
+          </div>
+          
+            <div class="title">安装 Ubuntu Desktop</div>
+          
+        </div>
+      </a>
+</div>
+<div class="bottom-of-page">
+  <div class="left-details">
+    <div class="copyright">
+        &copy; 2026 Canonical Ltd.
+    </div><div class="license">
+        This page is licensed under CC-BY-SA-4.0
+      </div><div class="last-updated">
+      Last updated on 2026 年 10 月 13 日</div>
+  </div>
+  <div>
+   
+  </div>
+  <div class="right-details">
+  </div>
+</div>
+
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+<div class="toc-sticky toc-scroll">
+   
+    <div class="toc-title-container">
+      <span class="toc-title">
+       目录
+      </span>
+    </div>
+    <div class="toc-tree-container">
+      <div class="toc-tree">
+        <ul>
+<li><a class="reference internal" href="#">开始使用屏幕阅读器</a><ul>
+<li><a class="reference internal" href="#enable-the-screen-reader">启用屏幕阅读器</a></li>
+<li><a class="reference internal" href="#determine-your-keyboard-layout">确定您的键盘布局</a></li>
+<li><a class="reference internal" href="#the-orca-modifier-on-your-keyboard">键盘上的 Orca 修饰键</a></li>
+<li><a class="reference internal" href="#ask-for-the-time-and-date">询问时间和日期</a></li>
+<li><a class="reference internal" href="#check-your-internet-connection">检查您的互联网连接</a></li>
+<li><a class="reference internal" href="#launch-firefox">启动 Firefox</a></li>
+<li><a class="reference internal" href="#read-the-application-content">阅读应用程序内容</a></li>
+<li><a class="reference internal" href="#focus-elements">聚焦元素</a></li>
+<li><a class="reference internal" href="#browsing-the-web-using-structural-navigation">使用结构导航浏览网页</a></li>
+<li><a class="reference internal" href="#other-applications">其他应用程序</a></li>
+<li><a class="reference internal" href="#learn-more">了解更多</a></li>
+</ul>
+</li>
+</ul>
+
+      </div>
+    </div>
+   
+    
+  </div>
+
+    </aside>
+  </div>
+</div><script src="../../_static/jquery.js?v=5d32c60e"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="../../_static/documentation_options.js?v=7da643a4"></script>
+    <script src="../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=25066c07"></script>
+    <script src="../../_static/config-options.js"></script>
+    <script src="../../_static/contributors.js"></script>
+    <script src="../../_static/translations.js?v=beaddf03"></script>
+    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../_static/js/bundle.js?v=4baf66b4"></script>
+    <script src="../../_static/js/overwrite_links.js?v=d74d9203"></script>
+    <script src="../../_static/header-nav.js?v=e117ad08"></script>
+    <script src="../../_static/github_issue_links.js?v=355d2de4"></script>
+    
+<script>
+  const github_url = "https://github.com/ubuntu/ubuntu-desktop-documentation";
+  const feedback_link = "";
+</script>
+</body>
+</html>
