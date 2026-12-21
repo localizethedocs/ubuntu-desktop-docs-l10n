@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,16 +21,24 @@ msgstr ""
 msgid "org.a11y.atspi.Action"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:3
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Action)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:7
 msgid "Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:5
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:9
 msgid ""
 "Allows exploring and invoking the actions of a user-actionable UI component."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:8
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:12
 msgid ""
 "For example, a button may expose a \\\"click\\\" action; a popup menu may "
 "expose an \\\"open\\\" action. Components which are not \\\"passive\\\" "
@@ -39,34 +47,34 @@ msgid ""
 "org.a11y.atspi.Value."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:14
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:18
 msgid "Properties"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:16
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:20
 msgid "org.a11y.atspi.Action:NActions"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:20
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:24
 msgid "NActions readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:24
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:28
 msgid ""
 "returns the number of available actions. By convention, if there is more "
 "than one action available, the first one is considered the \\\"default\\\" "
 "action of the object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:28
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:32
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:30
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:34
 msgid "org.a11y.atspi.Action.GetDescription"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:34
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:38
 msgid ""
 "GetDescription (\n"
 "  IN index i,\n"
@@ -74,7 +82,7 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:41
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:45
 msgid ""
 "Returns: The localized description for the action at the specified `index`. "
 "For example, a screen reader will read out this description when the user "
@@ -82,34 +90,34 @@ msgid ""
 "for the \\\"click\\\" action of a button."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:46
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:65
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:86
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:130
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:174
-msgid "index"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:48
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:67
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:88
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:132
-msgid "0-based index of the action to query."
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:50
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:69
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:90
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:134
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:178
-msgid "unnamed_arg1"
+msgid "index"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:52
-msgid "org.a11y.atspi.Action.GetName"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:71
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:92
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:136
+msgid "0-based index of the action to query."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:54
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:73
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:94
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:138
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:182
+msgid "unnamed_arg1"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:56
+msgid "org.a11y.atspi.Action.GetName"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:60
 msgid ""
 "GetName (\n"
 "  IN index i,\n"
@@ -117,15 +125,15 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:63
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:67
 msgid "Returns: Machine-readable name for the action at the specified `index`."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:71
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:75
 msgid "org.a11y.atspi.Action.GetLocalizedName"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:75
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:79
 msgid ""
 "GetLocalizedName (\n"
 "  IN index i,\n"
@@ -133,18 +141,18 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:82
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:86
 msgid ""
 "Returns: A short, localized name for the action at the specified `index`. "
 "This is what screen readers will read out during normal navigation. For "
 "example, \\\"Click\\\" for a button."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:92
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:96
 msgid "org.a11y.atspi.Action.GetKeyBinding"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:96
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:100
 msgid ""
 "GetKeyBinding (\n"
 "  IN index i,\n"
@@ -152,7 +160,7 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:103
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:107
 msgid ""
 "Gets the keybinding which can be used to activate this action, if one "
 "exists. The string returned should contain localized, human-readable, key "
@@ -160,7 +168,7 @@ msgid ""
 "format \\\"mnemonic;sequence;shortcut\\\"."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:108
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:112
 msgid ""
 "The mnemonic key activates the object if it is presently enabled onscreen. "
 "This typically corresponds to the underlined letter within the widget. "
@@ -168,7 +176,7 @@ msgid ""
 "\" in \\\"Apply\\\" for a button."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:112
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:116
 msgid ""
 "The sequence is the full list of keys which invoke the action even if the "
 "relevant element is not currently shown on screen. For instance, for a menu "
@@ -177,14 +185,14 @@ msgid ""
 "in a traditional \\\"New\\...\\\" menu item."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:118
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:122
 msgid ""
 "The shortcut, if it exists, will invoke the same action without showing the "
 "component or its enclosing menus or dialogs. Example: \\\"Ctrl+N\\\" in a "
 "traditional \\\"New\\...\\\" menu item."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:122
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:126
 msgid ""
 "Example: For a traditional \\\"New\\...\\\" menu item, the expected return "
 "value would be: \\\"N;Alt+F:N;Ctrl+N\\\" for the English locale and \\"
@@ -193,50 +201,50 @@ msgid ""
 "\";;Strg+N\\\" respectively."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:128
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:132
 msgid "If there is no key binding for this action, return \\\"\\\"."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:136
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:140
 msgid "org.a11y.atspi.Action.GetActions"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:140
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:144
 msgid ""
 "GetActions (\n"
 "  OUT unnamed_arg0 a(sss)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:146
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:150
 msgid ""
 "Returns: an array of (localized_name, localized description, keybinding) for "
 "the actions that an object supports. See the GetKeyBinding method for a "
 "description of that field\\'s syntax."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:150
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:154
 msgid ""
 "This is equivalent to using the methods GetLocalizedName, GetDescription, "
 "GetKeyBinding for each action, but with a single call and thus less D-Bus "
 "traffic."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:154
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:158
 msgid ""
 "By convention, if there is more than one action available, the first one is "
 "considered the \\\"default\\\" action of the object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:157
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:161
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:159
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:163
 msgid "org.a11y.atspi.Action.DoAction"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:163
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:167
 msgid ""
 "DoAction (\n"
 "  IN index i,\n"
@@ -244,14 +252,14 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:170
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:174
 msgid "Performs the specified action on the object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:172
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:176
 msgid "Returns: true on success, false otherwise."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:176
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Action.md:180
 msgid "0-based index of the action to perform."
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,24 +21,32 @@ msgstr ""
 msgid "org.a11y.atspi.Cache"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:3
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Cache)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:7
 msgid "Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:6
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:10
 msgid ""
 "Interface to access objects in bulk. It provides local access to previously "
 "fetched objects and helps improve performance by reducing round-trip calls."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:8
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:12
 msgid ""
 "Assistive technology should do a bulk query of all the objects in a new "
 "window with the `GetItems` method, and then update them dynamically with the "
 "`AddAccessible` and `RemoveAccessible` signals."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:10
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:14
 msgid ""
 "<!---\n"
 "Original description: \n"
@@ -64,57 +72,57 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:32
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:36
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:34
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:38
 msgid "org.a11y.atspi.Cache.GetItems"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:38
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:42
 msgid ""
 "GetItems (\n"
 "  OUT nodes a((so)(so)(so)iiassusau)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:42
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:46
 msgid ""
 "Returns a list of cached accessible objects as an array with one element for "
 "each available object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:44
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:48
 msgid "Each element in the array contains the following fields:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:46
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:50
 msgid ""
 "(so): accessible object reference - D-Bus name and object path. The rest of "
 "the fields refer to this main object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:49
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:53
 msgid ""
 "(so): application reference - D-Bus name and object path. This is the owner "
 "of the main object; the root path of the application that registered via the "
 "Embed method of the org.a11y.atspi.Socket interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:54
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:58
 msgid "(so): parent object reference - D-Bus name and object path."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:56
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:60
 msgid "If the main object has no parent:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:62
 msgid "If it is a control, or a window, return the parent application."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:60
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:64
 msgid ""
 "If the object has the application role, return a null reference. FIXME: atk-"
 "adaptor/adaptors/cache-adaptor.c:append_cache_item() returns a reference to "
@@ -122,57 +130,57 @@ msgid ""
 "Socket::Embed call); GTK4 returns a null reference."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:66
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:70
 msgid ""
 "Otherwise, return a null reference (\\\"\\\" for the application name name "
 "and \\\"/org/a11y/atspi/null\\\" for the object path)."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:69
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:73
 msgid ""
 "i: index in parent, or -1 for transient widgets/menu items. Equivalent to "
 "the GetIndexInParent method of the ` org.a11y.atspi.Accessible` interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:73
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:77
 msgid ""
 "i: child count of main object, or -1 for defunct/menus. Equivalent to the "
 "ChildCount property of the `org.a11y.atspi.Accessible` interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:77
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:81
 msgid ""
 "as: array of names of the interfaces that the main object supports. "
 "Equivalent to the GetInterfaces method of the org.a11y.atspi.Accessible "
 "interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:81
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:85
 msgid ""
 "s: human-readable, localized, short name for the main object. Equivalent to "
 "the Name property of the `org.a11y.atspi.Accessible` interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:85
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:89
 msgid ""
 "u: role. Equivalent to the GetRole method of the `org.a11y.atspi.Accessible` "
 "interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:88
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:92
 msgid ""
 "s: human-readable, localized description of the object in more detail. "
 "Equivalent to the Description property of the `org.a11y.atspi.Accessible` "
 "interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:92
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:96
 msgid ""
 "au: Set of states currently held by an object. Equivalent to the GetState "
 "method of the `org.a11y.atspi.Accessible` interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:95
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:99
 msgid ""
 "<!---\n"
 "Part of the original description: \n"
@@ -189,38 +197,38 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:109
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:113
 msgid "Signals"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:111
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:115
 msgid "org.a11y.atspi.Cache::AddAccessible"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:115
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:119
 msgid ""
 "AddAccessible (\n"
 "  nodeAdded ((so)(so)(so)iiassusau)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:119
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:123
 msgid ""
 "Add an accessible object to the cache. See the "
 "`org.a11y.atspi.Cache.GetItems` for a description of the signature."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:122
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:126
 msgid "org.a11y.atspi.Cache::RemoveAccessible"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:126
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:130
 msgid ""
 "RemoveAccessible (\n"
 "  nodeRemoved (so)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:130
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Cache.md:134
 msgid "Remove an accessible object from the cache."
 msgstr ""

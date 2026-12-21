@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,33 +21,41 @@ msgstr ""
 msgid "org.a11y.atspi.Accessible"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:4
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:5
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Accessible)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:8
 msgid "Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:6
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:10
 msgid ""
 "Base interface that defines basic information about the object, where in the "
 "object hierarchy it is located, relations and additional interfaces."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:8
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:12
 msgid "Is implemented by all accessible objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:10
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:14
 msgid "Properties"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:12
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:16
 msgid "org.a11y.atspi.Accessible:Name"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:14
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:18
 msgid "Name readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:16
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:20
 msgid ""
 "Human-readable, localized, short name for the object. Normally you need to "
 "set this for objects which do not have a labelled-by relation. Consider a "
@@ -58,21 +66,21 @@ msgid ""
 "the user interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:24
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:28
 msgid ""
 "In general, something is missing from your application if an object that can "
 "be interacted with has no Name or a labelled-by relation."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:27
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:31
 msgid "org.a11y.atspi.Accessible:Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:29
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:33
 msgid "Description readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:35
 msgid ""
 "Human-readable, localized description of the object in more detail. While "
 "the Name property is meant to be a short string that screen readers say "
@@ -80,61 +88,61 @@ msgid ""
 "for more detail."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:36
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:40
 msgid "org.a11y.atspi.Accessible:Parent"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:38
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:42
 msgid "Parent readable (so)\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:40
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:44
 msgid ""
 "Accessible parent object of the current object. The (so) is a string for the "
 "application name, and an object path."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:47
 msgid ""
 "Null parent: If the object has no parent (e.g. the application\\'s root "
 "object is being queried), return \\\"\\\" for the application name name and "
 "\\\"/org/a11y/atspi/null\\\" for the object path."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:47
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:51
 msgid ""
 "Root object: An application must have a single root object, called \\\"/org/"
 "a11y/atspi/accessible/root\\\". All other objects should have that one as "
 "their highest-level ancestor."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:55
 msgid "org.a11y.atspi.Accessible:ChildCount"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:55
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:59
 msgid "ChildCount readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:57
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:61
 msgid "number of accessible children for this object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:59
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:63
 msgid "org.a11y.atspi.Accessible:Locale"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:63
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:67
 msgid "Locale readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:67
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:71
 msgid ""
 "Unix locale for the current object. For an application, this may be the "
 "locale for the language that the application shows in its user interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:71
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:75
 msgid ""
 "For a document being shown in an application, or a paragraph within a "
 "document, the locale may refer to that object exclusively. For example, an "
@@ -144,15 +152,15 @@ msgid ""
 "reading the document."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:78
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:82
 msgid "org.a11y.atspi.Accessible:AccessibleId"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:82
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:86
 msgid "AccessibleId readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:86
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:90
 msgid ""
 "Application-specific identifier for the current object. This can be used to "
 "give a special id to an object for reliable identification by ATs or for use "
@@ -163,27 +171,27 @@ msgid ""
 "an application\\'s data."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:94
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:98
 msgid "org.a11y.atspi.Accessible:HelpText"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:98
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:102
 msgid "HelpText readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:102
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:106
 msgid "Help text for the current object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:104
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:108
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:106
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:110
 msgid "org.a11y.atspi.Accessible.GetChildAtIndex"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:110
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:114
 msgid ""
 "GetChildAtIndex (\n"
 "  IN index i,\n"
@@ -191,17 +199,17 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:117
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:121
 msgid ""
 "Queries the Nth accessible child of the current object. It is expected that "
 "this will correspond to the order that the GetChildren method would return."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:123
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:127
 msgid "The (so) is a string for the application name, and an object path."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:126
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:130
 msgid ""
 "Notes: implementations vary in their behavior when the index is out of "
 "range. GTK4 returns an error, while atk-adaptor returns the null object path "
@@ -209,75 +217,75 @@ msgid ""
 "probably return a DBus error in that case."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:131
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:135
 msgid "index"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:133
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:137
 msgid "0-based index of the child to query."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:135
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:139
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:137
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:141
 msgid "org.a11y.atspi.Accessible.GetChildren"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:141
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:145
 msgid ""
 "GetChildren (\n"
 "  OUT unnamed_arg0 a(so)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:147
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:151
 msgid "Returns a list of the object\\'s accessible children."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:149
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:153
 msgid ""
 "Each array element (so) is a string for the application name, and an object "
 "path."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:152
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:156
 msgid ""
 "An implementor may return an error if the object exposes a large number of "
 "children such that returning a list would be prohibitive."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:156
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:160
 msgid "org.a11y.atspi.Accessible.GetIndexInParent"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:160
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:164
 msgid ""
 "GetIndexInParent (\n"
 "  OUT unnamed_arg0 i\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:166
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:170
 msgid ""
 "Returns the 0-based index at which the object would be returned by calling "
 "GetChildren on its parent, or -1 if the object has no containing parent or "
 "on exception."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:171
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:175
 msgid "org.a11y.atspi.Accessible.GetRelationSet"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:175
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:179
 msgid ""
 "GetRelationSet (\n"
 "  OUT unnamed_arg0 a(ua(so))\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:181
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:185
 msgid ""
 "Returns a set of relationships between the current object and others. Each "
 "element in the outermost array contains a number that indicates the relation "
@@ -286,7 +294,7 @@ msgid ""
 "string for the application name, and an object path."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:188
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:192
 msgid ""
 "Each relationship between objects (possibly one-to-many or many-to-one) "
 "allows better semantic identification of how objects are associated with one "
@@ -300,149 +308,149 @@ msgid ""
 "viewport or panel which they control."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:201
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:205
 msgid ""
 "Relation types - these are the enum values from AtspiRelationType in atspi-"
 "constants.h:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:204
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:208
 msgid ""
 "0 - ATSPI_RELATION_NULL: Not a meaningful relationship; clients should not"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:206
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:210
 msgid "normally encounter this value."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:208
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:212
 msgid ""
 "1 - ATSPI_RELATION_LABEL_FOR: Object is a label for one or more other "
 "objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:211
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:215
 msgid "2 - ATSPI_RELATION_LABELLED_BY: Object is labelled by one or more other"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:213
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:217
 msgid "objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:215
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:219
 msgid ""
 "3 - ATSPI_RELATION_CONTROLLER_FOR: Object is an interactive object which"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:217
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:221
 msgid ""
 "modifies the state, onscreen location, or other attributes of one or   more "
 "target objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:220
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:224
 msgid "4 - ATSPI_RELATION_CONTROLLED_BY: Object state, position, etc. is"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:222
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:226
 msgid ""
 "modified/controlled by user interaction with one or more other   objects. "
 "For instance a viewport or scroll pane may be   ATSPI_RELATION_CONTROLLED_BY "
 "scrollbars."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:226
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:230
 msgid ""
 "5 - ATSPI_RELATION_MEMBER_OF: Object has a grouping relationship (e.g. "
 "\\'same"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:228
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:232
 msgid "group as\\') to one or more other objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:230
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:234
 msgid ""
 "6 - ATSPI_RELATION_TOOLTIP_FOR: Object is a tooltip associated with another"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:232
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:607
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1030
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:236
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:611
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1034
 msgid "object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:234
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:238
 msgid "7 - ATSPI_RELATION_NODE_CHILD_OF: Object is a child of the target."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:236
-msgid "8 - ATSPI_RELATION_NODE_PARENT_OF: Object is a parent of the target."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:238
-msgid ""
-"9 - ATSPI_RELATION_EXTENDED: Used to indicate that a relationship exists, but"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:240
-msgid "its type is not specified in the enumeration."
+msgid "8 - ATSPI_RELATION_NODE_PARENT_OF: Object is a parent of the target."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:242
 msgid ""
-"10 - ATSPI_RELATION_FLOWS_TO: Object renders content which flows logically to"
+"9 - ATSPI_RELATION_EXTENDED: Used to indicate that a relationship exists, but"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:244
+msgid "its type is not specified in the enumeration."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:246
+msgid ""
+"10 - ATSPI_RELATION_FLOWS_TO: Object renders content which flows logically to"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:248
 msgid ""
 "another object. For instance, text in a paragraph may flow to   another "
 "object which is not the \\'next sibling\\' in the   accessibility hierarchy."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:248
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:252
 msgid "11 - ATSPI_RELATION_FLOWS_FROM: Reciprocal of ATSPI_RELATION_FLOWS_TO."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:250
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:254
 msgid ""
 "12 - ATSPI_RELATION_SUBWINDOW_OF: Object is visually and semantically "
 "considered"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:252
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:256
 msgid ""
 "a subwindow of another object, even though it is not the object\\'s   child. "
 "Useful when dealing with embedded applications and other   cases where the "
 "widget hierarchy does not map cleanly to the   onscreen presentation."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:257
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:261
 msgid "13 - ATSPI_RELATION_EMBEDS: Similar to ATSPI_RELATION_SUBWINDOW_OF, but"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:259
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:263
 msgid "specifically used for cross-process embedding."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:261
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:265
 msgid ""
 "14 - ATSPI_RELATION_EMBEDDED_BY: Reciprocal of ATSPI_RELATION_EMBEDS. Used to"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:263
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:267
 msgid ""
 "denote content rendered by embedded renderers that live in a   separate "
 "process space from the embedding context."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:266
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:270
 msgid ""
 "15 - ATSPI_RELATION_POPUP_FOR: Denotes that the object is a transient window "
 "or"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:268
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:272
 msgid ""
 "frame associated with another onscreen object. Similar to   "
 "ATSPI_TOOLTIP_FOR, but more general. Useful for windows which are   "
@@ -454,35 +462,35 @@ msgid ""
 "ATSPI_ROLE_FRAME object may still be the active   window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:278
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:282
 msgid ""
 "16 - ATSPI_RELATION_PARENT_WINDOW_OF: This is the reciprocal relation to"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:280
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:284
 msgid "ATSPI_RELATION_POPUP_FOR."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:282
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:286
 msgid ""
 "17 - ATSPI_RELATION_DESCRIPTION_FOR: Reciprocal of "
 "ATSPI_RELATION_DESCRIBED_BY."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:284
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:288
 msgid ""
 "Indicates that this object provides descriptive information about   the "
 "target object(s). See also ATSPI_RELATION_DETAILS_FOR and   "
 "ATSPI_RELATION_ERROR_FOR."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:288
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:292
 msgid ""
 "18 - ATSPI_RELATION_DESCRIBED_BY: Reciprocal of "
 "ATSPI_RELATION_DESCRIPTION_FOR."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:290
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:294
 msgid ""
 "Indicates that one or more target objects provide descriptive   information "
 "about this object. This relation type is most   appropriate for information "
@@ -497,13 +505,13 @@ msgid ""
 "their content can be more closely reviewed."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:303
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:307
 msgid ""
 "19 - ATSPI_RELATION_DETAILS: Reciprocal of ATSPI_RELATION_DETAILS_FOR. "
 "Indicates"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:305
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:309
 msgid ""
 "that this object has a detailed or extended description, the   contents of "
 "which can be found in the target object(s). This   relation type is most "
@@ -515,25 +523,25 @@ msgid ""
 "2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:314
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:318
 msgid ""
 "20 - ATSPI_RELATION_DETAILS_FOR: Reciprocal of ATSPI_RELATION_DETAILS. "
 "Indicates"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:316
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:320
 msgid ""
 "that this object provides a detailed or extended description about   the "
 "target object(s). See also ATSPI_RELATION_DESCRIPTION_FOR and   "
 "ATSPI_RELATION_ERROR_FOR. Since 2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:320
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:324
 msgid ""
 "21 - ATSPI_RELATION_ERROR_MESSAGE: Reciprocal of ATSPI_RELATION_ERROR_FOR."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:322
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:326
 msgid ""
 "Indicates that this object has one or more errors, the nature of   which is "
 "described in the contents of the target object(s). Objects   that have this "
@@ -541,29 +549,29 @@ msgid ""
 "GetState method is called.   Since: 2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:328
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:332
 msgid ""
 "22 - ATSPI_RELATION_ERROR_FOR: Reciprocal of ATSPI_RELATION_ERROR_MESSAGE."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:330
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:334
 msgid ""
 "Indicates that this object contains an error message describing an   invalid "
 "condition in the target object(s). Since: 2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:334
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:338
 msgid "org.a11y.atspi.Accessible.GetRole"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:338
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:342
 msgid ""
 "GetRole (\n"
 "  OUT unnamed_arg0 u\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:344
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:348
 msgid ""
 "Gets the accessible role that the current object represents. Roles make it "
 "possible for various UI toolkits to expose their controls to assistive "
@@ -573,413 +581,413 @@ msgid ""
 "can expose an ATSPI_ROLE_BUTTON role."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:353
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:357
 msgid ""
 "Role values - these are the enum values from AtspiRole in atspi-constants.h:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:356
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:360
 msgid "0 - ATSPI_ROLE_INVALID: A role indicating an error condition, such as"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:358
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:362
 msgid "uninitialized Role data."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:360
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:364
 msgid ""
 "1 - ATSPI_ROLE_ACCELERATOR_LABEL: Object is a label indicating the keyboard"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:362
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:366
 msgid "accelerators for the parent."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:364
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:368
 msgid "2 - ATSPI_ROLE_ALERT: Object is used to alert the user about something."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:366
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:370
 msgid ""
 "3 - ATSPI_ROLE_ANIMATION: Object contains a dynamic or moving image of some"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:368
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:372
 msgid "kind."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:370
-msgid "4 - ATSPI_ROLE_ARROW: Object is a 2D directional indicator."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:372
-msgid ""
-"5 - ATSPI_ROLE_CALENDAR: Object contains one or more dates, usually arranged"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:374
-msgid "into a 2D list."
+msgid "4 - ATSPI_ROLE_ARROW: Object is a 2D directional indicator."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:376
 msgid ""
-"6 - ATSPI_ROLE_CANVAS: Object that can be drawn into and is used to trap"
+"5 - ATSPI_ROLE_CALENDAR: Object contains one or more dates, usually arranged"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:378
-msgid "events."
+msgid "into a 2D list."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:380
-msgid "7 - ATSPI_ROLE_CHECK_BOX: A choice that can be checked or unchecked and"
+msgid ""
+"6 - ATSPI_ROLE_CANVAS: Object that can be drawn into and is used to trap"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:382
-msgid "provides a separate indicator for the current state."
+msgid "events."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:384
+msgid "7 - ATSPI_ROLE_CHECK_BOX: A choice that can be checked or unchecked and"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:386
+msgid "provides a separate indicator for the current state."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:388
 msgid ""
 "8 - ATSPI_ROLE_CHECK_MENU_ITEM: A menu item that behaves like a check box. "
 "See"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:386
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:390
 msgid "ATSPI_ROLE_CHECK_BOX."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:388
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:392
 msgid ""
 "9 - ATSPI_ROLE_COLOR_CHOOSER: A specialized dialog that lets the user choose "
 "a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:390
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:394
 msgid "color."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:392
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:396
 msgid "10 - ATSPI_ROLE_COLUMN_HEADER: The header for a column of data."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:394
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:398
 msgid "11 - ATSPI_ROLE_COMBO_BOX: A list of choices the user can select from."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:396
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:400
 msgid "12 - ATSPI_ROLE_DATE_EDITOR: An object which allows entry of a date."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:398
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:402
 msgid ""
 "13 - ATSPI_ROLE_DESKTOP_ICON: An inconified internal frame within a "
 "DESKTOP_PANE."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:401
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:405
 msgid "14 - ATSPI_ROLE_DESKTOP_FRAME: A pane that supports internal frames and"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:403
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:407
 msgid "iconified versions of those internal frames."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:405
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:409
 msgid ""
 "15 - ATSPI_ROLE_DIAL: An object that allows a value to be changed via "
 "rotating a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:407
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:411
 msgid ""
 "visual element, or which displays a value via such a rotating   element."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:410
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:414
 msgid "16 - ATSPI_ROLE_DIALOG: A top level window with title bar and a border."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:412
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:416
 msgid ""
 "17 - ATSPI_ROLE_DIRECTORY_PANE: A pane that allows the user to navigate "
 "through"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:414
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:418
 msgid "and select the contents of a directory."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:416
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:420
 msgid ""
 "18 - ATSPI_ROLE_DRAWING_AREA: An object used for drawing custom user "
 "interface"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:418
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:422
 msgid "elements."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:420
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:424
 msgid ""
 "19 - ATSPI_ROLE_FILE_CHOOSER: A specialized dialog that displays the files in"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:422
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:426
 msgid ""
 "the directory and lets the user select a file, browse a different   "
 "directory, or specify a filename."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:425
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:429
 msgid ""
 "20 - ATSPI_ROLE_FILLER: A object that fills up space in a user interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:428
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:432
 msgid ""
 "21 - ATSPI_ROLE_FOCUS_TRAVERSABLE: Don\\'t use, reserved for future use."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:430
-msgid "22 - ATSPI_ROLE_FONT_CHOOSER: Allows selection of a display font."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:432
-msgid ""
-"23 - ATSPI_ROLE_FRAME: A top level window with a title bar, border, menubar,"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:434
-msgid "etc."
+msgid "22 - ATSPI_ROLE_FONT_CHOOSER: Allows selection of a display font."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:436
 msgid ""
-"24 - ATSPI_ROLE_GLASS_PANE: A pane that is guaranteed to be painted on top of"
+"23 - ATSPI_ROLE_FRAME: A top level window with a title bar, border, menubar,"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:438
-msgid "all panes beneath it."
+msgid "etc."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:440
 msgid ""
-"25 - ATSPI_ROLE_HTML_CONTAINER: A document container for HTML, whose children"
+"24 - ATSPI_ROLE_GLASS_PANE: A pane that is guaranteed to be painted on top of"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:442
-msgid "represent the document content."
+msgid "all panes beneath it."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:444
 msgid ""
-"26 - ATSPI_ROLE_ICON: A small fixed size picture, typically used to decorate"
+"25 - ATSPI_ROLE_HTML_CONTAINER: A document container for HTML, whose children"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:446
-msgid "components."
+msgid "represent the document content."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:448
-msgid "27 - ATSPI_ROLE_IMAGE: An image, typically static."
+msgid ""
+"26 - ATSPI_ROLE_ICON: A small fixed size picture, typically used to decorate"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:450
+msgid "components."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:452
+msgid "27 - ATSPI_ROLE_IMAGE: An image, typically static."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:454
 msgid ""
 "28 - ATSPI_ROLE_INTERNAL_FRAME: A frame-like object that is clipped by a "
 "desktop"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:452
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:456
 msgid "pane."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:454
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:458
 msgid ""
 "29 - ATSPI_ROLE_LABEL: An object used to present an icon or short string in "
 "an"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:456
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:460
 msgid "interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:458
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:462
 msgid ""
 "30 - ATSPI_ROLE_LAYERED_PANE: A specialized pane that allows its children to "
 "be"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:460
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:464
 msgid "drawn in layers, providing a form of stacking order."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:462
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:466
 msgid ""
 "31 - ATSPI_ROLE_LIST: An object that presents a list of objects to the user "
 "and"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:464
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:468
 msgid "allows the user to select one or more of them."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:466
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:470
 msgid ""
 "32 - ATSPI_ROLE_LIST_ITEM: An object that represents an element of a list."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:469
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:473
 msgid ""
 "33 - ATSPI_ROLE_MENU: An object usually found inside a menu bar that "
 "contains a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:471
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:475
 msgid "list of actions the user can choose from."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:473
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:477
 msgid ""
 "34 - ATSPI_ROLE_MENU_BAR: An object usually drawn at the top of the primary"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:475
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:479
 msgid ""
 "dialog box of an application that contains a list of menus the user   can "
 "choose from."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:478
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:482
 msgid ""
 "35 - ATSPI_ROLE_MENU_ITEM: An object usually contained in a menu that "
 "presents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:480
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:484
 msgid "an action the user can choose."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:482
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:486
 msgid ""
 "36 - ATSPI_ROLE_OPTION_PANE: A specialized pane whose primary use is inside a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:484
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:488
 msgid "dialog."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:486
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:490
 msgid "37 - ATSPI_ROLE_PAGE_TAB: An object that is a child of a page tab list."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:488
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:492
 msgid ""
 "38 - ATSPI_ROLE_PAGE_TAB_LIST: An object that presents a series of panels (or"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:490
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:494
 msgid ""
 "page tabs), one at a time,through some mechanism provided by the   object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:493
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:497
 msgid ""
 "39 - ATSPI_ROLE_PANEL: A generic container that is often used to group "
 "objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:496
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:500
 msgid ""
 "40 - ATSPI_ROLE_PASSWORD_TEXT: A text object uses for passwords, or other "
 "places"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:498
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:502
 msgid "where the text content is not shown visibly to the user."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:500
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:504
 msgid ""
 "41 - ATSPI_ROLE_POPUP_MENU: A temporary window that is usually used to offer "
 "the"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:502
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:506
 msgid ""
 "user a list of choices, and then hides when the user selects one of   those "
 "choices."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:505
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:509
 msgid ""
 "42 - ATSPI_ROLE_PROGRESS_BAR: An object used to indicate how much of a task "
 "has"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:507
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:511
 msgid "been completed."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:509
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:513
 msgid "43 - ATSPI_ROLE_BUTTON: An object the user can manipulate to tell the"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:511
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:515
 msgid "application to do something."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:513
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:517
 msgid ""
 "44 - ATSPI_ROLE_RADIO_BUTTON: A specialized check box that will cause other"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:515
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:519
 msgid ""
 "radio buttons in the same group to become unchecked when this one is   "
 "checked."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:518
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:522
 msgid ""
 "45 - ATSPI_ROLE_RADIO_MENU_ITEM: Object is both a menu item and a \\\"radio "
 "button\\\"."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:520
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:524
 msgid "See ATSPI_ROLE_RADIO_BUTTON."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:522
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:526
 msgid ""
 "46 - ATSPI_ROLE_ROOT_PANE: A specialized pane that has a glass pane and a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:524
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:528
 msgid "layered pane as its children."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:526
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:530
 msgid "47 - ATSPI_ROLE_ROW_HEADER: The header for a row of data."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:528
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:532
 msgid "48 - ATSPI_ROLE_SCROLL_BAR: An object usually used to allow a user to"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:530
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:534
 msgid ""
 "incrementally view a large amount of data by moving the bounds of a   "
 "viewport along a one-dimensional axis."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:533
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:537
 msgid ""
 "49 - ATSPI_ROLE_SCROLL_PANE: An object that allows a user to incrementally "
 "view"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:535
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:539
 msgid ""
 "a large amount of information. Scroll pane objects are usually   accompanied "
 "by ATSPI_ROLE_SCROLL_BAR controllers, on which the   "
@@ -987,123 +995,123 @@ msgid ""
 "relations are set. See the GetRelationSet method."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:540
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:544
 msgid ""
 "50 - ATSPI_ROLE_SEPARATOR: An object usually contained in a menu to provide a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:542
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:546
 msgid "visible and logical separation of the contents in a menu."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:544
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:548
 msgid ""
 "51 - ATSPI_ROLE_SLIDER: An object that allows the user to select from a "
 "bounded range."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:546
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:550
 msgid ""
 "Unlike ATSPI_ROLE_SCROLL_BAR, ATSPI_ROLE_SLIDER objects need not   control "
 "\\'viewport\\'-like objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:549
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:553
 msgid ""
 "52 - ATSPI_ROLE_SPIN_BUTTON: An object which allows one of a set of choices "
 "to"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:551
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:555
 msgid "be selected, and which displays the current choice."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:553
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:557
 msgid ""
 "53 - ATSPI_ROLE_SPLIT_PANE: A specialized panel that presents two other "
 "panels"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:555
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:559
 msgid "at the same time."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:557
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:561
 msgid ""
 "54 - ATSPI_ROLE_STATUS_BAR: Object displays non-quantitative status "
 "information"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:559
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:563
 msgid "(c.f. ATSPI_ROLE_PROGRESS_BAR)"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:561
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:565
 msgid ""
 "55 - ATSPI_ROLE_TABLE: An object used to represent information in terms of "
 "rows"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:563
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:567
 msgid "and columns."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:565
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:569
 msgid ""
 "56 - ATSPI_ROLE_TABLE_CELL: A \\'cell\\' or discrete child within a Table. "
 "Note:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:567
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:571
 msgid ""
 "Table cells need not have ATSPI_ROLE_TABLE_CELL, other role values   are "
 "valid as well."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:570
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:574
 msgid ""
 "57 - ATSPI_ROLE_TABLE_COLUMN_HEADER: An object which labels a particular "
 "column"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:572
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:576
 msgid "in a Table interface interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:574
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:578
 msgid ""
 "58 - ATSPI_ROLE_TABLE_ROW_HEADER: An object which labels a particular row in "
 "a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:576
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:580
 msgid ""
 "Table interface. Table rows and columns may also be labelled via the   "
 "ATSPI_RELATION_LABEL_FOR/ATSPI_RELATION_LABELLED_BY relationships;   see the "
 "GetRelationSet method."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:580
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:584
 msgid ""
 "59 - ATSPI_ROLE_TEAROFF_MENU_ITEM: Object allows menu to be removed from "
 "menubar"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:582
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:586
 msgid "and shown in its own window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:584
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:588
 msgid "60 - ATSPI_ROLE_TERMINAL: An object that emulates a terminal."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:586
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:590
 msgid ""
 "61 - ATSPI_ROLE_TEXT: An interactive widget that supports multiple lines of "
 "text"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:588
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:592
 msgid ""
 "and optionally accepts user input, but whose purpose is not to   solicit "
 "user input. Thus ATSPI_ROLE_TEXT is appropriate for the text   view in a "
@@ -1113,146 +1121,146 @@ msgid ""
 "display a brief   amount of textual information, see ATSPI_ROLE_STATIC."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:596
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:600
 msgid ""
 "62 - ATSPI_ROLE_TOGGLE_BUTTON: A specialized push button that can be checked "
 "or"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:598
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:602
 msgid ""
 "unchecked, but does not procide a separate indicator for the current   state."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:601
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:605
 msgid ""
 "63 - ATSPI_ROLE_TOOL_BAR: A bar or palette usually composed of push buttons "
 "or"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:603
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:607
 msgid "toggle buttons."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:605
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:609
 msgid ""
 "64 - ATSPI_ROLE_TOOL_TIP: An object that provides information about another"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:609
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:613
 msgid ""
 "65 - ATSPI_ROLE_TREE: An object used to repsent hierarchical information to "
 "the"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:611
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:615
 msgid "user."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:613
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:617
 msgid "66 - ATSPI_ROLE_TREE_TABLE: An object that presents both tabular and"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:615
-msgid "hierarchical info to the user."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:617
-msgid ""
-"67 - ATSPI_ROLE_UNKNOWN: The object contains some accessible information,"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:619
-msgid "but its role is not known."
+msgid "hierarchical info to the user."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:621
 msgid ""
-"68 - ATSPI_ROLE_VIEWPORT: An object usually used in a scroll pane, or to"
+"67 - ATSPI_ROLE_UNKNOWN: The object contains some accessible information,"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:623
+msgid "but its role is not known."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:625
+msgid ""
+"68 - ATSPI_ROLE_VIEWPORT: An object usually used in a scroll pane, or to"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:627
 msgid ""
 "otherwise clip a larger object or content renderer to a specific   onscreen "
 "viewport."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:626
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:630
 msgid "69 - ATSPI_ROLE_WINDOW: A top level window with no title or border."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:628
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:632
 msgid ""
 "70 - ATSPI_ROLE_EXTENDED: means that the role for this item is known, but not"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:630
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:634
 msgid "included in the core enumeration. Deprecated since 2.24."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:632
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:636
 msgid "71 - ATSPI_ROLE_HEADER: An object that serves as a document header."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:634
-msgid "72 - ATSPI_ROLE_FOOTER: An object that serves as a document footer."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:636
-msgid ""
-"73 - ATSPI_ROLE_PARAGRAPH: An object which is contains a single paragraph of"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:638
-msgid "text content. See also ATSPI_ROLE_TEXT."
+msgid "72 - ATSPI_ROLE_FOOTER: An object that serves as a document footer."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:640
 msgid ""
-"74 - ATSPI_ROLE_RULER: An object which describes margins and tab stops, etc."
+"73 - ATSPI_ROLE_PARAGRAPH: An object which is contains a single paragraph of"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:642
+msgid "text content. See also ATSPI_ROLE_TEXT."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:644
+msgid ""
+"74 - ATSPI_ROLE_RULER: An object which describes margins and tab stops, etc."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:646
 msgid ""
 "for text objects which it controls (should have   "
 "ATSPI_RELATION_CONTROLLER_FOR relation to such)."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:645
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:649
 msgid ""
 "75 - ATSPI_ROLE_APPLICATION: An object corresponding to the toplevel "
 "accessible"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:647
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:651
 msgid ""
 "of an application, which may contain ATSPI_ROLE_FRAME objects or   other "
 "accessible objects. Children of objects with the   ATSPI_ROLE_DESKTOP_FRAME "
 "role are generally ATSPI_ROLE_APPLICATION   objects."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:652
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:656
 msgid ""
 "76 - ATSPI_ROLE_AUTOCOMPLETE: The object is a dialog or list containing items"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:654
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:658
 msgid ""
 "for insertion into an entry widget, for instance a list of words for   "
 "completion of a text entry."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:657
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:661
 msgid ""
 "77 - ATSPI_ROLE_EDITBAR: The object is an editable text object in a toolbar."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:660
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:664
 msgid ""
 "78 - ATSPI_ROLE_EMBEDDED: The object is an embedded component container. This"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:662
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:666
 msgid ""
 "role is a \\\"grouping\\\" hint that the contained objects share a   context "
 "which is different from the container in which this   accessible is "
@@ -1260,12 +1268,12 @@ msgid ""
 "and for embedding of out-of-process component,   \\\"panel applets\\\", etc."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:668
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:672
 msgid ""
 "79 - ATSPI_ROLE_ENTRY: The object is a component whose textual content may be"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:670
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:674
 msgid ""
 "entered or modified by the user, provided ATSPI_STATE_EDITABLE is   present. "
 "A readonly ATSPI_ROLE_ENTRY object (i.e. where   ATSPI_STATE_EDITABLE is not "
@@ -1273,13 +1281,13 @@ msgid ""
 "title, label, or caption."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:675
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:679
 msgid ""
 "80 - ATSPI_ROLE_CHART: The object is a graphical depiction of quantitative "
 "data."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:677
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:681
 msgid ""
 "It may contain multiple subelements whose attributes and/or   description "
 "may be queried to obtain both the quantitative data and   information about "
@@ -1288,24 +1296,24 @@ msgid ""
 "accessible description property. See   ATSPI_ROLE_CAPTION."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:684
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:688
 msgid ""
 "81 - ATSPI_ROLE_CAPTION: The object contains descriptive information, usually"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:686
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:690
 msgid ""
 "textual, about another user interface element such as a table,   chart, or "
 "image."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:689
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:693
 msgid ""
 "82 - ATSPI_ROLE_DOCUMENT_FRAME: The object is a visual frame or container "
 "which"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:691
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:695
 msgid ""
 "contains a view of document content. Document frames may occur   within "
 "another Document instance, in which case the second document   may be said "
@@ -1314,36 +1322,36 @@ msgid ""
 "should implement the org.a11y.atspi.Document   interface."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:698
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:702
 msgid ""
 "83 - ATSPI_ROLE_HEADING: The object serves as a heading for content which"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:700
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:704
 msgid ""
 "follows it in a document. The \\'heading level\\' of the heading, if   "
 "availabe, may be obtained by querying the object\\'s attributes."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:703
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:707
 msgid ""
 "84 - ATSPI_ROLE_PAGE: The object is a containing instance which encapsulates "
 "a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:705
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:709
 msgid ""
 "page of information. ATSPI_ROLE_PAGE is used in documents and   content "
 "which support a paginated navigation model."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:708
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:712
 msgid ""
 "85 - ATSPI_ROLE_SECTION: The object is a containing instance of document "
 "content"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:710
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:714
 msgid ""
 "which constitutes a particular \\'logical\\' section of the document.   The "
 "type of content within a section, and the nature of the section   division "
@@ -1351,24 +1359,24 @@ msgid ""
 "may be nested."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:715
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:719
 msgid ""
 "86 - ATSPI_ROLE_REDUNDANT_OBJECT: The object is redundant with another "
 "object in"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:717
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:721
 msgid ""
 "the hierarchy, and is exposed for purely technical reasons. Objects   of "
 "this role should be ignored by clients, if they are encountered   at all."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:721
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:725
 msgid ""
 "87 - ATSPI_ROLE_FORM: The object is a containing instance of document content"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:723
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:727
 msgid ""
 "which has within it components with which the user can interact in   order "
 "to input information; i.e. the object is a container for   pushbuttons, "
@@ -1382,13 +1390,13 @@ msgid ""
 "current foreground application or   viewer instance."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:735
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:739
 msgid ""
 "88 - ATSPI_ROLE_LINK: The object is a hypertext anchor, i.e. a \\\"link\\\" "
 "in a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:737
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:741
 msgid ""
 "hypertext document. Such objects are distinct from \\'inline\\'   content "
 "which may also use the Hypertext/Hyperlink interfaces to   indicate the "
@@ -1396,200 +1404,200 @@ msgid ""
 "lies."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:742
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:746
 msgid ""
 "89 - ATSPI_ROLE_INPUT_METHOD_WINDOW: The object is a window or similar "
 "viewport"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:744
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:748
 msgid ""
 "which is used to allow composition or input of a \\'complex   character\\', "
 "in other words it is an \\\"input method window\\\"."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:747
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:751
 msgid "90 - ATSPI_ROLE_TABLE_ROW: A row in a table."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:749
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:753
 msgid ""
 "91 - ATSPI_ROLE_TREE_ITEM: An object that represents an element of a tree."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:752
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:756
 msgid "92 - ATSPI_ROLE_DOCUMENT_SPREADSHEET: A document frame which contains a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:754
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:758
 msgid "spreadsheet."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:756
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:760
 msgid ""
 "93 - ATSPI_ROLE_DOCUMENT_PRESENTATION: A document frame which contains a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:758
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:762
 msgid "presentation or slide content."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:760
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:764
 msgid ""
 "94 - ATSPI_ROLE_DOCUMENT_TEXT: A document frame which contains textual "
 "content,"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:762
-msgid "such as found in a word processing application."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:764
-msgid ""
-"95 - ATSPI_ROLE_DOCUMENT_WEB: A document frame which contains HTML or other"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:766
-msgid "markup suitable for display in a web browser."
+msgid "such as found in a word processing application."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:768
 msgid ""
-"96 - ATSPI_ROLE_DOCUMENT_EMAIL: A document frame which contains email content"
+"95 - ATSPI_ROLE_DOCUMENT_WEB: A document frame which contains HTML or other"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:770
-msgid "to be displayed or composed either in plain text or HTML."
+msgid "markup suitable for display in a web browser."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:772
 msgid ""
-"97 - ATSPI_ROLE_COMMENT: An object found within a document and designed to"
+"96 - ATSPI_ROLE_DOCUMENT_EMAIL: A document frame which contains email content"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:774
+msgid "to be displayed or composed either in plain text or HTML."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:776
+msgid ""
+"97 - ATSPI_ROLE_COMMENT: An object found within a document and designed to"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:778
 msgid ""
 "present a comment, note, or other annotation. In some cases, this   object "
 "might not be visible until activated."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:777
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:781
 msgid ""
 "98 - ATSPI_ROLE_LIST_BOX: A non-collapsible list of choices the user can "
 "select from."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:780
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:784
 msgid ""
 "99 - ATSPI_ROLE_GROUPING: A group of related widgets. This group typically "
 "has a label."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:783
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:787
 msgid ""
 "100 - ATSPI_ROLE_IMAGE_MAP: An image map object. Usually a graphic with "
 "multiple"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:785
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:789
 msgid ""
 "hotspots, where each hotspot can be activated resulting in the   loading of "
 "another document or section of a document."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:788
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:792
 msgid ""
 "101 - ATSPI_ROLE_NOTIFICATION: A transitory object designed to present a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:790
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:794
 msgid ""
 "message to the user, typically at the desktop level rather than   inside a "
 "particular application."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:793
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:797
 msgid ""
 "102 - ATSPI_ROLE_INFO_BAR: An object designed to present a message to the "
 "user"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:795
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:799
 msgid "within an existing window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:797
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:801
 msgid ""
 "103 - ATSPI_ROLE_LEVEL_BAR: A bar that serves as a level indicator to, for"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:799
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:803
 msgid ""
 "instance, show the strength of a password or the state of a battery.   "
 "Since: 2.8"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:802
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:806
 msgid ""
 "104 - ATSPI_ROLE_TITLE_BAR: A bar that serves as the title of a window or a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:804
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:808
 msgid "dialog. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:806
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:810
 msgid "105 - ATSPI_ROLE_BLOCK_QUOTE: An object which contains a text section"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:808
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:812
 msgid "that is quoted from another source. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:810
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:814
 msgid "106 - ATSPI_ROLE_AUDIO: An object which represents an audio"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:812
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:816
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:820
 msgid "element. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:814
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:818
 msgid "107 - ATSPI_ROLE_VIDEO: An object which represents a video"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:818
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:822
 msgid ""
 "108 - ATSPI_ROLE_DEFINITION: A definition of a term or concept. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:821
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:825
 msgid "109 - ATSPI_ROLE_ARTICLE: A section of a page that consists of a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:823
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:827
 msgid ""
 "composition that forms an independent part of a document, page, or   site. "
 "Examples: A blog entry, a news story, a forum post. Since:   2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:827
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:831
 msgid "110 - ATSPI_ROLE_LANDMARK: A region of a web page intended as a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:829
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:833
 msgid ""
 "navigational landmark. This is designed to allow Assistive   Technologies to "
 "provide quick navigation among key regions within a   document. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:833
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:837
 msgid ""
 "111 - ATSPI_ROLE_LOG: A text widget or container holding log content, such"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:835
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:839
 msgid ""
 "as chat history and error logs. In this role there is a relationship   "
 "between the arrival of new items in the log and the reading order.   The log "
@@ -1597,11 +1605,11 @@ msgid ""
 "end of the log, not at arbitrary points. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:840
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:844
 msgid "112 - ATSPI_ROLE_MARQUEE: A container where non-essential information"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:842
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:846
 msgid ""
 "changes frequently. Common usages of marquee include stock tickers   and ad "
 "banners. The primary difference between a marquee and a log   is that logs "
@@ -1609,42 +1617,42 @@ msgid ""
 "Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:847
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:851
 msgid ""
 "113 - ATSPI_ROLE_MATH: A text widget or container that holds a mathematical"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:849
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:853
 msgid "expression. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:851
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:855
 msgid "114 - ATSPI_ROLE_RATING: A widget whose purpose is to display a rating,"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:853
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:857
 msgid ""
 "such as the number of stars associated with a song in a media   player. "
 "Objects of this role should also implement the Value   interface. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:857
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:861
 msgid "115 - ATSPI_ROLE_TIMER: An object containing a numerical counter which"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:859
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:863
 msgid ""
 "indicates an amount of elapsed time from a start point, or the time   "
 "remaining until an end point. Since: 2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:862
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:866
 msgid ""
 "116 - ATSPI_ROLE_STATIC: A generic non-container object whose purpose is to "
 "display"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:864
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:868
 msgid ""
 "a brief amount of information to the user and whose role is known by   the "
 "implementor but lacks semantic value for the user. Examples in   which "
@@ -1660,49 +1668,49 @@ msgid ""
 "the implementor, see ATSPI_ROLE_UNKNOWN. Since: 2.16."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:878
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:882
 msgid ""
 "117 - ATSPI_ROLE_MATH_FRACTION: An object that represents a mathematical "
 "fraction. Since: 2.16."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:881
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:885
 msgid ""
 "118 - ATSPI_ROLE_MATH_ROOT: An object that represents a mathematical "
 "expression"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:883
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:887
 msgid "displayed with a radical. Since: 2.16."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:885
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:889
 msgid ""
 "119 - ATSPI_ROLE_SUBSCRIPT: An object that contains text that is displayed "
 "as a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:887
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:891
 msgid "subscript. Since: 2.16."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:889
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:893
 msgid ""
 "120 - ATSPI_ROLE_SUPERSCRIPT: An object that contains text that is displayed "
 "as a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:891
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:895
 msgid "superscript. Since: 2.16."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:893
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:897
 msgid ""
 "121 - ATSPI_ROLE_DESCRIPTION_LIST: An object that represents a list of term-"
 "value"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:895
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:899
 msgid ""
 "groups. A term-value group represents an individual description and   "
 "consist of one or more names (ATSPI_ROLE_DESCRIPTION_TERM) followed   by one "
@@ -1710,62 +1718,62 @@ msgid ""
 "not be more than one group with the same term name.   Since: 2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:901
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:905
 msgid ""
 "122 - ATSPI_ROLE_DESCRIPTION_TERM: An object that represents a term or phrase"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:903
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:907
 msgid "with a corresponding definition. Since: 2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:905
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:909
 msgid ""
 "123 - ATSPI_ROLE_DESCRIPTION_VALUE: An object that represents the "
 "description,"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:907
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:911
 msgid "definition, or value of a term. Since: 2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:909
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:913
 msgid ""
 "124 - ATSPI_ROLE_FOOTNOTE: An object that contains the text of a footnote. "
 "Since: 2.26."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:912
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:916
 msgid ""
 "125 - ATSPI_ROLE_CONTENT_DELETION: Content previously deleted or proposed to "
 "be"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:914
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:918
 msgid ""
 "deleted, e.g. in revision history or a content view providing   suggestions "
 "from reviewers. Since: 2.34."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:917
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:921
 msgid ""
 "126 - ATSPI_ROLE_CONTENT_INSERTION: Content previously inserted or proposed "
 "to be"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:919
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:923
 msgid ""
 "inserted, e.g. in revision history or a content view providing   suggestions "
 "from reviewers. Since: 2.34."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:922
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:926
 msgid ""
 "127 - ATSPI_ROLE_MARK: A run of content that is marked or highlighted, such "
 "as for"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:924
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:928
 msgid ""
 "reference purposes, or to call it out as having a special purpose.   If the "
 "marked content has an associated section in the document   elaborating on "
@@ -1776,12 +1784,12 @@ msgid ""
 "GetRelationSet method.   Since: 2.36."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:933
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:937
 msgid ""
 "128 - ATSPI_ROLE_SUGGESTION: A container for content that is called out as a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:935
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:939
 msgid ""
 "proposed change from the current version of the document, such as by   a "
 "reviewer of the content. An object with this role should include   children "
@@ -1789,29 +1797,29 @@ msgid ""
 "any order, to indicate what the   actual change is. Since: 2.36"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:941
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:945
 msgid ""
 "129 - ATSPI_ROLE_PUSH_BUTTON_MENU: A specialized push button to open a menu. "
 "Since: 2.46"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:944
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:948
 msgid ""
 "130 - ATSPI_ROLE_SWITCH: A switch that can be toggled on/off. Since: 2.56"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:947
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:951
 msgid "org.a11y.atspi.Accessible.GetRoleName"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:951
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:955
 msgid ""
 "GetRoleName (\n"
 "  OUT unnamed_arg0 s\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:957
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:961
 msgid ""
 "Gets a UTF-8 string corresponding to the name of the role played by an "
 "object. This method will return useful values for roles that fall outside "
@@ -1820,18 +1828,18 @@ msgid ""
 "will only call id in the event of an unknown role."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:963
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:967
 msgid "org.a11y.atspi.Accessible.GetLocalizedRoleName"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:967
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:971
 msgid ""
 "GetLocalizedRoleName (\n"
 "  OUT unnamed_arg0 s\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:973
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:977
 msgid ""
 "Gets a UTF-8 string corresponding to the name of the role played by an "
 "object, translated to the current locale. This method will return useful "
@@ -1841,41 +1849,41 @@ msgid ""
 "unknown role."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:980
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:984
 msgid "org.a11y.atspi.Accessible.GetState"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:984
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:988
 msgid ""
 "GetState (\n"
 "  OUT unnamed_arg0 au\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:990
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:994
 msgid "Gets the set of states currently held by an object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:994
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:998
 msgid ""
 "Elements in the array are enumeration values from AtspiStateType in atspi-"
 "constants.h:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:997
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1001
 msgid "0 - ATSPI_STATE_INVALID: Indicates an invalid state - probably an error"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:999
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1003
 msgid "condition."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1001
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1005
 msgid ""
 "1 - ATSPI_STATE_ACTIVE: Indicates a window is currently the active window, or"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1003
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1007
 msgid ""
 "an object is the active subelement within a container or table.   "
 "ATSPI_STATE_ACTIVE should not be used for objects which have   "
@@ -1886,49 +1894,49 @@ msgid ""
 "parent container."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1011
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1015
 msgid "2 - ATSPI_STATE_ARMED: Indicates that the object is armed."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1013
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1017
 msgid ""
 "3 - ATSPI_STATE_BUSY: Indicates the current object is busy, i.e. onscreen"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1015
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1019
 msgid ""
 "representation is in the process of changing, or the object is   temporarily "
 "unavailable for interaction due to activity already in   progress."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1019
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1023
 msgid "4 - ATSPI_STATE_CHECKED: Indicates this object is currently checked."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1021
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1025
 msgid "5 - ATSPI_STATE_COLLAPSED: Indicates this object is collapsed."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1023
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1027
 msgid ""
 "6 - ATSPI_STATE_DEFUNCT: Indicates that this object no longer has a valid"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1025
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1029
 msgid "backing widget (for instance, if its peer object has been   destroyed)."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1028
-msgid ""
-"7 - ATSPI_STATE_EDITABLE: Indicates the user can change the contents of this"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1032
 msgid ""
+"7 - ATSPI_STATE_EDITABLE: Indicates the user can change the contents of this"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1036
+msgid ""
 "8 - ATSPI_STATE_ENABLED: Indicates that this object is enabled, i.e. that it"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1034
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1038
 msgid ""
 "currently reflects some application state. Objects that are \\\"greyed   "
 "out\\\" may lack this state, and may lack the ATSPI_STATE_SENSITIVE if   "
@@ -1936,148 +1944,148 @@ msgid ""
 "See ATSPI_STATE_SENSITIVE."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1039
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1043
 msgid "9 - ATSPI_STATE_EXPANDABLE: Indicates this object allows progressive"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1041
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1045
 msgid "disclosure of its children."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1043
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1047
 msgid "10 - ATSPI_STATE_EXPANDED: Indicates this object is expanded."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1045
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1049
 msgid ""
 "11 - ATSPI_STATE_FOCUSABLE: Indicates this object can accept keyboard focus,"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1047
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1051
 msgid ""
 "which means all events resulting from typing on the keyboard will   normally "
 "be passed to it when it has focus."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1050
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1054
 msgid ""
 "12 - ATSPI_STATE_FOCUSED: Indicates this object currently has the keyboard"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1052
-msgid "focus."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1054
-msgid ""
-"13 - ATSPI_STATE_HAS_TOOLTIP: Indicates that the object has an associated"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1056
-msgid "tooltip."
+msgid "focus."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1058
 msgid ""
-"14 - ATSPI_STATE_HORIZONTAL: Indicates the orientation of this object is"
+"13 - ATSPI_STATE_HAS_TOOLTIP: Indicates that the object has an associated"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1060
-msgid "horizontal."
+msgid "tooltip."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1062
-msgid "15 - ATSPI_STATE_ICONIFIED: Indicates this object is minimized and is"
+msgid ""
+"14 - ATSPI_STATE_HORIZONTAL: Indicates the orientation of this object is"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1064
-msgid "represented only by an icon."
+msgid "horizontal."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1066
+msgid "15 - ATSPI_STATE_ICONIFIED: Indicates this object is minimized and is"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1068
+msgid "represented only by an icon."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1070
 msgid ""
 "16 - ATSPI_STATE_MODAL: Indicates something must be done with this object"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1068
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1072
 msgid "before the user can interact with an object in a different window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1070
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1074
 msgid ""
 "17 - ATSPI_STATE_MULTI_LINE: Indicates this (text) object can contain "
 "multiple"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1072
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1076
 msgid "lines of text."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1074
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1078
 msgid ""
 "18 - ATSPI_STATE_MULTISELECTABLE: Indicates this object allows more than one "
 "of"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1076
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1080
 msgid ""
 "its children to be selected at the same time, or in the case of text   "
 "objects, that the object supports non-contiguous text selections."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1079
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1083
 msgid ""
 "19 - ATSPI_STATE_OPAQUE: Indicates this object paints every pixel within its"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1081
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1085
 msgid ""
 "rectangular region. It also indicates an alpha value of unity, if it   "
 "supports alpha blending."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1084
-msgid "20 - ATSPI_STATE_PRESSED: Indicates this object is currently pressed."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1086
-msgid ""
-"21 - ATSPI_STATE_RESIZABLE: Indicates the size of this object\\'s size is not"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1088
-msgid "fixed."
+msgid "20 - ATSPI_STATE_PRESSED: Indicates this object is currently pressed."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1090
 msgid ""
-"22 - ATSPI_STATE_SELECTABLE: Indicates this object is the child of an object"
+"21 - ATSPI_STATE_RESIZABLE: Indicates the size of this object\\'s size is not"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1092
+msgid "fixed."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1094
+msgid ""
+"22 - ATSPI_STATE_SELECTABLE: Indicates this object is the child of an object"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1096
 msgid ""
 "that allows its children to be selected and that this child is one   of "
 "those children that can be selected."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1095
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1099
 msgid ""
 "23 - ATSPI_STATE_SELECTED: Indicates this object is the child of an object "
 "that"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1097
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1101
 msgid ""
 "allows its children to be selected and that this child is one of   those "
 "children that has been selected."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1100
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1104
 msgid ""
 "24 - ATSPI_STATE_SENSITIVE: Indicates this object is sensitive, e.g. to user"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1102
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1106
 msgid ""
 "interaction. ATSPI_STATE_SENSITIVE usually accompanies.   "
 "ATSPI_STATE_ENABLED for user-actionable controls, but may be found   in the "
@@ -2089,62 +2097,62 @@ msgid ""
 "ATSPI_STATE_ENABLED, ATSPI_STATE_INDETERMINATE."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1111
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1115
 msgid ""
 "25 - ATSPI_STATE_SHOWING: Indicates this object, the object\\'s parent, the"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1113
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1117
 msgid ""
 "object\\'s parent\\'s parent, and so on, are all \\'shown\\' to the   end-"
 "user, i.e. subject to \\\"exposure\\\" if blocking or obscuring   objects do "
 "not interpose between this object and the top of the   window stack."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1118
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1122
 msgid ""
 "26 - ATSPI_STATE_SINGLE_LINE: Indicates this (text) object can contain only a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1120
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1124
 msgid "single line of text."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1122
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1126
 msgid ""
 "27 - ATSPI_STATE_STALE: Indicates that the information returned for this "
 "object"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1124
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1128
 msgid ""
 "may no longer be synchronized with the application state. This can   occur "
 "if the object has ATSPI_STATE_TRANSIENT, and can also occur   towards the "
 "end of the object peer\\'s lifecycle."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1128
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1132
 msgid "28 - ATSPI_STATE_TRANSIENT: Indicates this object is transient."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1130
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1134
 msgid ""
 "29 - ATSPI_STATE_VERTICAL: Indicates the orientation of this object is "
 "vertical;"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1132
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1136
 msgid ""
 "for example this state may appear on such objects as scrollbars,   text "
 "objects (with vertical text flow), separators, etc."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1135
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1139
 msgid ""
 "30 - ATSPI_STATE_VISIBLE: Indicates this object is visible, e.g. has been"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1137
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1141
 msgid ""
 "explicitly marked for exposure to the user. ATSPI_STATE_VISIBLE is   no "
 "guarantee that the object is actually unobscured on the screen,   only that "
@@ -2156,13 +2164,13 @@ msgid ""
 "saying that an object is \\'hidden\\'."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1146
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1150
 msgid ""
 "31 - ATSPI_STATE_MANAGES_DESCENDANTS: Indicates that \\\"active-descendant-"
 "changed\\\""
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1148
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1152
 msgid ""
 "event is sent when children become \\'active\\' (i.e. are selected or   "
 "navigated to onscreen). Used to prevent need to enumerate all   children in "
@@ -2176,12 +2184,12 @@ msgid ""
 "children."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1159
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1163
 msgid ""
 "32 - ATSPI_STATE_INDETERMINATE: Indicates that a check box or other boolean"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1161
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1165
 msgid ""
 "indicator is in a state other than checked or not checked. This   usually "
 "means that the boolean value reflected or controlled by the   object does "
@@ -2195,33 +2203,33 @@ msgid ""
 "fired."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1172
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1176
 msgid ""
 "33 - ATSPI_STATE_REQUIRED: Indicates that user interaction with this object "
 "is"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1174
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1178
 msgid ""
 "\\'required\\' from the user, for instance before completing the   "
 "processing of a form."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1177
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1181
 msgid ""
 "34 - ATSPI_STATE_TRUNCATED: Indicates that an object\\'s onscreen content"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1179
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1183
 msgid "is truncated, e.g. a text value in a spreadsheet cell."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1181
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1185
 msgid ""
 "35 - ATSPI_STATE_ANIMATED: Indicates this object\\'s visual representation is"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1183
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1187
 msgid ""
 "dynamic, not static. This state may be applied to an object during   an "
 "animated \\'effect\\' and be removed from the object once its   visual "
@@ -2231,24 +2239,24 @@ msgid ""
 "object\\'s visual representation is   static; this state is advisory."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1191
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1195
 msgid ""
 "36 - ATSPI_STATE_INVALID_ENTRY: This object has indicated an error condition"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1193
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1197
 msgid ""
 "due to failure of input validation. For instance, a form control may   "
 "acquire this state in response to invalid or malformed user input."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1196
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1200
 msgid ""
 "37 - ATSPI_STATE_SUPPORTS_AUTOCOMPLETION: This state indicates that the "
 "object"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1198
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1202
 msgid ""
 "in question implements some form of typeahead or pre-selection   behavior "
 "whereby entering the first character of one or more   sub-elements causes "
@@ -2261,12 +2269,12 @@ msgid ""
 "events   from the source."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1209
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1213
 msgid ""
 "38 - ATSPI_STATE_SELECTABLE_TEXT: This state indicates that the object in"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1211
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1215
 msgid ""
 "question supports text selection. It should only be exposed on   objects "
 "which implement the AtspiText interface, in order to   distinguish this "
@@ -2276,107 +2284,107 @@ msgid ""
 "distinct operations."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1218
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1222
 msgid ""
 "39 - ATSPI_STATE_IS_DEFAULT: This state indicates that the object in "
 "question is"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1220
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1224
 msgid ""
 "the \\'default\\' interaction object in a dialog, i.e. the one that   gets "
 "activated if the user presses \\\"Enter\\\" when the dialog is   initially "
 "posted."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1224
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1228
 msgid ""
 "40 - ATSPI_STATE_VISITED: This state indicates that the object (typically a"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1226
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1230
 msgid ""
 "hyperlink) has already been activated or invoked, with the result   that "
 "some backing data has been downloaded or rendered."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1229
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1233
 msgid "41 - ATSPI_STATE_CHECKABLE: Indicates this object has the potential to"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1231
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1235
 msgid "be checked, such as a checkbox or toggle-able table cell. Since:   2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1234
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1238
 msgid "42 - ATSPI_STATE_HAS_POPUP: Indicates that the object has a popup"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1236
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1240
 msgid ""
 "context menu or sub-level menu which may or may not be showing. This   means "
 "that activation renders conditional content. Note that   ordinary tooltips "
 "are not considered popups in this context. Since:   2.12"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1241
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1245
 msgid ""
 "43 - ATSPI_STATE_READ_ONLY: Indicates that an object which is ENABLED and"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1243
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1247
 msgid ""
 "SENSITIVE has a value which can be read, but not modified, by the   user. "
 "Since: 2.16"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1247
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1251
 msgid "org.a11y.atspi.Accessible.GetAttributes"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1251
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1255
 msgid ""
 "GetAttributes (\n"
 "  OUT unnamed_arg0 a{ss}\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1257
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1261
 msgid ""
 "Gets a list of name/value pairs of attributes or annotations for this "
 "object. For typographic, textual, or textually-semantic attributes, see the "
 "Text.GetAttributes method."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1261
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1265
 msgid "org.a11y.atspi.Accessible.GetApplication"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1265
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1269
 msgid ""
 "GetApplication (\n"
 "  OUT unnamed_arg0 (so)\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1271
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1275
 msgid ""
 "Returns a string for the application name, and an object path for the "
 "containing application object."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1275
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1279
 msgid "org.a11y.atspi.Accessible.GetInterfaces"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1279
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1283
 msgid ""
 "GetInterfaces (\n"
 "  OUT unnamed_arg0 as\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1285
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Accessible.md:1289
 msgid ""
 "Returns an array of accessible interface names supported by the current "
 "object."

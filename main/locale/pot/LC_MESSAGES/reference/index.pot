@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,48 +21,55 @@ msgstr ""
 msgid "Reference"
 msgstr ""
 
-#: ../../../reference/index.md:4
+#: ../../../reference/index.md:5
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/)."
+msgstr ""
+
+#: ../../../reference/index.md:8
 msgid ""
 "These documents provide technical information such as cheat sheets, "
 "specifications, APIs and architecture overviews."
 msgstr ""
 
-#: ../../../reference/index.md:6
+#: ../../../reference/index.md:10
 msgid "Installation"
 msgstr ""
 
-#: ../../../reference/index.md:8
+#: ../../../reference/index.md:12
 msgid ""
 "Review your installation options and certain issues that you might need to "
 "work around."
 msgstr ""
 
-#: ../../../reference/index.md:19
+#: ../../../reference/index.md:23
 msgid "The GNOME user interface"
 msgstr ""
 
-#: ../../../reference/index.md:21
+#: ../../../reference/index.md:25
 msgid "Review the behavior of the user interface on Ubuntu Desktop."
 msgstr ""
 
-#: ../../../reference/index.md:29
+#: ../../../reference/index.md:33
 msgid "Accessibility"
 msgstr ""
 
-#: ../../../reference/index.md:31
+#: ../../../reference/index.md:35
 msgid ""
 "Review the configuration options and controls of the Orca screen reader. "
 "Browse the accessibility development resources."
 msgstr ""
 
-#: ../../../reference/index.md:40
+#: ../../../reference/index.md:44
 msgid "{ref}`orca-preferences`"
 msgstr ""
 
-#: ../../../reference/index.md:41
+#: ../../../reference/index.md:45
 msgid "{ref}`orca-structural-navigation-commands`"
 msgstr ""
 
-#: ../../../reference/index.md:42
+#: ../../../reference/index.md:46
 msgid "{ref}`at-spi-dbus-xml-interfaces`"
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,46 +27,54 @@ msgstr ""
 msgid "General preferences"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:9
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:10
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-"
+"preferences/orca-preferences-general)."
+msgstr ""
+
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:13
 msgid "Keyboard layout"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:11
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:15
 msgid ""
 "Specify if you are on a desktop keyboard with a numeric keypad or a laptop "
 "keyboard.   This setting determines the **Orca Modifier** and keyboard "
 "shortcuts used for Orca commands."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:0
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:9
 msgid "<br />\n"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:0
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:9
 msgid "\\\\\n"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:14
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:18
 msgid "**Default value:** Desktop"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:16
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:20
 msgid "Present tooltips"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:18
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:22
 msgid ""
 "Present information about tooltips on mouse hover.   This setting does not "
 "affect actions that explicitly request tooltips, such as pressing {kbd}"
 "`Ctrl+F1` when an object has focus."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:21
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:57
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:25
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:61
 msgid "**Default value:** Not checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:24
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:28
 msgid ""
 "<!--\n"
 "This feature doesn't work at all and leaves Orca in a stuck, unusable state. "
@@ -85,113 +93,113 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:37
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:41
 msgid "Time format and date format"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:39
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:43
 msgid ""
 "Select how Orca should speak and display the time and date using the combo "
 "boxes."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:41
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:45
 msgid "**Default value:** Use system locale formats"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:43
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:47
 msgid "Navigation in Say All"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:45
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:49
 msgid ""
 "Orca's **Say All** feature speaks document content from the current location "
 "to the end."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:47
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:51
 msgid "By default, pressing any key interrupts **Say All** ."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:49
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:53
 msgid ""
 "If **Enable rewind and fast forward in Say All** is checked, use `Up` and "
 "`Down` to move through the document."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:51
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:55
 msgid ""
 "If **Enable structural navigation in Say All** is checked, structural "
 "navigation commands such as the following can be used:"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:53
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:57
 msgid "{kbd}`H` /  {kbd}`Shift+H`: next/previous heading"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:54
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:58
 msgid "{kbd}`P` /  {kbd}`Shift+P`: next/previous paragraph"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:55
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:59
 msgid "{kbd}`T` /  {kbd}`Shift+T`: next/previous table"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:59
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:63
 msgid "Announce contextual information in Say All"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:61
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:65
 msgid ""
 "Orca can announce contextual information during Say All (e.g., entering and "
 "leaving blockquotes, lists, tables).   The following options can be "
 "configured independently:"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:64
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:68
 msgid "Announce blockquotes"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:65
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:69
 msgid "Announce forms"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:66
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:70
 msgid "Announce landmarks"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:67
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:71
 msgid "Announce lists"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:68
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:72
 msgid "Announce panels"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:69
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:73
 msgid "Announce tables"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:71
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:75
 msgid "**Default value:** Checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:74
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:78
 msgid ""
 "Similar checkboxes exist on the for {ref}`orca-speech-preferences` to "
 "control this behavior during navigation."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:77
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:81
 msgid "Say All By"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:79
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:83
 msgid ""
 "Choose whether Orca speaks a sentence or a line at a time during **Say "
 "All** ."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:81
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-general.md:85
 msgid "**Default value:** Sentence"
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,30 +21,38 @@ msgstr ""
 msgid "org.a11y.atspi.DeviceEventController"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:3
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.DeviceEventController)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:7
 msgid "Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:5
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:9
 msgid ""
 "Legacy interface for keystroke listeners and generation of keyboard/mouse "
 "events"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:8
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:12
 msgid ""
 "This interface is being replaced by the functions in atspi-device-listener.h."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:11
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:15
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:13
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:17
 msgid "org.a11y.atspi.DeviceEventController.RegisterKeystrokeListener"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:17
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:21
 msgid ""
 "RegisterKeystrokeListener (\n"
 "  IN listener o,\n"
@@ -56,27 +64,27 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:26
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:30
 msgid "The `types` can be a mask of the following:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:28
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:32
 msgid "KEY_PRESS = 1 \\<\\< 0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:29
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:33
 msgid "KEY_RELEASE = 1 \\<\\< 1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:35
 msgid "Note that Orca always passes (KEY_PRESS \\| KEY_RELEASE)."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:33
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:37
 msgid "The `mode` is composed of three flags (see AtspiKeyListenerSyncType):"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:35
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:39
 msgid ""
 "synchronous: Events are delivered synchronously, before the currently "
 "focused application sees them. If false, events may be delivered "
@@ -84,20 +92,20 @@ msgid ""
 "delivered to the application before the AT client receives the notification."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:40
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:44
 msgid ""
 "preemptive: (called CANCONSUME in AtspiKeyListenerSyncType) Events may be "
 "consumed by the AT client. Requires the synchronous flag to be set."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:47
 msgid ""
 "global: (called ALL_WINDOWS in AtspiKeyListenerSyncType) Events are received "
 "not from the application toolkit layer, but from the device driver or "
 "windowing system subsystem."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:47
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:51
 msgid ""
 "Returns: boolean indicating whether the operation was successful. This is "
 "always TRUE for non-global listeners (c.f. `mode`), and may be FALSE for "
@@ -105,60 +113,60 @@ msgid ""
 "spi_dec_x11_grab_key)."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:52
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:86
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:56
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:90
 msgid "listener"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:54
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:58
 msgid "path of object to be notified when the following keys are pressed"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:56
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:88
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:60
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:92
 msgid "keys"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:62
 msgid "array of (key_code, key_sym, key_string, unused)"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:60
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:90
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:64
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:94
 msgid "mask"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:62
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:66
 msgid "modifier mask in X11 style (see Xlib.h)"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:64
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:68
 msgid "types"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:66
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:70
 msgid "mask of press/release; see the description below."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:68
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:72
 msgid "mode"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:70
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:74
 msgid ""
 "struct of flags (synchronous, preemptive, global), see the   description "
 "below."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:73
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:77
 msgid "unnamed_arg5"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:75
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:79
 msgid "org.a11y.atspi.DeviceEventController.DeregisterKeystrokeListener"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:79
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:83
 msgid ""
 "DeregisterKeystrokeListener (\n"
 "  IN listener o,\n"
@@ -168,31 +176,31 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:92
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:118
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:96
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:122
 msgid "type"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:94
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:98
 msgid "org.a11y.atspi.DeviceEventController.GetKeystrokeListeners"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:98
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:102
 msgid ""
 "GetKeystrokeListeners (\n"
 "  OUT unnamed_arg0 a(souua(iisi)u(bbb))\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:102
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:106
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:104
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:108
 msgid "org.a11y.atspi.DeviceEventController.GenerateKeyboardEvent"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:108
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:112
 msgid ""
 "GenerateKeyboardEvent (\n"
 "  IN keycode i,\n"
@@ -201,19 +209,19 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:114
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:118
 msgid "keycode"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:116
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:120
 msgid "keystring"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:120
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:124
 msgid "org.a11y.atspi.DeviceEventController.GenerateMouseEvent"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:124
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:128
 msgid ""
 "GenerateMouseEvent (\n"
 "  IN x i,\n"
@@ -222,23 +230,23 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:130
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:134
 msgid "x"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:132
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:136
 msgid "y"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:134
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:138
 msgid "eventName"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:136
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:140
 msgid "org.a11y.atspi.DeviceEventController.NotifyListenersSync"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:140
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:144
 msgid ""
 "NotifyListenersSync (\n"
 "  IN event (uiuuisb),\n"
@@ -246,20 +254,20 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:145
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:157
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:149
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:161
 msgid "event"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:147
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:151
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:149
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:153
 msgid "org.a11y.atspi.DeviceEventController.NotifyListenersAsync"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:153
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController.md:157
 msgid ""
 "NotifyListenersAsync (\n"
 "  IN event (uiuuisb)\n"

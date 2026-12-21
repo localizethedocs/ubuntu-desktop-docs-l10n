@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,38 +21,46 @@ msgstr ""
 msgid "org.a11y.atspi.Text"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:5
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Text)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:9
 msgid "Properties"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:7
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:11
 msgid ""
 "org.a11y.atspi.Text:CharacterCount {#org.a11y.atspi.Text:CharacterCount}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:9
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:13
 msgid "CharacterCount readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:11
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:15
 msgid "org.a11y.atspi.Text:CaretOffset {#org.a11y.atspi.Text:CaretOffset}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:13
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:17
 msgid "CaretOffset readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:15
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:19
 msgid "Methods {#org.a11y.atspi.Text Methods}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:17
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:21
 msgid ""
 "org.a11y.atspi.Text.GetStringAtOffset "
 "{#org.a11y.atspi.Text.GetStringAtOffset}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:19
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:23
 msgid ""
 "GetStringAtOffset (\n"
 "  IN offset i,\n"
@@ -63,71 +71,71 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:27
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:58
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:72
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:94
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:114
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:131
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:143
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:158
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:185
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:343
-msgid "offset"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:29
-msgid "granularity"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:31
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:49
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:62
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:76
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:98
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:118
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:135
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:147
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:248
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:162
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:189
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:347
-msgid "unnamed_arg2"
+msgid "offset"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:33
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:45
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:78
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:100
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:120
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:162
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:232
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:244
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:272
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:290
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:349
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:370
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:389
-msgid "startOffset"
+msgid "granularity"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:35
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:47
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:53
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:80
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:102
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:122
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:164
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:234
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:246
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:274
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:292
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:151
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:252
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:351
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:372
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:391
-msgid "endOffset"
+msgid "unnamed_arg2"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:37
-msgid "org.a11y.atspi.Text.GetText {#org.a11y.atspi.Text.GetText}"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:49
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:82
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:104
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:124
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:166
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:236
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:248
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:276
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:294
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:353
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:374
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:393
+msgid "startOffset"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:39
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:84
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:106
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:126
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:168
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:238
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:250
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:278
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:296
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:355
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:376
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:395
+msgid "endOffset"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:41
+msgid "org.a11y.atspi.Text.GetText {#org.a11y.atspi.Text.GetText}"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:43
 msgid ""
 "GetText (\n"
 "  IN startOffset i,\n"
@@ -136,12 +144,12 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:55
 msgid ""
 "org.a11y.atspi.Text.SetCaretOffset {#org.a11y.atspi.Text.SetCaretOffset}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:53
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:57
 msgid ""
 "SetCaretOffset (\n"
 "  IN offset i,\n"
@@ -149,20 +157,20 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:60
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:133
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:160
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:259
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:64
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:137
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:164
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:263
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:62
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:66
 msgid ""
 "org.a11y.atspi.Text.GetTextBeforeOffset "
 "{#org.a11y.atspi.Text.GetTextBeforeOffset}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:64
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:68
 msgid ""
 "GetTextBeforeOffset (\n"
 "  IN offset i,\n"
@@ -173,20 +181,20 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:74
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:96
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:116
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:374
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:393
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:78
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:100
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:120
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:378
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:397
 msgid "type"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:82
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:86
 msgid ""
 "org.a11y.atspi.Text.GetTextAtOffset {#org.a11y.atspi.Text.GetTextAtOffset}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:84
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:88
 msgid ""
 "GetTextAtOffset (\n"
 "  IN offset i,\n"
@@ -197,18 +205,18 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:92
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:96
 msgid ""
 "Returns the text at the given offset. Deprecated: Use GetStringAtOffset."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:104
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:108
 msgid ""
 "org.a11y.atspi.Text.GetTextAfterOffset "
 "{#org.a11y.atspi.Text.GetTextAfterOffset}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:106
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:110
 msgid ""
 "GetTextAfterOffset (\n"
 "  IN offset i,\n"
@@ -219,13 +227,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:124
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:128
 msgid ""
 "org.a11y.atspi.Text.GetCharacterAtOffset "
 "{#org.a11y.atspi.Text.GetCharacterAtOffset}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:126
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:130
 msgid ""
 "GetCharacterAtOffset (\n"
 "  IN offset i,\n"
@@ -233,13 +241,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:135
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:139
 msgid ""
 "org.a11y.atspi.Text.GetAttributeValue "
 "{#org.a11y.atspi.Text.GetAttributeValue}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:137
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:141
 msgid ""
 "GetAttributeValue (\n"
 "  IN offset i,\n"
@@ -248,15 +256,15 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:145
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:149
 msgid "attributeName"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:149
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:153
 msgid "org.a11y.atspi.Text.GetAttributes {#org.a11y.atspi.Text.GetAttributes}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:151
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:155
 msgid ""
 "GetAttributes (\n"
 "  IN offset i,\n"
@@ -266,32 +274,32 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:166
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:170
 msgid ""
 "org.a11y.atspi.Text.GetDefaultAttributes "
 "{#org.a11y.atspi.Text.GetDefaultAttributes}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:168
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:172
 msgid ""
 "GetDefaultAttributes (\n"
 "  OUT unnamed_arg0 a{ss}\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:172
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:220
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:359
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:176
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:224
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:363
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:174
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:178
 msgid ""
 "org.a11y.atspi.Text.GetCharacterExtents "
 "{#org.a11y.atspi.Text.GetCharacterExtents}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:176
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:180
 msgid ""
 "GetCharacterExtents (\n"
 "  IN offset i,\n"
@@ -303,47 +311,47 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:187
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:210
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:294
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:325
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:191
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:214
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:298
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:329
 msgid "coordType"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:189
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:206
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:296
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:317
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:395
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:193
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:210
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:300
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:321
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:399
 msgid "x"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:191
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:208
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:298
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:319
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:397
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:195
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:212
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:302
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:323
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:401
 msgid "y"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:193
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:300
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:321
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:197
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:304
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:325
 msgid "width"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:195
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:302
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:323
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:199
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:306
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:327
 msgid "height"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:197
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:201
 msgid ""
 "org.a11y.atspi.Text.GetOffsetAtPoint {#org.a11y.atspi.Text.GetOffsetAtPoint}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:199
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:203
 msgid ""
 "GetOffsetAtPoint (\n"
 "  IN x i,\n"
@@ -353,29 +361,29 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:212
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:276
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:376
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:216
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:280
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:380
 msgid "unnamed_arg3"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:214
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:218
 msgid ""
 "org.a11y.atspi.Text.GetNSelections {#org.a11y.atspi.Text.GetNSelections}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:216
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:220
 msgid ""
 "GetNSelections (\n"
 "  OUT unnamed_arg0 i\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:222
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:226
 msgid "org.a11y.atspi.Text.GetSelection {#org.a11y.atspi.Text.GetSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:224
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:228
 msgid ""
 "GetSelection (\n"
 "  IN selectionNum i,\n"
@@ -384,17 +392,17 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:230
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:257
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:270
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:234
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:261
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:274
 msgid "selectionNum"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:236
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:240
 msgid "org.a11y.atspi.Text.AddSelection {#org.a11y.atspi.Text.AddSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:238
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:242
 msgid ""
 "AddSelection (\n"
 "  IN startOffset i,\n"
@@ -403,12 +411,12 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:250
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:254
 msgid ""
 "org.a11y.atspi.Text.RemoveSelection {#org.a11y.atspi.Text.RemoveSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:252
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:256
 msgid ""
 "RemoveSelection (\n"
 "  IN selectionNum i,\n"
@@ -416,11 +424,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:261
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:265
 msgid "org.a11y.atspi.Text.SetSelection {#org.a11y.atspi.Text.SetSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:263
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:267
 msgid ""
 "SetSelection (\n"
 "  IN selectionNum i,\n"
@@ -430,12 +438,12 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:278
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:282
 msgid ""
 "org.a11y.atspi.Text.GetRangeExtents {#org.a11y.atspi.Text.GetRangeExtents}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:280
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:284
 msgid ""
 "GetRangeExtents (\n"
 "  IN startOffset i,\n"
@@ -448,12 +456,12 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:304
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:308
 msgid ""
 "org.a11y.atspi.Text.GetBoundedRanges {#org.a11y.atspi.Text.GetBoundedRanges}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:306
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:310
 msgid ""
 "GetBoundedRanges (\n"
 "  IN x i,\n"
@@ -467,24 +475,24 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:327
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:331
 msgid "xClipType"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:329
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:333
 msgid "yClipType"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:331
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:335
 msgid "unnamed_arg7"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:333
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:337
 msgid ""
 "org.a11y.atspi.Text.GetAttributeRun {#org.a11y.atspi.Text.GetAttributeRun}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:335
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:339
 msgid ""
 "GetAttributeRun (\n"
 "  IN offset i,\n"
@@ -495,30 +503,30 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:345
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:349
 msgid "includeDefaults"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:353
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:357
 msgid ""
 "org.a11y.atspi.Text.GetDefaultAttributeSet "
 "{#org.a11y.atspi.Text.GetDefaultAttributeSet}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:355
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:359
 msgid ""
 "GetDefaultAttributeSet (\n"
 "  OUT unnamed_arg0 a{ss}\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:361
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:365
 msgid ""
 "org.a11y.atspi.Text.ScrollSubstringTo "
 "{#org.a11y.atspi.Text.ScrollSubstringTo}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:363
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:367
 msgid ""
 "ScrollSubstringTo (\n"
 "  IN startOffset i,\n"
@@ -528,13 +536,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:378
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:382
 msgid ""
 "org.a11y.atspi.Text.ScrollSubstringToPoint "
 "{#org.a11y.atspi.Text.ScrollSubstringToPoint}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:380
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:384
 msgid ""
 "ScrollSubstringToPoint (\n"
 "  IN startOffset i,\n"
@@ -546,6 +554,6 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:399
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Text.md:403
 msgid "unnamed_arg5"
 msgstr ""

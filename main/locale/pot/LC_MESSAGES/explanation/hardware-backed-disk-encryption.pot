@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,15 @@ msgstr ""
 msgid "Hardware-backed disk encryption"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:14
+#: ../../../explanation/hardware-backed-disk-encryption.md:15
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/explanation/security/hardware-backed-"
+"disk-encryption)."
+msgstr ""
+
+#: ../../../explanation/hardware-backed-disk-encryption.md:18
 msgid ""
 "Hardware-backed disk encryption is a convenient way to keep your data "
 "secure. It automatically decrypts the data on your disk at startup, while "
@@ -41,18 +49,18 @@ msgid ""
 "passphrase for additional security."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:17
+#: ../../../explanation/hardware-backed-disk-encryption.md:21
 msgid "How hardware-backed disk encryption works"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:19
+#: ../../../explanation/hardware-backed-disk-encryption.md:23
 msgid ""
 "When you enable hardware-backed disk encryption, the encryption keys for "
 "your disk are automatically generated and stored safely in your computer’s "
 "Trusted Platform Module (TPM)."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:21
+#: ../../../explanation/hardware-backed-disk-encryption.md:25
 msgid ""
 "At every startup, the TPM verifies that your computer's hardware and "
 "critical boot software have not been altered. If the TPM detects any "
@@ -62,7 +70,7 @@ msgid ""
 "if they remove the disk and install it in another computer."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:23
+#: ../../../explanation/hardware-backed-disk-encryption.md:27
 msgid ""
 "In other words, anyone who wants to access your data must know your user "
 "password. This provides more security than an unencrypted Ubuntu "
@@ -72,127 +80,127 @@ msgid ""
 "remember your user password and there's no additional disk password."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:25
+#: ../../../explanation/hardware-backed-disk-encryption.md:29
 msgid ""
 "For technical details, see {external:doc}`security-features/storage/"
 "encryption-full-disk` in the Ubuntu security documentation."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:29
+#: ../../../explanation/hardware-backed-disk-encryption.md:33
 msgid "Recovery key"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:31
+#: ../../../explanation/hardware-backed-disk-encryption.md:35
 msgid ""
 "A recovery key is a long string of numbers that you can use to recover the "
 "data on your encrypted disk. You receive the recovery key at the end of the "
 "Ubuntu installation."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:33
+#: ../../../explanation/hardware-backed-disk-encryption.md:37
 msgid ""
 "You should store it somewhere safe outside of your computer, such as in a "
 "cloud-based password manager."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:35
+#: ../../../explanation/hardware-backed-disk-encryption.md:39
 msgid ""
 "The recovery key is stored securely. You can't retrieve it but you can reset "
 "it in the Security Center to get a new one. However, you must be able to log "
 "into your Ubuntu session before you can reset the recovery key."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:38
+#: ../../../explanation/hardware-backed-disk-encryption.md:42
 msgid ""
 "If you lose your recovery key, you might lose access to your data in certain "
 "scenarios. While you're logged in, replace the existing recovery key as soon "
 "as possible. See {ref}`tpm-fde-get-a-new-recovery-key`."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:42
+#: ../../../explanation/hardware-backed-disk-encryption.md:46
 msgid "When Ubuntu asks for your recovery key"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:44
+#: ../../../explanation/hardware-backed-disk-encryption.md:48
 msgid "You need the recovery key in several different situations:"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:46
+#: ../../../explanation/hardware-backed-disk-encryption.md:50
 msgid ""
 "If you **move your disk** to a new computer, you need to enter your recovery "
 "key before your new computer can access the data."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:48
+#: ../../../explanation/hardware-backed-disk-encryption.md:52
 msgid ""
 "If you **forget your disk PIN or passphrase**, Ubuntu asks for your recovery "
 "key to unlock the disk."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:50
+#: ../../../explanation/hardware-backed-disk-encryption.md:54
 msgid ""
 "If you **change the hardware, firmware** or other components of your "
 "computer, you need to enter your recovery key to confirm that you trust the "
 "new configuration. This includes the following changes:"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:52
+#: ../../../explanation/hardware-backed-disk-encryption.md:56
 msgid "Changes to hardware components in your computer"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:53
+#: ../../../explanation/hardware-backed-disk-encryption.md:57
 msgid "Updates to BIOS, UEFI and firmware"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:54
+#: ../../../explanation/hardware-backed-disk-encryption.md:58
 msgid "Changes to boot settings, such as boot order or Secure Boot"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:55
+#: ../../../explanation/hardware-backed-disk-encryption.md:59
 msgid ""
 "Errors with authentication, such as entering a wrong password too many times"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:56
+#: ../../../explanation/hardware-backed-disk-encryption.md:60
 msgid "Changes to certain settings, such as organization security policies"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:57
+#: ../../../explanation/hardware-backed-disk-encryption.md:61
 msgid "Resetting or clearing of the TPM module"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:59
+#: ../../../explanation/hardware-backed-disk-encryption.md:63
 msgid ""
 "If you're planning to do any of these changes on your computer, make sure "
 "that you know your recovery key first."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:62
+#: ../../../explanation/hardware-backed-disk-encryption.md:66
 msgid ""
 "If the system asks you for your recovery key even when no hardware or "
 "software on your computer has changed, it might be an attack that tries to "
 "gain access to your data."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:66
+#: ../../../explanation/hardware-backed-disk-encryption.md:70
 msgid "Ubuntu alongside another encrypted system"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:68
+#: ../../../explanation/hardware-backed-disk-encryption.md:72
 msgid ""
 "If you have additional encrypted drives or another encrypted operating "
 "system on your computer, make sure to safely store the recovery keys to all "
 "your drives."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:70
+#: ../../../explanation/hardware-backed-disk-encryption.md:74
 msgid ""
 "For example, if you install Ubuntu with hardware-backed disk encryption "
 "alongside Microsoft Windows with BitLocker enabled, you need to store both "
 "recovery keys for Ubuntu and Windows."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:72
+#: ../../../explanation/hardware-backed-disk-encryption.md:76
 msgid ""
 "You might need a recovery key per each drive in case of the events listed in "
 "{ref}`tpm-fde-when-ubuntu-asks-for-your-recovery-key`. Updating firmware "
@@ -200,11 +208,11 @@ msgid ""
 "keys for non-Ubuntu drives, too."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:74
+#: ../../../explanation/hardware-backed-disk-encryption.md:78
 msgid "Windows BitLocker"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:76
+#: ../../../explanation/hardware-backed-disk-encryption.md:80
 msgid ""
 "If you use BitLocker on Windows or have an encrypted Windows installation in "
 "your machine, see the Microsoft documentation on how to [back up](https://"
@@ -214,7 +222,7 @@ msgid ""
 "key-6b71ad27-0b89-ea08-f143-056f5ab347d6) recovery keys."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:78
+#: ../../../explanation/hardware-backed-disk-encryption.md:82
 msgid ""
 "If you need to apply changes to your system, you can also disable BitLocker "
 "temporarily and re-enable BitLocker after the changes have been made. See "
@@ -222,51 +230,51 @@ msgid ""
 "installation`."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:80
+#: ../../../explanation/hardware-backed-disk-encryption.md:84
 msgid "Other platforms"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:82
+#: ../../../explanation/hardware-backed-disk-encryption.md:86
 msgid ""
 "When using recovery keys for other platforms, see the relevant vendor’s "
 "documentation."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:86
+#: ../../../explanation/hardware-backed-disk-encryption.md:90
 msgid "Encryption PIN and passphrase"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:88
+#: ../../../explanation/hardware-backed-disk-encryption.md:92
 msgid ""
 "Optionally, you can set a PIN or passphrase. You enter them every time your "
 "computer starts. The PIN is a numeric code while the passphrase is an "
 "alphanumerical password."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:90
+#: ../../../explanation/hardware-backed-disk-encryption.md:94
 msgid ""
 "You can enable, change and disable the PIN or passphrase in the Security "
 "Center app."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:92
+#: ../../../explanation/hardware-backed-disk-encryption.md:96
 msgid ""
 "If your system doesn't provide a hardware root of trust, the Ubuntu "
 "installer requires that you set a PIN or passphrase to ensure a level of "
 "security. You can disable it after installation."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:94
+#: ../../../explanation/hardware-backed-disk-encryption.md:98
 msgid "PIN and passphrase protection"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:96
+#: ../../../explanation/hardware-backed-disk-encryption.md:100
 msgid ""
 "Both the PIN and passphrase can provide additional security, depending on "
 "your use case:"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:98
+#: ../../../explanation/hardware-backed-disk-encryption.md:102
 msgid ""
 "In a **server** environment, it's more likely that somebody steals your disk "
 "rather than the whole computer. Therefore, you might prefer encryption "
@@ -274,7 +282,7 @@ msgid ""
 "physical access to reboot the server."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:100
+#: ../../../explanation/hardware-backed-disk-encryption.md:104
 msgid ""
 "With a **laptop**, it's more likely that somebody steals your whole "
 "computer, for example when traveling. Therefore, you might want to add the "
@@ -282,23 +290,23 @@ msgid ""
 "the attacker can break through your login screen."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:102
+#: ../../../explanation/hardware-backed-disk-encryption.md:106
 msgid ""
 "With a **desktop** computer, consider which of the risk factors is more "
 "likely."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:104
+#: ../../../explanation/hardware-backed-disk-encryption.md:108
 msgid "Additional passphrase protection"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:106
+#: ../../../explanation/hardware-backed-disk-encryption.md:110
 msgid ""
 "Compared to the PIN, the passphrase adds protection against attacks "
 "targeting your TPM chip."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:108
+#: ../../../explanation/hardware-backed-disk-encryption.md:112
 msgid ""
 "With the passphrase, your disk is encrypted both by the automatically-"
 "generated encryption keys, stored in your TPM, and by your passphrase. As a "
@@ -307,27 +315,27 @@ msgid ""
 "malicious firmware update from the TPM manufacturer."
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:110
+#: ../../../explanation/hardware-backed-disk-encryption.md:114
 msgid "Enabling the passphrase is particularly useful in the following cases:"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:112
+#: ../../../explanation/hardware-backed-disk-encryption.md:116
 msgid "In security-conscious contexts"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:113
+#: ../../../explanation/hardware-backed-disk-encryption.md:117
 msgid "For users that handle sensitive data"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:114
+#: ../../../explanation/hardware-backed-disk-encryption.md:118
 msgid "For users that might be subject to targeted attacks"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:117
+#: ../../../explanation/hardware-backed-disk-encryption.md:121
 msgid "Enable hardware-backed disk encryption"
 msgstr ""
 
-#: ../../../explanation/hardware-backed-disk-encryption.md:119
+#: ../../../explanation/hardware-backed-disk-encryption.md:123
 msgid ""
 "To protect your Ubuntu installation with hardware-backed disk encryption, "
 "see {ref}`encrypt-your-disk-with-tpm`."

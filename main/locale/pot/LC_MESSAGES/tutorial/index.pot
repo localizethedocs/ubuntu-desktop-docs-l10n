@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,45 +27,52 @@ msgstr ""
 msgid "Tutorials"
 msgstr ""
 
-#: ../../../tutorial/index.md:10
-msgid "A hands-on introduction to Ubuntu Desktop for new users."
-msgstr ""
-
-#: ../../../tutorial/index.md:12
-msgid "Introduction to Ubuntu"
+#: ../../../tutorial/index.md:11
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/tutorial/)."
 msgstr ""
 
 #: ../../../tutorial/index.md:14
+msgid "A hands-on introduction to Ubuntu Desktop for new users."
+msgstr ""
+
+#: ../../../tutorial/index.md:16
+msgid "Introduction to Ubuntu"
+msgstr ""
+
+#: ../../../tutorial/index.md:18
 msgid ""
 "You can try what Ubuntu is like even without installing it on your system."
 msgstr ""
 
-#: ../../../tutorial/index.md:22
+#: ../../../tutorial/index.md:26
 msgid "Installation"
 msgstr ""
 
-#: ../../../tutorial/index.md:24
+#: ../../../tutorial/index.md:28
 msgid ""
 "You can install Ubuntu on most PCs. The process varies depending on the "
 "operating system that you're currently using, such as Microsoft Windows, "
 "macOS or a Linux distribution."
 msgstr ""
 
-#: ../../../tutorial/index.md:32
+#: ../../../tutorial/index.md:36
 msgid "Accessibility"
 msgstr ""
 
-#: ../../../tutorial/index.md:34
+#: ../../../tutorial/index.md:38
 msgid ""
 "Ubuntu Desktop provides accessibility options for all users. Learn how to "
 "use the essential accessibility tools."
 msgstr ""
 
-#: ../../../tutorial/index.md:42
+#: ../../../tutorial/index.md:46
 msgid "Command line"
 msgstr ""
 
-#: ../../../tutorial/index.md:44
+#: ../../../tutorial/index.md:48
 msgid ""
 "Certain administrative actions on Ubuntu Desktop assume that you know how to "
 "use the Linux command line. You can learn the basics here."

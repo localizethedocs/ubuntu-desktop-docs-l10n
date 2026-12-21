@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,19 +21,27 @@ msgstr ""
 msgid "org.a11y.atspi.EditableText"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:5
-msgid "Methods"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.EditableText)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:7
-msgid "org.a11y.atspi.EditableText.SetTextContents"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:9
+msgid "Methods"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:11
+msgid "org.a11y.atspi.EditableText.SetTextContents"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:15
 msgid ""
 "SetTextContents (\n"
 "  IN newContents s,\n"
@@ -41,20 +49,20 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:16
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:20
 msgid "newContents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:18
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:95
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:22
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:99
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:20
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:24
 msgid "org.a11y.atspi.EditableText.InsertText"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:24
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:28
 msgid ""
 "InsertText (\n"
 "  IN position i,\n"
@@ -64,28 +72,28 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:31
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:93
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:35
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:97
 msgid "position"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:33
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:37
 msgid "text"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:35
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:39
 msgid "length"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:37
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:41
 msgid "unnamed_arg3"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:39
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:43
 msgid "org.a11y.atspi.EditableText.CopyText"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:47
 msgid ""
 "CopyText (\n"
 "  IN startPos i,\n"
@@ -93,23 +101,23 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:48
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:62
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:78
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:52
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:66
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:82
 msgid "startPos"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:50
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:64
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:80
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:54
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:68
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:84
 msgid "endPos"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:52
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:56
 msgid "org.a11y.atspi.EditableText.CutText"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:56
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:60
 msgid ""
 "CutText (\n"
 "  IN startPos i,\n"
@@ -118,16 +126,16 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:66
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:82
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:70
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:86
 msgid "unnamed_arg2"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:68
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:72
 msgid "org.a11y.atspi.EditableText.DeleteText"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:72
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:76
 msgid ""
 "DeleteText (\n"
 "  IN startPos i,\n"
@@ -136,11 +144,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:84
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:88
 msgid "org.a11y.atspi.EditableText.PasteText"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:88
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.EditableText.md:92
 msgid ""
 "PasteText (\n"
 "  IN position i,\n"

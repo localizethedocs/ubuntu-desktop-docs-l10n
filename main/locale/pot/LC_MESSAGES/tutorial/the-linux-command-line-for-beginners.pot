@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,7 +27,15 @@ msgstr ""
 msgid "The Linux command line for beginners"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:11
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:12
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/the-"
+"linux-command-line-for-beginners)."
+msgstr ""
+
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:15
 msgid ""
 "<!--\n"
 "Originally a Tutorial: https://discourse.ubuntu.com/t/the-linux-command-line-"
@@ -37,7 +45,7 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:17
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:21
 msgid ""
 "The Linux command line is a text interface to your computer. Often referred "
 "to as the shell, terminal, console, prompt or various other names, it can "
@@ -48,7 +56,7 @@ msgid ""
 "website."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:19
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:23
 msgid ""
 "Let's walk through some practical exercises to become familiar with a few "
 "basic commands and concepts. We'll assume no prior knowledge, but by the end "
@@ -56,55 +64,55 @@ msgid ""
 "some instructions that begin \"Open a terminal\"."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:21
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:25
 msgid "What we'll explore"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:23
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:27
 msgid "How to access the command line from your own computer"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:24
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:28
 msgid "How to perform some basic file manipulation"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:25
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:29
 msgid "A few other useful commands"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:26
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:30
 msgid "How to chain commands together to make more powerful tools"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:27
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:31
 msgid "The best way to use administrator powers"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:29
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:33
 msgid ""
 "For a brief history lesson, go to {ref}`why-we-use-the-terminal-on-linux`."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:31
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:35
 msgid "What you'll need"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:33
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:37
 msgid "A computer running Ubuntu or some other version of Linux"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:35
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:39
 msgid ""
 "Every Linux system includes a command line of one sort or another. This "
 "tutorial includes some specific steps for Ubuntu Desktop but most of the "
 "content should work regardless of your Linux distribution."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:38
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:42
 msgid "Opening a terminal"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:40
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:44
 msgid ""
 "On an Ubuntu Desktop system, you can find a launcher for the terminal by "
 "clicking on the activities button in the upper left corner of the screen, "
@@ -113,15 +121,15 @@ msgid ""
 "common synonyms, so you should have no problems finding it."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:42
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:46
 msgid "![Terminal launcher in Ubuntu 26.04](/images/ptyxis-26-04-launch.png)"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:42
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:46
 msgid "Terminal launcher in Ubuntu 26.04"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:44
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:48
 msgid ""
 "Other versions of Linux, or other flavors of Ubuntu, will usually have a "
 "terminal launcher located in the same place as your other application "
@@ -129,14 +137,14 @@ msgid ""
 "for it from within your launcher, but it's likely to be there somewhere."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:46
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:50
 msgid ""
 "If you can't find a launcher, or if you just want a faster way to bring up "
 "the terminal, most Linux systems use the same default keyboard shortcut to "
 "start it: {kbd}`Ctrl-Alt-T`."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:48
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:52
 msgid ""
 "However you launch your terminal, you should end up with a rather dull "
 "looking window with an odd bit of text at the top, much like the image "
@@ -145,22 +153,22 @@ msgid ""
 "window with a large (mostly empty) text area should be similar."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:50
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:54
 msgid "![A new terminal window in Ubuntu 26.04](/images/ptyxis-26-04.png)"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:50
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:54
 msgid "A new terminal window in Ubuntu 26.04"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:52
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:56
 msgid ""
 "Let's run our first command. Click the mouse into the window to make sure "
 "that's where your keystrokes will go, then type the `pwd` command, *all in "
 "lower case*. Press the {kbd}`Enter` or {kbd}`Return` key to run it."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:63
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:67
 msgid ""
 "You should see a directory path printed out (probably something like `/home/"
 "YOUR_USERNAME`), then another copy of that odd bit of text:"
@@ -170,7 +178,7 @@ msgstr ""
 msgid "/home/user"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:83
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:87
 msgid ""
 "There are a couple of basics to understand here, before we get into the "
 "detail of what the command actually did. First is that when you type a "
@@ -182,7 +190,7 @@ msgid ""
 "different ways of asking you to open a terminal."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:85
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:89
 msgid ""
 "The terminal is sometimes called the **shell**. In fact, when you look at "
 "the terminal window, you can see two different programs running at the same "
@@ -192,7 +200,7 @@ msgid ""
 "with the result."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:87
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:91
 msgid ""
 "On the subject of synonyms, another way of looking at the prompt is to say "
 "that there's a line in the terminal into which you type commands. A command "
@@ -201,7 +209,7 @@ msgid ""
 "shell running in a terminal."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:89
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:93
 msgid ""
 "The second thing to understand is that when you run a command, any output it "
 "produces will usually be printed directly in the terminal, then you'll be "
@@ -213,11 +221,11 @@ msgid ""
 "bytes of data transfer on their slow networks by not saying anything at all."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:91
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:95
 msgid "The importance of case"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:94
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:98
 msgid ""
 "Be extra careful with case when typing in the command line. Typing `PWD` "
 "instead of `pwd` will produce an error, but sometimes the wrong case can "
@@ -226,18 +234,18 @@ msgid ""
 "type all the following lines in exactly the case that's shown."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:97
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:101
 msgid "A sense of location"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:99
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:103
 msgid ""
 "Now to the command itself. `pwd` is an abbreviation of '**p**rint "
 "**w**orking **d**irectory'. All it does is print out the shell's current "
 "working directory. But what's a **working directory**?"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:101
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:105
 msgid ""
 "One important concept to understand is that the shell has a notion of a "
 "default location in which any file operations will take place. This is its "
@@ -250,7 +258,7 @@ msgid ""
 "command will tell you exactly what the current working directory is."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:103
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:107
 msgid ""
 "You can change the working directory using the `cd` command, an abbreviation "
 "for '**c**hange **d**irectory'. Try typing the following:"
@@ -260,13 +268,13 @@ msgstr ""
 msgid "/"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:123
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:127
 msgid ""
 "The directory separator is a forward slash (`/`), not the backslash that you "
 "may be used to from Windows or DOS systems (`\\`)."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:126
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:130
 msgid ""
 "Now your working directory is `/`. If you're coming from a Windows "
 "background you're probably used to each drive having its own letter, with "
@@ -279,31 +287,31 @@ msgid ""
 "subdirectories."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:128
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:132
 msgid "Too many roots"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:131
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:135
 msgid ""
 "Although the `/` directory is sometimes referred to as the *root* directory, "
 "the word \"root\" has another meaning. *root* is also the name that has been "
 "used for the superuser since the early days of Unix."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:133
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:137
 msgid ""
 "The superuser, as the name suggests, has more powers than a normal user, so "
 "can easily wreak havoc with a badly typed command. We'll look at the "
 "superuser account more in {ref}`the-command-line-and-the-superuser`."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:135
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:139
 msgid ""
 "For now you only have to know that the word \"root\" has multiple meanings "
 "in the Linux world, so context is important."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:138
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:142
 msgid ""
 "From the root directory, the following command will move you into the "
 "\"home\" directory (which is an immediate subdirectory of `/`):"
@@ -313,26 +321,26 @@ msgstr ""
 msgid "/home"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:157
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:161
 msgid ""
 "To go up to the parent directory, in this case back to `/`, use the special "
 "syntax of two dots (`..`) when changing directory. Note the space between "
 "`cd` and `..`: unlike in DOS, you can't just type `cd..` as one command."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:176
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:180
 msgid ""
 "Typing `cd` on its own is a quick shortcut to get back to your home "
 "directory:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:195
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:199
 msgid ""
 "You can also use `..` more than once if you have to move up through multiple "
 "levels of parent directories:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:214
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:218
 msgid ""
 "Notice that in the previous example we described a route to take through the "
 "directories. The path we used means \"starting from the working directory, "
@@ -346,11 +354,11 @@ msgstr ""
 msgid "/etc"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:249
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:253
 msgid "Relative and absolute paths"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:251
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:255
 msgid ""
 "Most of the examples we've looked at so far use **relative** paths. That is, "
 "the place you end up at depends on your current working directory. Consider "
@@ -362,7 +370,7 @@ msgstr ""
 msgid "etc"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:277
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:281
 msgid "But what if you're in your home directory?"
 msgstr ""
 
@@ -370,14 +378,14 @@ msgstr ""
 msgid "bash: cd: etc: No such file or directory"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:305
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:309
 msgid ""
 "You'll see an error. Changing directory by specifying the directory name, or "
 "using `..` will have different effects depending on where you start from. "
 "The path only makes sense *relative* to your working directory."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:307
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:311
 msgid ""
 "But we have seen two commands that are **absolute**. No matter what your "
 "current working directory is, they'll have the same effect. The first is "
@@ -389,7 +397,7 @@ msgid ""
 "no matter where we currently are in the file system:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:326
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:330
 msgid ""
 "It also gives us another way to get back to your home directory, and even to "
 "the folders within it. Suppose you want to go straight to your `Desktop` "
@@ -402,11 +410,11 @@ msgstr ""
 msgid "user"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:338
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:342
 msgid "Now go to your `Desktop` directory using the absolute path:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:349
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:353
 msgid ""
 "If your system language isn't English, this directory also gets "
 "**translated**. For example, on a French system, you may want to go to `/"
@@ -417,7 +425,7 @@ msgstr ""
 msgid "/home/user/Desktop"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:362
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:366
 msgid ""
 "There's one other handy shortcut which works as an absolute path. As you've "
 "seen, using `/` at the start of your path means \"starting from the root "
@@ -425,7 +433,7 @@ msgid ""
 "similarly means \"starting from my home directory\"."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:397
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:401
 msgid ""
 "Now that odd text in the prompt might make a bit of sense. Have you noticed "
 "it changing as you move around the file system? On a Ubuntu system it shows "
@@ -435,18 +443,18 @@ msgid ""
 "keep an eye on the prompt as you do so:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:449
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:453
 msgid ""
 "You must be bored with just moving around the file system by now, but a good "
 "understanding of absolute and relative paths will be invaluable as we move "
 "on to create some new folders and files!"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:452
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:456
 msgid "Creating folders and files"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:454
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:458
 msgid ""
 "In this section we're going to create some real files to work with. To avoid "
 "accidentally trampling over any of your real files, we're going to start by "
@@ -454,7 +462,7 @@ msgid ""
 "as a safer environment in which to experiment:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:471
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:475
 msgid ""
 "Notice the use of an absolute path, to make sure that we create the "
 "`tutorial` directory inside `/tmp`. Without the forward slash at the start "
@@ -463,14 +471,14 @@ msgid ""
 "it couldn't find a `tmp` directory the command would fail."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:473
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:477
 msgid ""
 "In case you hadn't guessed, `mkdir` is short for '**m**a**k**e "
 "**dir**ectory'. Now that we're safely inside our test area (double check "
 "with `pwd` if you're not certain), let's create a few subdirectories:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:483
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:487
 msgid ""
 "There's something a little different about that command. So far we've only "
 "seen commands that work on their own (`cd`, `pwd`) or that have a single "
@@ -492,7 +500,7 @@ msgstr ""
 msgid "bash: cd: too many arguments"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:505
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:509
 msgid ""
 "Back to our new directories. The command above will have created three new "
 "subdirectories inside our folder. Let's take a look at them with the `ls` "
@@ -503,7 +511,7 @@ msgstr ""
 msgid "dir1 dir2 dir3"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:517
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:521
 msgid ""
 "Notice that `mkdir` created all the folders in one directory. It *didn't* "
 "create `dir3` inside `dir2` inside `dir1`, or any other nested structure. "
@@ -515,7 +523,7 @@ msgstr ""
 msgid "dir1  dir2  dir3  dir4"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:536
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:540
 msgid ""
 "This time you'll see that only `dir4` has been added to the list, because "
 "`dir5` is inside it, and `dir6` is inside that. Later, we'll install a "
@@ -531,7 +539,7 @@ msgstr ""
 msgid "dir6"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:578
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:582
 msgid ""
 "The `-p` that we used is called an **option** or a **switch** (in this case "
 "it means \"create the **p**arent directories, too\"). Options are used to "
@@ -550,7 +558,7 @@ msgid ""
 "purposes:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:609
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:613
 msgid ""
 "Now we know how to create multiple directories just by passing them as "
 "separate arguments to the `mkdir` command. But suppose we want to create a "
@@ -561,7 +569,7 @@ msgstr ""
 msgid "another  dir1  dir2  dir3  dir4  folder"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:628
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:632
 msgid ""
 "You probably didn't even need to type that one in to guess what would "
 "happen: two new folders, one called `another` and the other called `folder`. "
@@ -578,7 +586,7 @@ msgid ""
 "dir1      dir3   folder  'folder 2'  'folder 4'  'folder 6'"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:676
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:680
 msgid ""
 "Although the command line *can* be used to work with files and folders with "
 "spaces in their names, the need to escape them with quote marks or "
@@ -588,11 +596,11 @@ msgid ""
 "(`-`) instead of spaces."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:679
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:683
 msgid "Creating files using redirection"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:681
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:685
 msgid ""
 "Our demonstration folder is starting to look rather full of directories, but "
 "is somewhat lacking in files. Let's remedy that by redirecting the output "
@@ -601,7 +609,7 @@ msgid ""
 "showing:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:694
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:698
 msgid ""
 "Suppose we wanted to capture the output of that command as a text file that "
 "we can look at or manipulate further. All we need to do is to add the "
@@ -609,7 +617,7 @@ msgid ""
 "name of the file to write to:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:704
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:708
 msgid ""
 "This time there's nothing printed to the screen, because the output is being "
 "redirected to our file instead. If you just run `ls` on its own you should "
@@ -634,18 +642,18 @@ msgid ""
 "output.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:728
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:732
 msgid ""
 "Okay, so it's not *exactly* what was displayed on the screen previously, but "
 "it contains all the same data, and it's in a more useful format for further "
 "processing."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:730
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:734
 msgid "Cancelling a command"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:732
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:736
 msgid ""
 "If you make a mistake in the command and run `cat` with no arguments, you "
 "might catch yourself in a little trap:"
@@ -661,7 +669,7 @@ msgid ""
 "Please close this app!"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:749
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:753
 msgid ""
 "What's happening there? The `cat` program keeps running, and whatever you "
 "type in gets thrown back at you. It turns out that `cat` has a special "
@@ -669,7 +677,7 @@ msgid ""
 "with our lesson."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:751
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:755
 msgid ""
 "Whenever you want to cancel a running command, you can press {kbd}`Ctrl-C`. "
 "A strange piece of text appears, representing your keyboard shortcut, and "
@@ -680,11 +688,11 @@ msgstr ""
 msgid "^C"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:764
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:768
 msgid "Copy-pasting"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:766
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:770
 msgid ""
 "Now you're probably thinking: if {kbd}`Ctrl-C` cancels commands, how do I "
 "**copy and paste**? Well, the {kbd}`Ctrl-V` shortcut also has a special "
@@ -693,7 +701,7 @@ msgid ""
 "terminal."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:768
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:772
 msgid ""
 "Try highlighting the content of your terminal with your mouse. Then press "
 "{kbd}`Ctrl-Shift-C`. That text is now in your clipboard. Go to your favorite "
@@ -701,7 +709,7 @@ msgid ""
 "`Shift` there because it's a regular graphical application."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:770
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:774
 msgid ""
 "Move your mouse over one of the terminal blocks in this tutorial. You'll "
 "notice that a *Copy* button appears in the upper right corner. You can copy "
@@ -710,11 +718,11 @@ msgid ""
 "commands yourself."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:773
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:777
 msgid "Adding text to a file"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:775
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:779
 msgid "Back to creating text files. Let's look at another command, `echo`:"
 msgstr ""
 
@@ -722,7 +730,7 @@ msgstr ""
 msgid "This is a test"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:787
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:791
 msgid ""
 "Yes, `echo` just prints its arguments back out again (hence the name). But "
 "combine it with a redirect, and you've got a way to easily create small test "
@@ -736,11 +744,11 @@ msgid ""
 "dir2      folder  'folder 3'  'folder 6'   test_2.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:823
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:827
 msgid "Linking text together"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:825
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:829
 msgid ""
 "You should `cat` each of these files to check their contents. But `cat` is "
 "more than just a file viewer -- its name comes from 'con**cat**enate', "
@@ -755,7 +763,7 @@ msgid ""
 "This is a third test"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:839
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:843
 msgid ""
 "When you want to pass multiple file names to a single command, there are "
 "some useful shortcuts that can save you a lot of typing if the files have "
@@ -766,11 +774,11 @@ msgid ""
 "the same thing:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:863
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:867
 msgid "More escaping required"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:866
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:870
 msgid ""
 "As you might have guessed, this capability also means that you need to "
 "escape file names with `?` or `*` characters in them, too. It's usually "
@@ -778,7 +786,7 @@ msgid ""
 "from the command line."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:869
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:873
 msgid ""
 "If you look at the output of `ls`, you'll notice that the only files or "
 "folders that start with `t` are the three test files we've just created, so "
@@ -788,7 +796,7 @@ msgid ""
 "files together into a single new file, then view it:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:890
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:894
 msgid ""
 "What do you think will happen if we run those two commands a second time? "
 "Will the computer complain, because the file already exists? Will it append "
@@ -800,7 +808,7 @@ msgid ""
 "then do the same again to get to the second."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:892
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:896
 msgid ""
 "As you can see, the file looks the same. That's not because it's been left "
 "untouched, but because the shell erases all the content of the file before "
@@ -822,7 +830,7 @@ msgid ""
 "I've appended a line!"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:924
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:928
 msgid ""
 "Repeat the first `cat` a few more times, using the {kbd}`Up` for "
 "convenience, and perhaps add a few more arbitrary `echo` commands, until "
@@ -836,7 +844,7 @@ msgid ""
 "`more`, the programmers decided to call it `less`."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:934
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:938
 msgid ""
 "When viewing a file through `less`, you can use the {kbd}`Up`, {kbd}`Down`, "
 "{kbd}`PageUp`, {kbd}`PageDown`, {kbd}`Home` and {kbd}`End` keys to move "
@@ -845,18 +853,18 @@ msgid ""
 "return to the command line."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:937
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:941
 msgid "A note about case"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:939
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:943
 msgid ""
 "Unix systems are case-sensitive, that is, they consider `A.txt` and `a.txt` "
 "to be two different files. If you were to run the following lines, you would "
 "end up with three files:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:963
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:967
 msgid ""
 "Generally you should try to avoid creating files and folders whose name only "
 "varies by case. Not only will it help to avoid confusion, but it will also "
@@ -866,7 +874,7 @@ msgid ""
 "problems."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:965
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:969
 msgid ""
 "You might be tempted to just hit the {kbd}`CapsLock` key and use upper case "
 "for all your file names. But the vast majority of shell commands are lower "
@@ -876,11 +884,11 @@ msgid ""
 "about file name clashes, or which case to use for each letter in the name."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:967
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:971
 msgid "Good naming practice"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:970
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:974
 msgid ""
 "When you consider both case sensitivity and escaping, a good rule of thumb "
 "is to keep your file names all lower case, with only letters, numbers, "
@@ -891,11 +899,11 @@ msgid ""
 "pattern."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:974
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:978
 msgid "Moving and manipulating files"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:976
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:980
 msgid ""
 "Now that we've got a few files, let's look at the sort of day-to-day tasks "
 "you might need to perform on them. In practice you'll still most likely use "
@@ -905,13 +913,13 @@ msgid ""
 "you'll learn a few more things about the command line along the way."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:978
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:982
 msgid ""
 "Let's begin by putting our `combined.txt` file into our `dir1` directory, "
 "using the `mv` (**m**o**v**e) command:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:988
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:992
 msgid ""
 "You can confirm that the job has been done by using `ls` to see that the "
 "file is missing from the working directory, then `cd dir1` to change into "
@@ -925,7 +933,7 @@ msgstr ""
 msgid "combined.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1000
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1004
 msgid ""
 "Now suppose it turns out that file shouldn't be in `dir1` after all. Let's "
 "move it back to the working directory. We could `cd` into `dir1` then use "
@@ -940,7 +948,7 @@ msgid ""
 "*two* parameters being passed to `mv`):"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1010
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1014
 msgid ""
 "The `mv` command also lets us move more than one file at a time. If you pass "
 "more than two arguments, the last one is taken to be the destination "
@@ -961,7 +969,7 @@ msgstr ""
 msgid "combined.txt  dir3  test_1.txt  test_2.txt  test_3.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1039
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1043
 msgid ""
 "With `combined.txt` now moved into `dir2`, what happens if we decide that "
 "it's in the wrong place again? Instead of `dir2` it should have been put in "
@@ -973,7 +981,7 @@ msgstr ""
 msgid "dir3  test_1.txt  test_2.txt  test_3.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1067
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1071
 msgid ""
 "Notice how our `mv` command let us move the file from one directory into "
 "another, even though our working directory is something completely "
@@ -982,7 +990,7 @@ msgid ""
 "folders in totally different locations."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1069
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1073
 msgid ""
 "Since we seem to be using (and moving) that file a lot, perhaps we should "
 "keep a **copy** of it in our working directory. Much as the `mv` command "
@@ -997,7 +1005,7 @@ msgid ""
 "dir1           folder  'folder 3'  'folder 6'"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1099
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1103
 msgid ""
 "Great! Now let's create another copy of the file, in our working directory "
 "but with a different name. We can use the `cp` command again, but instead of "
@@ -1012,7 +1020,7 @@ msgid ""
 "combined.txt          dir4  'folder 2'  'folder 5'"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1120
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1124
 msgid ""
 "That's good, but perhaps the choice of backup name could be better. Why not "
 "**rename** it so that it will always appear next to the original file in a "
@@ -1029,7 +1037,7 @@ msgid ""
 "combined.txt          dir4  'folder 2'  'folder 5'"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1141
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1145
 msgid ""
 "This also works on directories, giving us a way to sort out those difficult "
 "ones with spaces in the name that we created earlier. To avoid re-typing "
@@ -1049,11 +1057,11 @@ msgid ""
 "combined.txt         dir4  folder_2  folder_5"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1198
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1202
 msgid "Deleting files and folders"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1201
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1205
 msgid ""
 "In this next section, we're going to start deleting files and folders. To "
 "make absolutely certain that you don't accidentally delete anything in your "
@@ -1061,7 +1069,7 @@ msgid ""
 "`/tmp/tutorial` directory before proceeding."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1204
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1208
 msgid ""
 "Now we know how to move, copy and rename files and directories. Given that "
 "these are just test files, however, perhaps we don't really need three "
@@ -1069,7 +1077,7 @@ msgid ""
 "`rm` (**r**e**m**ove) command:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1214
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1218
 msgid "Perhaps we should remove some of those excess directories as well:"
 msgstr ""
 
@@ -1083,7 +1091,7 @@ msgid ""
 "rm: cannot remove 'folder_6': Is a directory"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1231
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1235
 msgid ""
 "What happened there? Well, it turns out that `rm` does have one little "
 "safety net. Sure, you can use it to delete every single file in a directory "
@@ -1100,7 +1108,7 @@ msgstr ""
 msgid "rmdir: failed to remove 'folder_6': Directory not empty"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1243
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1247
 msgid ""
 "Well that's a little better, but there's still an error. If you run `ls`, "
 "you'll see that most of the folders have gone, but `folder_6` is still "
@@ -1110,7 +1118,7 @@ msgid ""
 "you didn't mean to."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1245
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1249
 msgid ""
 "In this case, however, we *do* mean to. The addition of options to our `rm` "
 "or `rmdir` commands will let us perform dangerous actions without the aid of "
@@ -1123,7 +1131,7 @@ msgid ""
 "removed."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1247
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1251
 msgid ""
 "A more common approach, when you're really, *really* sure you want to delete "
 "a whole directory and anything within it, is to tell `rm` to work "
@@ -1136,14 +1144,14 @@ msgstr ""
 msgid "another  combined.txt  dir1  dir2  dir4  folder  output.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1266
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1270
 msgid ""
 "Remember: although `rm -r` is quick and convenient, it's also dangerous. "
 "It's safest to explicitly delete files to clear out a directory, then "
 "`cd ..` to the parent before using `rmdir` to remove it."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1270
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1274
 msgid ""
 "Unlike graphical interfaces, `rm` doesn't move files to a folder called "
 "\"**trash**\" or similar. Instead it deletes them totally, utterly and "
@@ -1151,7 +1159,7 @@ msgid ""
 "`rm` to make sure you're only deleting the file(s) you intend to."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1272
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1276
 msgid ""
 "You should take particular care when using wildcards, as it's easy to "
 "accidentally delete more files than you intended. An errant space character "
@@ -1161,7 +1169,7 @@ msgid ""
 "be everything in the directory!"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1274
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1278
 msgid ""
 "If you're at all uncertain use the `-i` (**i**nteractive) option to `rm`, "
 "which will prompt you to confirm the deletion of each file; enter `Y` to "
@@ -1169,11 +1177,11 @@ msgid ""
 "entirely."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1278
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1282
 msgid "A bit of plumbing"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1280
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1284
 msgid ""
 "Today's computers and phones have the sort of graphical and audio "
 "capabilities that our 70s terminal users couldn't even begin to imagine. Yet "
@@ -1186,7 +1194,7 @@ msgid ""
 "capable still."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1282
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1286
 msgid ""
 "Let's start with a simple question. How many lines are there in your "
 "`combined.txt` file? The `wc` (**w**ord **c**ount) command can tell us that, "
@@ -1198,7 +1206,7 @@ msgstr ""
 msgid "7 combined.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1294
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1298
 msgid ""
 "Similarly, if you wanted to know how many files and folders are in your home "
 "directory, and then tidy up after yourself, you could do this:"
@@ -1208,7 +1216,7 @@ msgstr ""
 msgid "9 file_list.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1320
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1324
 msgid ""
 "That method works, but creating a temporary file to hold the output from "
 "`ls` only to delete it two lines later seems a little excessive. Fortunately "
@@ -1226,7 +1234,7 @@ msgstr ""
 msgid "9"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1332
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1336
 msgid ""
 "Notice that there's no temporary file created, and no file name needed. "
 "Pipes operate entirely in memory, and most Unix command line tools will "
@@ -1239,7 +1247,7 @@ msgid ""
 "just means the vertical bar."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1334
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1338
 msgid ""
 "Note that the spaces around the pipe character aren't important, we've used "
 "them for clarity, but the following command works just as well, this time "
@@ -1250,7 +1258,7 @@ msgstr ""
 msgid "268"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1346
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1350
 msgid ""
 "Phew! That's quite a few files. If we wanted to list them all it would "
 "clearly fill up more than a single screen. As we discovered earlier, when a "
@@ -1258,7 +1266,7 @@ msgid ""
 "that advice still applies when using a pipe (remember, press `q` to quit):"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1356
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1360
 msgid ""
 "Going back to our own files, we know how to get the number of lines in "
 "`combined.txt`, but given that it was created by concatenating the same "
@@ -1274,7 +1282,7 @@ msgstr ""
 msgid "7"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1368
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1372
 msgid ""
 "That line probably resulted in a count that's pretty close to the total "
 "number of lines in the file, if not exactly the same. Surely that can't be "
@@ -1283,7 +1291,7 @@ msgid ""
 "it through `less` to make it easier to inspect:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1386
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1390
 msgid ""
 "It appears that very few, if any, of our duplicate lines are being removed. "
 "To understand why, we need to look at the **documentation** for the `uniq` "
@@ -1313,7 +1321,7 @@ msgid ""
 "..."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1412
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1416
 msgid ""
 "Because this type of documentation is accessed via the `man` command, you'll "
 "hear it referred to as a \"man page\", as in \"check the man page for more "
@@ -1323,7 +1331,7 @@ msgid ""
 "the details of the option or argument you're using."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1414
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1418
 msgid ""
 "The `uniq` man page is a typical example in that it starts with a brief one-"
 "line description of the command, moves on to a synopsis of how to use it, "
@@ -1336,7 +1344,7 @@ msgid ""
 "*adjacent* matching lines."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1416
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1420
 msgid ""
 "The question, then, is how to rearrange the lines in our file so that "
 "duplicate entries are on adjacent lines. If we were to **sort** the contents "
@@ -1357,7 +1365,7 @@ msgid ""
 "This is a third test"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1434
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1438
 msgid ""
 "The lines have been reordered, and it's now suitable for piping straight "
 "into `uniq`. We can finally complete our task of counting the unique lines "
@@ -1368,7 +1376,7 @@ msgstr ""
 msgid "4"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1446
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1450
 msgid ""
 "As you can see, the ability to pipe data from one command to another, "
 "building up long chains to manipulate your data, is a powerful tool, as well "
@@ -1379,11 +1387,11 @@ msgid ""
 "their man pages) to get a better understanding of what it's doing."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1448
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1452
 msgid "Many manuals"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1451
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1455
 msgid ""
 "Most Linux command line tools include a man page. Try taking a brief look at "
 "the pages for some of the commands you've already encountered: `man ls`, "
@@ -1391,11 +1399,11 @@ msgid ""
 "itself, which is accessed using `man man`, of course."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1456
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1460
 msgid "The command line and the superuser"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1458
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1462
 msgid ""
 "One good reason for learning some command line basics is that instructions "
 "online will often favor the use of shell commands over a graphical "
@@ -1409,11 +1417,11 @@ msgid ""
 "to run or not."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1460
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1464
 msgid "The old-school approach"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1462
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1466
 msgid ""
 "The superuser is, as the name suggests, a user with super powers. In older "
 "systems, it was a real user, with a real username (almost always **root**) "
@@ -1427,7 +1435,7 @@ msgid ""
 "their bounds."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1464
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1468
 msgid ""
 "Of course a person logged in as *root* is just as capable of making mistakes "
 "as anyone else. The annals of computing history are filled with tales of a "
@@ -1439,21 +1447,21 @@ msgid ""
 "of using *root* as their main, or only, account."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1466
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1470
 msgid "Don't use the root account"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1469
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1473
 msgid ""
 "If anyone asks you to enable the *root* account, or log in as *root*, be "
 "very suspicious of their intentions."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1473
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1477
 msgid "A security improvement"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1475
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1479
 msgid ""
 "In an effort to reduce these problems, many Linux distributions started to "
 "encourage the use of the `su` command. This is variously described as being "
@@ -1469,7 +1477,7 @@ msgid ""
 "user-level account."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1477
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1481
 msgid ""
 "By minimizing the amount of time spent logged in as *root*, the use of `su` "
 "reduces the window of opportunity in which to make a catastrophic mistake. "
@@ -1479,11 +1487,11 @@ msgid ""
 "forward for security."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1479
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1483
 msgid "Don't use `su`"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1482
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1486
 msgid ""
 "If anyone asks you to use `su`, be wary. If you're using Ubuntu, the *root* "
 "account is disabled by default, so `su` with no parameters won't work. But "
@@ -1493,11 +1501,11 @@ msgid ""
 "and could accidentally delete or modify them."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1486
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1490
 msgid "The modern solution"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1488
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1492
 msgid ""
 "When using `su`, your entire terminal session is switched to the other user. "
 "Commands that don't need *root* access, something as mundane as `pwd` or "
@@ -1508,7 +1516,7 @@ msgid ""
 "system if run as *root*."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1490
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1494
 msgid ""
 "Better to disable the *root* account entirely and then, instead of allowing "
 "long-lived terminal sessions with dangerous powers, require the user to "
@@ -1517,7 +1525,7 @@ msgid ""
 "**do** this command\")."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1492
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1496
 msgid ""
 "`sudo` is used to prefix a command that has to be run with superuser "
 "privileges. A configuration file is used to define which users can use "
@@ -1528,7 +1536,7 @@ msgid ""
 "it in."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1494
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1498
 msgid ""
 "On a Ubuntu system, the first user created when the system is installed is "
 "considered to be the superuser. When adding a new user, there is an option "
@@ -1536,11 +1544,11 @@ msgid ""
 "run superuser commands with `sudo`."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1496
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1500
 msgid "Accessing sensitive files"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1498
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1502
 msgid ""
 "Assuming you're on a Linux system that uses `sudo`, and your account is "
 "configured as an administrator, try the following to see what happens when "
@@ -1558,13 +1566,13 @@ msgid ""
 "..."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1520
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1524
 msgid ""
 "Enter your password when prompted. Don't worry if you can't see any "
 "characters: your password is hidden for security purposes."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1522
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1526
 msgid ""
 "You should see the content of the `/etc/shadow` file. Now clear the terminal "
 "by running the `reset` command, and run `sudo cat /etc/shadow` again. This "
@@ -1572,18 +1580,18 @@ msgid ""
 "it's still in the cache."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1525
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1529
 msgid "Be careful with sudo"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1528
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1532
 msgid ""
 "If you are instructed to run a command with `sudo`, make sure you understand "
 "what the command is doing before you continue. Running with `sudo` gives "
 "that command all the same powers as a superuser."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1530
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1534
 msgid ""
 "For example, a software publisher's site might ask you to download a file "
 "and change its permissions, then use `sudo` to run it. Unless you know "
@@ -1591,18 +1599,18 @@ msgid ""
 "malware could potentially be installed onto your system."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1532
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1536
 msgid ""
 "`sudo` may only run one command at a time, but that command could itself run "
 "many others. Treat any new use of `sudo` as being just as dangerous as "
 "logging in as *root*."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1536
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1540
 msgid "Installing software"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1538
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1542
 msgid ""
 "On Ubuntu, you often use `sudo` to install new software onto your system "
 "using the `apt` or `apt-get` commands. If the instructions require you to "
@@ -1613,11 +1621,11 @@ msgid ""
 "software from the standard repositories, which should be safe."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1541
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1545
 msgid "Installing new software"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1544
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1548
 msgid ""
 "There are lots of different ways to install software on Linux systems. "
 "Installing directly from your distro's official software repositories is the "
@@ -1626,7 +1634,7 @@ msgid ""
 "you're getting the files from an official source for the project in question."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1546
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1550
 msgid ""
 "Indications that files are coming from outside the distribution's "
 "repositories include (but are not limited to) the use of any of the "
@@ -1635,7 +1643,7 @@ msgid ""
 "executable."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1548
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1552
 msgid ""
 "Ubuntu also uses \"snaps\", a new package format which offers some security "
 "improvements by more closely confining programs to stop them accessing parts "
@@ -1645,13 +1653,13 @@ msgid ""
 "trying to do."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1552
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1556
 msgid ""
 "Let's install a new command line program from the standard Ubuntu "
 "repositories to illustrate this use of `sudo`:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1562
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1566
 msgid ""
 "Once you've provided your password, the `apt` program will print out quite a "
 "few lines of text to tell you what it's doing. The `tree` program is only "
@@ -1681,32 +1689,32 @@ msgid ""
 "9 directories, 5 files"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1596
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1600
 msgid ""
 "Going back to the command that actually installed the new program (`sudo apt "
 "install tree`), it looks slightly different to those you've see so far. In "
 "practice, it works like this:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1598
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1602
 msgid ""
 "The `sudo` command, when used without any options, will assume that the "
 "first parameter is a command for it to run with superuser privileges. Any "
 "other parameters will be passed directly to the new command."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1600
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1604
 msgid ""
 "`sudo`'s switches all start with one or two hyphens and must immediately "
 "follow the `sudo` command, so there can be no confusion about whether the "
 "second parameter on the line is a command or an option."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1602
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1606
 msgid "The command in this case is `apt`."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1604
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1608
 msgid ""
 "Unlike the other commands we've seen, this isn't working directly with "
 "files. Instead, it expects its first parameter to be an instruction to "
@@ -1714,21 +1722,21 @@ msgid ""
 "instruction."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1606
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1610
 msgid ""
 "In this case, the `install` command tells `apt` that the remainder of the "
 "command line consists of one or more package names to install from the "
 "system's software repositories."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1608
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1612
 msgid ""
 "Usually, this adds new software to the machine, but packages could be any "
 "collection of files that need to be installed to particular locations, such "
 "as fonts or desktop images."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1611
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1615
 msgid ""
 "You can put `sudo` in front of any command to run it as a superuser, but "
 "there's rarely any need to. Even system configuration files can often be "
@@ -1736,11 +1744,11 @@ msgid ""
 "privileges if you need to edit them."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1614
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1618
 msgid "Beware of `sudo su`"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1617
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1621
 msgid ""
 "One trick with `sudo` is to use it to run the `su` command. This will give "
 "you a *root* shell even if the *root* account is disabled. It can be useful "
@@ -1749,13 +1757,13 @@ msgid ""
 "of problems that were described for `su` above."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1619
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1623
 msgid ""
 "If you follow any instructions that tell you to run `sudo su`, be aware that "
 "every command after that will be running as the *root* user."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1623
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1627
 msgid ""
 "In this section you've learnt about the dangers of the *root* account, and "
 "how modern Linux systems like Ubuntu try to reduce the risk of danger by "
@@ -1765,11 +1773,11 @@ msgid ""
 "scrutiny."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1626
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1630
 msgid "Hidden files"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1628
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1632
 msgid ""
 "**Hidden files** (and folders) are commonly used on Linux systems to store "
 "settings and configuration data, and are typically hidden simply so that "
@@ -1782,7 +1790,7 @@ msgstr ""
 msgid "another  dir1  dir2  dir4  folder  output.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1663
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1667
 msgid ""
 "You can still work with the hidden file by making sure you include the dot "
 "when you specify its file name:"
@@ -1794,7 +1802,7 @@ msgid ""
 "..."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1700
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1704
 msgid ""
 "If you run `ls`, you'll see that the `.hidden` directory is, as you might "
 "expect, hidden. You can still list its contents using `ls .hidden`, but as "
@@ -1811,13 +1819,13 @@ msgstr ""
 msgid ".  ..  .combined.txt"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1737
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1741
 msgid ""
 "Notice that the shortcuts we used earlier, `.` and `..`, also appear as "
 "though they're real directories."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1739
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1743
 msgid ""
 "As for our recently installed `tree` command, that works in a similar way "
 "(except without an appearance by `.` and `..`):"
@@ -1853,7 +1861,7 @@ msgid ""
 "10 directories, 5 files"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1780
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1784
 msgid ""
 "Switch back to your home directory (`cd`) and try running `ls` without and "
 "then with the `-a` switch. Pipe the output through `wc -l` to give you a "
@@ -1864,7 +1872,7 @@ msgid ""
 "individual users (courtesy of hidden files in their home directory)."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1782
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1786
 msgid ""
 "You shouldn't usually need to deal with hidden files, but occasionally "
 "instructions might require you to `cd` into `.config`, or edit some  file "
@@ -1872,11 +1880,11 @@ msgid ""
 "happening, even when you can't easily see the file in your graphical tools."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1785
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1789
 msgid "Cleaning up"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1787
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1791
 msgid ""
 "We've reached the end of this tutorial, and you should be back in your home "
 "directory now. Use `pwd` to check, and `cd` to go there if you're not. It's "
@@ -1885,14 +1893,14 @@ msgid ""
 "earlier, then double-check that it's actually gone:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1804
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1808
 msgid ""
 "As a last step, let's close the terminal. You can just close the window, but "
 "it's better practice to log out of the shell. You can either use the `exit` "
 "command, or the {kbd}`Ctrl-D` keyboard shortcut."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1806
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1810
 msgid ""
 "If you plan to use the terminal a lot, memorizing {kbd}`Ctrl-Alt-T` to "
 "launch the terminal and {kbd}`Ctrl-D` to close it will soon make it feel "
@@ -1900,23 +1908,23 @@ msgid ""
 "easily."
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1809
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1813
 msgid "Further reading"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1811
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1815
 msgid ""
 "There are many online tutorials and commercially published books about the "
 "command line, but if you do want to go deeper into the subject, a good "
 "starting point might be the following book:"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1813
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1817
 msgid ""
 "[The Linux Command Line](http://linuxcommand.org/tlcl.php) by William Shotts"
 msgstr ""
 
-#: ../../../tutorial/the-linux-command-line-for-beginners.md:1815
+#: ../../../tutorial/the-linux-command-line-for-beginners.md:1819
 msgid ""
 "This book has been released under a Creative Commons license, and is "
 "available to download free of charge as a PDF file, making it ideal for the "

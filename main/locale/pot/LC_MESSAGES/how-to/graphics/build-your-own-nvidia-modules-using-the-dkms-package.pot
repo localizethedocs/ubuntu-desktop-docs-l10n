@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,15 @@ msgstr ""
 msgid "Build your own NVIDIA modules using the DKMS package"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:15
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:16
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-"
+"drivers/build-your-own-nvidia-modules-using-the-dkms-package)."
+msgstr ""
+
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:19
 msgid ""
 "By using the Dynamic Kernel Module Support ({term}`DKMS`) driver package, "
 "you can build the NVIDIA driver for the exact kernel that you're running. "
@@ -39,7 +47,7 @@ msgid ""
 "packages are missing or lagging in release."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:18
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:22
 msgid ""
 "We don't recommend using the DKMS modules unless you are running a custom "
 "kernel for which the prebuilt drivers are not supported. This is because the "
@@ -47,25 +55,25 @@ msgid ""
 "Secure Boot."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:20
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:24
 msgid ""
 "For most Ubuntu users, we recommend following the more automated {ref}"
 "`install-nvidia-drivers` guide instead."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:24
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:28
 msgid "Types of NVIDIA drivers"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:26
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:30
 msgid "We package two types of NVIDIA drivers:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:28
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:32
 msgid "Unified Driver Architecture (UDA) drivers"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:29
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:33
 msgid ""
 "These are recommended for the generic desktop use and gaming. They also "
 "support computing use cases such as AI and machine learning. You can also "
@@ -73,11 +81,11 @@ msgid ""
 "unix/)."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:31
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:35
 msgid "Enterprise Ready Drivers ({term}`ERD`)"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:32
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:36
 msgid ""
 "These are recommended on servers and for computing tasks. These drivers come "
 "from an NVIDIA release branch that's qualified and supported for longer on "
@@ -87,7 +95,7 @@ msgid ""
 "datacenter/tesla/index.html)."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:34
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:38
 msgid ""
 "Additionally, Ubuntu provides the **NVIDIA Fabric Manager** and the "
 "**NVSwitch Configuration and Query (NSCQ) library**, which you will only "
@@ -95,112 +103,112 @@ msgid ""
 "only available with the ERDs or `-server` driver versions."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:37
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:41
 msgid "Install the kernel modules"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:39
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:43
 msgid ""
 "The general procedure is to install the relevant NVIDIA DKMS package and "
 "`linux-headers` to build the kernel modules, and enroll your own key to sign "
 "the modules."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:41
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:45
 msgid ""
 "Install the `linux-headers` metapackage for your kernel flavor (e.g. "
 "`generic`, `lowlatency`, etc.):"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:51
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:55
 msgid ""
 "Check that the headers for your specific kernel were installed by the "
 "metapackage:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:61
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:65
 msgid ""
 "If the headers for your current running kernel were not installed, install "
 "them by specifying the running kernel version:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:71
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:75
 msgid "Install the NVIDIA DKMS package for your desired driver series:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:81
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:85
 msgid ""
 "This may automatically guide you through creating and enrolling a new key "
 "for Secure Boot."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:83
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:87
 msgid ""
 "Alternatively, you can use `ubuntu-drivers` to automatically select an "
 "appropriate DKMS driver branch:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:94
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:98
 msgid "Install the user-space drivers and the driver libraries"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:96
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:100
 msgid ""
 "After installing the correct kernel modules, install the correct driver "
 "metapackage:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:106
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:110
 msgid ""
 "If your system comes with NVSwitch hardware, install Fabric Manager and the "
 "NVSwitch Configuration and Query library:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:117
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:121
 msgid "Switch between pre-compiled and DKMS modules"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:119
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:123
 msgid ""
 "You can switch from the pre-compiled NVIDIA drivers to the DKMS modules or "
 "the other way around."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:121
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:125
 msgid "Remove all existing NVIDIA packages from your system:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:131
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:135
 msgid ""
 "If you are unsure which `${DRIVER_BRANCH}` to pick for removal, you might "
 "look at the installed nvidia packages and see the different `${DRIVER_BRANCH}"
 "` numbers that are present on your system."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:133
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:137
 msgid ""
 "Since `autoremove` will take care of all indirect dependencies, it is "
 "sufficient to list those that have been directly installed by using `apt-"
 "mark`."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:143
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:147
 msgid ""
 "Remove any additional packages that may have been installed as a dependency "
 "(e.g. the `i386` libraries on `amd64` systems) and which were not caught by "
 "the previous command:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:153
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:157
 msgid "Install new drivers:"
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:155
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:159
 msgid ""
 "To install the pre-compiled drivers, refer to {ref}`install-nvidia-drivers`."
 msgstr ""
 
-#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:156
+#: ../../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package.md:160
 msgid ""
 "To install the DKMS modules, go back to {ref}`build-your-own-nvidia-modules-"
 "using-the-dkms-package`."

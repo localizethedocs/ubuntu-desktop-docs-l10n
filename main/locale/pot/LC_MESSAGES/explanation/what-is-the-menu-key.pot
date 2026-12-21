@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,15 @@ msgstr ""
 msgid "What is the Menu key?"
 msgstr ""
 
-#: ../../../explanation/what-is-the-menu-key.md:13
+#: ../../../explanation/what-is-the-menu-key.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/explanation/graphical-interface/what-"
+"is-the-menu-key)."
+msgstr ""
+
+#: ../../../explanation/what-is-the-menu-key.md:17
 msgid ""
 "The {kbd}`Menu` key, also known as the *Application* key, is a key found on "
 "some Windows-oriented keyboards. This key is usually on the bottom-right of "
@@ -40,7 +48,7 @@ msgid ""
 "cursor hovering above a menu: {kbd}`≣🡴`."
 msgstr ""
 
-#: ../../../explanation/what-is-the-menu-key.md:15
+#: ../../../explanation/what-is-the-menu-key.md:19
 msgid ""
 "The primary function of this key is to launch a context menu with the "
 "keyboard rather than by clicking the right mouse button: this is useful if "
@@ -48,7 +56,7 @@ msgid ""
 "is not present."
 msgstr ""
 
-#: ../../../explanation/what-is-the-menu-key.md:17
+#: ../../../explanation/what-is-the-menu-key.md:21
 msgid ""
 "The {kbd}`Menu` key is sometimes omitted in the interest of space, "
 "particularly on portable and laptop keyboards. In this case, some keyboards "
@@ -56,7 +64,7 @@ msgid ""
 "the Function ({kbd}`Fn`) key."
 msgstr ""
 
-#: ../../../explanation/what-is-the-menu-key.md:19
+#: ../../../explanation/what-is-the-menu-key.md:23
 msgid ""
 "The *context menu* is a menu that pops up when you right-click. The menu "
 "that you see, if any, is dependent on the context and function of the area "

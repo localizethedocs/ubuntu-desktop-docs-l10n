@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,13 +31,21 @@ msgstr ""
 msgid "Snap and deb packages"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:14
+#: ../../../explanation/snap-and-deb-packages.md:15
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/explanation/software/packages/snap-"
+"and-deb-packages)."
+msgstr ""
+
+#: ../../../explanation/snap-and-deb-packages.md:18
 msgid ""
 "When installing apps on Ubuntu, you'll come across two official, recommended "
 "package formats: snap and deb packages."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:16
+#: ../../../explanation/snap-and-deb-packages.md:20
 msgid ""
 "<!--\n"
 "This page reuses some content originally written for the Community Help "
@@ -46,11 +54,11 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:21
+#: ../../../explanation/snap-and-deb-packages.md:25
 msgid "What a package is"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:23
+#: ../../../explanation/snap-and-deb-packages.md:27
 msgid ""
 "Software is a very broad term, and is generally taken to mean a program that "
 "you can run on your computer. However, such programs often need other "
@@ -61,7 +69,7 @@ msgid ""
 "complicated."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:25
+#: ../../../explanation/snap-and-deb-packages.md:29
 msgid ""
 "Ubuntu uses packages to store everything that a particular program needs to "
 "run. A *package*, then, is essentially a collection of files bundled into a "
@@ -71,11 +79,11 @@ msgid ""
 "configure them."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:28
+#: ../../../explanation/snap-and-deb-packages.md:32
 msgid "Source and binary"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:30
+#: ../../../explanation/snap-and-deb-packages.md:34
 msgid ""
 "**Source code** is written by programmers and is essentially a list of "
 "instructions to a computer which humans are able to read and write. "
@@ -86,7 +94,7 @@ msgid ""
 "package* together with other resources."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:32
+#: ../../../explanation/snap-and-deb-packages.md:36
 msgid ""
 "Different computers use different types of binary, so if you make a binary "
 "package for one type (like an Intel PC), it won't work on another (like an "
@@ -95,18 +103,18 @@ msgid ""
 "computer architectures."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:34
+#: ../../../explanation/snap-and-deb-packages.md:38
 msgid ""
 "Ubuntu chooses the correct binary packages for your system automatically, so "
 "you don't have to worry about picking the right ones."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:37
-#: ../../../explanation/snap-and-deb-packages.md:135
+#: ../../../explanation/snap-and-deb-packages.md:41
+#: ../../../explanation/snap-and-deb-packages.md:139
 msgid "Dependencies"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:39
+#: ../../../explanation/snap-and-deb-packages.md:43
 msgid ""
 "Programs often use some of the same files as each other. Rather than putting "
 "these files into each package, a separate package can be installed to "
@@ -118,70 +126,70 @@ msgid ""
 "removed."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:41
+#: ../../../explanation/snap-and-deb-packages.md:45
 msgid "Snap and deb packages have different solutions to package dependencies."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:44
+#: ../../../explanation/snap-and-deb-packages.md:48
 msgid "Snap packages"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:46
+#: ../../../explanation/snap-and-deb-packages.md:50
 msgid ""
 "The App Center on Ubuntu Desktop shows snaps by default, both in the search "
 "and on the category pages. Snap apps are usually *sandboxed*, which means "
 "that you can limit which system resources they can access."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:48
-#: ../../../explanation/snap-and-deb-packages.md:85
-#: ../../../explanation/snap-and-deb-packages.md:119
+#: ../../../explanation/snap-and-deb-packages.md:52
+#: ../../../explanation/snap-and-deb-packages.md:89
+#: ../../../explanation/snap-and-deb-packages.md:123
 msgid "App versions"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:49
+#: ../../../explanation/snap-and-deb-packages.md:53
 msgid ""
 "Snaps are released independently of your Ubuntu version. You always get the "
 "latest version of the app that the authors have published."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:51
-#: ../../../explanation/snap-and-deb-packages.md:88
-#: ../../../explanation/snap-and-deb-packages.md:123
+#: ../../../explanation/snap-and-deb-packages.md:55
+#: ../../../explanation/snap-and-deb-packages.md:92
+#: ../../../explanation/snap-and-deb-packages.md:127
 msgid "Updates"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:52
+#: ../../../explanation/snap-and-deb-packages.md:56
 msgid ""
 "All snaps are updated daily by default. You can update immediately on the "
 "{guilabel}`Manage` page of the App Center."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:54
+#: ../../../explanation/snap-and-deb-packages.md:58
 msgid ""
 "For advanced settings, refer to {external:ref}`how-to-guides-work-with-snaps-"
 "manage-updates`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:56
-#: ../../../explanation/snap-and-deb-packages.md:95
-#: ../../../explanation/snap-and-deb-packages.md:127
+#: ../../../explanation/snap-and-deb-packages.md:60
+#: ../../../explanation/snap-and-deb-packages.md:99
+#: ../../../explanation/snap-and-deb-packages.md:131
 msgid "App permissions"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:57
+#: ../../../explanation/snap-and-deb-packages.md:61
 msgid ""
 "You can manage the permissions for sandboxed apps in {menuselection}"
 "`Settings --> Apps`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:59
+#: ../../../explanation/snap-and-deb-packages.md:63
 msgid ""
 "For more granular control for files, camera and microphone, you can also try "
 "the experimental app permissions in the Security Center."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:61
+#: ../../../explanation/snap-and-deb-packages.md:65
 msgid ""
 "Some snaps, such as developer tools, use {external:ref}`classic confinement "
 "<explanation-security-snap-confinement>` and are not sandboxed. They have "
@@ -189,12 +197,12 @@ msgid ""
 "these apps manually <interfaces-reviewing-classic-confinement-snaps>`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:63
-#: ../../../explanation/snap-and-deb-packages.md:98
+#: ../../../explanation/snap-and-deb-packages.md:67
+#: ../../../explanation/snap-and-deb-packages.md:102
 msgid "Package dependencies"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:64
+#: ../../../explanation/snap-and-deb-packages.md:68
 msgid ""
 "When you install a snap package, it makes sure that a base snap such as "
 "`core26` is installed for certain underlying resources. A base is a special "
@@ -203,47 +211,47 @@ msgid ""
 "shared between many applications that need it."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:66
+#: ../../../explanation/snap-and-deb-packages.md:70
 msgid ""
 "See [Bases](https://documentation.ubuntu.com/snapcraft/stable/reference/"
 "bases/) for more details."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:68
+#: ../../../explanation/snap-and-deb-packages.md:72
 msgid ""
 "Resources that can't be found in the base snap are often included directly "
 "(*bundled*) in the app's snap package. For this reason, snaps often use more "
 "disk space than debs."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:70
-#: ../../../explanation/snap-and-deb-packages.md:103
+#: ../../../explanation/snap-and-deb-packages.md:74
+#: ../../../explanation/snap-and-deb-packages.md:107
 msgid "Package managers"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:71
+#: ../../../explanation/snap-and-deb-packages.md:75
 msgid ""
 "On Ubuntu Desktop, you can manage snaps using the App Center. See {ref}"
 "`install-or-remove-software`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:73
+#: ../../../explanation/snap-and-deb-packages.md:77
 msgid ""
 "On the command line, you can use the `snap` tool. See [the tutorial](https://"
 "snapcraft.io/docs/tutorials/get-started/)."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:75
+#: ../../../explanation/snap-and-deb-packages.md:79
 msgid "Deb packages"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:77
+#: ../../../explanation/snap-and-deb-packages.md:81
 msgid ""
 "When you search for deb packages in the App Center, it lists applications "
 "from the {external:ref}`official Ubuntu repositories <package-archive>`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:79
+#: ../../../explanation/snap-and-deb-packages.md:83
 msgid ""
 "You can also use the App Center to install debs that you've downloaded from "
 "third-party developers. These might add their own repositories and will have "
@@ -251,42 +259,42 @@ msgid ""
 "developer."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:82
+#: ../../../explanation/snap-and-deb-packages.md:86
 msgid ""
 "Using deb apps from third-party developers is discouraged. For details, "
 "refer to {external:ref}`third-party-repository-usage`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:86
+#: ../../../explanation/snap-and-deb-packages.md:90
 msgid ""
 "Most debs are tied to your Ubuntu release. On an LTS version of Ubuntu, "
 "certain deb apps might be outdated."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:89
+#: ../../../explanation/snap-and-deb-packages.md:93
 msgid ""
 "Security updates for deb packages are installed automatically by default. "
 "You can apply other updates with the Software Updater."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:91
+#: ../../../explanation/snap-and-deb-packages.md:95
 msgid ""
 "For extended security updates, you can enable [Ubuntu Pro](https://"
 "ubuntu.com/pro) in the Security Center. Ubuntu Pro is free for personal use "
 "on up to 5 machines."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:93
+#: ../../../explanation/snap-and-deb-packages.md:97
 msgid "For advanced settings, refer to {external:ref}`automatic-updates`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:96
+#: ../../../explanation/snap-and-deb-packages.md:100
 msgid ""
 "You can't change the permissions for apps installed from deb packages: they "
 "always have full access to your resources."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:99
+#: ../../../explanation/snap-and-deb-packages.md:103
 msgid ""
 "When you install a deb package, it often installs many other dependency "
 "packages. Applications packaged as debs tend to be broken up into many small "
@@ -296,104 +304,104 @@ msgid ""
 "Ubuntu."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:101
+#: ../../../explanation/snap-and-deb-packages.md:105
 msgid ""
 "Thanks to these granular dependencies, debs use up less disk space than "
 "snaps."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:104
+#: ../../../explanation/snap-and-deb-packages.md:108
 msgid ""
 "On Ubuntu Desktop, you can manage debs using the App Center. See {ref}"
 "`install-or-remove-software`."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:106
+#: ../../../explanation/snap-and-deb-packages.md:110
 msgid ""
 "On the command line, you can use the `apt` tool. See the "
 "{external+server:ref}`managing-software` tutorial."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:109
+#: ../../../explanation/snap-and-deb-packages.md:113
 msgid "Quick comparison"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:116
+#: ../../../explanation/snap-and-deb-packages.md:120
 msgid "Snaps"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:117
+#: ../../../explanation/snap-and-deb-packages.md:121
 msgid "Debs"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:120
+#: ../../../explanation/snap-and-deb-packages.md:124
 msgid "Usually up-to-date"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:121
+#: ../../../explanation/snap-and-deb-packages.md:125
 msgid "Tied to your Ubuntu release"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:124
+#: ../../../explanation/snap-and-deb-packages.md:128
 msgid "Fully automatic"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:125
+#: ../../../explanation/snap-and-deb-packages.md:129
 msgid "Automatic security updates"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:128
+#: ../../../explanation/snap-and-deb-packages.md:132
 msgid "Configurable, sandboxed"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:129
+#: ../../../explanation/snap-and-deb-packages.md:133
 msgid "Full access to your resources"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:131
+#: ../../../explanation/snap-and-deb-packages.md:135
 msgid "Third-party apps"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:132
+#: ../../../explanation/snap-and-deb-packages.md:136
 msgid "Protection from third parties"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:133
+#: ../../../explanation/snap-and-deb-packages.md:137
 msgid "Discouraged"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:136
+#: ../../../explanation/snap-and-deb-packages.md:140
 msgid "A base snap and bundling"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:137
+#: ../../../explanation/snap-and-deb-packages.md:141
 msgid "Many small packages"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:139
+#: ../../../explanation/snap-and-deb-packages.md:143
 msgid "Disk usage"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:140
+#: ../../../explanation/snap-and-deb-packages.md:144
 msgid "Usually larger"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:141
+#: ../../../explanation/snap-and-deb-packages.md:145
 msgid "Usually smaller"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:145
+#: ../../../explanation/snap-and-deb-packages.md:149
 msgid "Which one to install"
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:147
+#: ../../../explanation/snap-and-deb-packages.md:151
 msgid ""
 "If an app is available both as a snap and a deb, we generally recommend "
 "installing the snap version, especially if the app comes from a third-party "
 "developer."
 msgstr ""
 
-#: ../../../explanation/snap-and-deb-packages.md:149
+#: ../../../explanation/snap-and-deb-packages.md:153
 msgid ""
 "The snap usually provides a more recent version of the app and ensures "
 "stronger security."

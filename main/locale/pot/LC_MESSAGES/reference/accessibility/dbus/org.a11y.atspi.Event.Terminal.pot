@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,19 +21,27 @@ msgstr ""
 msgid "org.a11y.atspi.Event.Terminal"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:5
-msgid "Signals"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Event.Terminal)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:7
-msgid "org.a11y.atspi.Event.Terminal::LineChanged"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:9
+msgid "Signals"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:11
+msgid "org.a11y.atspi.Event.Terminal::LineChanged"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:15
 msgid ""
 "LineChanged (\n"
 "  unnamed_arg0 s,\n"
@@ -44,28 +52,12 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:19
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:41
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:63
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:85
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:107
-msgid "unnamed_arg0"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:21
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:43
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:65
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:87
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:109
-msgid "unnamed_arg1"
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:23
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:45
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:67
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:89
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:111
-msgid "unnamed_arg2"
+msgid "unnamed_arg0"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:25
@@ -73,7 +65,7 @@ msgstr ""
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:69
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:91
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:113
-msgid "unnamed_arg3"
+msgid "unnamed_arg1"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:27
@@ -81,14 +73,30 @@ msgstr ""
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:71
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:93
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:115
-msgid "properties"
+msgid "unnamed_arg2"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:29
-msgid "org.a11y.atspi.Event.Terminal::ColumncountChanged"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:73
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:95
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:117
+msgid "unnamed_arg3"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:53
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:75
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:97
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:119
+msgid "properties"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:33
+msgid "org.a11y.atspi.Event.Terminal::ColumncountChanged"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:37
 msgid ""
 "ColumncountChanged (\n"
 "  unnamed_arg0 s,\n"
@@ -99,11 +107,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:51
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:55
 msgid "org.a11y.atspi.Event.Terminal::LinecountChanged"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:55
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:59
 msgid ""
 "LinecountChanged (\n"
 "  unnamed_arg0 s,\n"
@@ -114,11 +122,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:73
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:77
 msgid "org.a11y.atspi.Event.Terminal::ApplicationChanged"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:77
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:81
 msgid ""
 "ApplicationChanged (\n"
 "  unnamed_arg0 s,\n"
@@ -129,11 +137,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:95
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:99
 msgid "org.a11y.atspi.Event.Terminal::CharwidthChanged"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:99
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal.md:103
 msgid ""
 "CharwidthChanged (\n"
 "  unnamed_arg0 s,\n"

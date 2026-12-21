@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,7 +27,15 @@ msgstr ""
 msgid "Spellcheck preferences"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:9
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:10
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-"
+"preferences/orca-preferences-spellcheck)."
+msgstr ""
+
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:13
 msgid ""
 "Orca tries to provide a consistent user experience when interacting with "
 "application spell checkers. For applications where this enhanced support has "
@@ -36,7 +44,7 @@ msgid ""
 "spell check information"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:12
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:16
 msgid ""
 "If you normally want very little verbosity when using a spell checker, but "
 "occasionally need detailed information about a given error, you can disable "
@@ -45,33 +53,33 @@ msgid ""
 "options were enabled."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:14
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:18
 msgid "Spell error"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:16
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:20
 msgid "If checked, Orca spells out the misspelled word after speaking it."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:18
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:24
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:30
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:22
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:28
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:34
 msgid "**Default value:** Checked"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:20
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:24
 msgid "Spell suggestion"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:22
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:26
 msgid "If checked, Orca spells out the suggested correction after speaking it."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:26
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:30
 msgid "Present context of error"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:28
+#: ../../../reference/accessibility/orca-preferences/orca-preferences-spellcheck.md:32
 msgid ""
 "If checked, Orca speaks the sentence or line from the document in which the "
 "error is found."

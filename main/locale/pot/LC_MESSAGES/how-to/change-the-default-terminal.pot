@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,21 +31,29 @@ msgstr ""
 msgid "Change the default terminal"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:13
+#: ../../../how-to/change-the-default-terminal.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/change-"
+"the-default-terminal)."
+msgstr ""
+
+#: ../../../how-to/change-the-default-terminal.md:17
 msgid ""
 "The default terminal, or terminal emulator, is the application that opens "
 "when you press {kbd}`Ctrl+Alt+T`. If multiple terminal emulators are "
 "installed, you can configure which one is the default."
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:16
+#: ../../../how-to/change-the-default-terminal.md:20
 msgid ""
 "This is the current way to set your default terminal on Ubuntu 25.04 and "
 "later. If you're using an earlier Ubuntu release, such as 24.04 LTS, switch "
 "the version of this guide to 24.04."
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:19
+#: ../../../how-to/change-the-default-terminal.md:23
 msgid ""
 "Your terminal might enable you to set it as default in the terminal "
 "settings. Look for a button similar to {guilabel}`Set as default terminal` "
@@ -53,65 +61,65 @@ msgid ""
 "*Behavior* or *General* section."
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:21
+#: ../../../how-to/change-the-default-terminal.md:25
 msgid ""
 "If your terminal doesn't have such settings, enter its XDG Desktop "
 "identifier in the `~/.config/ubuntu-xdg-terminals.list` file. For example:"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:26
+#: ../../../how-to/change-the-default-terminal.md:30
 msgid "Terminal"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:27
+#: ../../../how-to/change-the-default-terminal.md:31
 msgid "Identifier"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:28
+#: ../../../how-to/change-the-default-terminal.md:32
 msgid "Ptyxis"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:29
+#: ../../../how-to/change-the-default-terminal.md:33
 msgid "`org.gnome.Ptyxis.desktop:new-window`"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:30
+#: ../../../how-to/change-the-default-terminal.md:34
 msgid "GNOME Terminal"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:31
+#: ../../../how-to/change-the-default-terminal.md:35
 msgid "`org.gnome.Terminal.desktop`"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:32
+#: ../../../how-to/change-the-default-terminal.md:36
 msgid "GNOME Console"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:33
+#: ../../../how-to/change-the-default-terminal.md:37
 msgid "`org.gnome.Console.desktop`"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:34
+#: ../../../how-to/change-the-default-terminal.md:38
 msgid "Alacritty"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:35
+#: ../../../how-to/change-the-default-terminal.md:39
 msgid "`Alacritty.desktop`"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:36
+#: ../../../how-to/change-the-default-terminal.md:40
 msgid "Kitty"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:37
+#: ../../../how-to/change-the-default-terminal.md:41
 msgid "`kitty.desktop`"
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:40
+#: ../../../how-to/change-the-default-terminal.md:44
 msgid "If the file lists multiple terminals, the first line takes precedence."
 msgstr ""
 
-#: ../../../how-to/change-the-default-terminal.md:43
+#: ../../../how-to/change-the-default-terminal.md:47
 msgid ""
 "If you're not using the standard Ubuntu GNOME desktop, the name of the "
 "configuration file is different. For details, see the `xdg-terminal-exec` "

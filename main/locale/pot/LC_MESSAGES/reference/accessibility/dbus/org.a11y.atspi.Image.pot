@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,39 +21,47 @@ msgstr ""
 msgid "org.a11y.atspi.Image"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:5
-msgid "Properties"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Image)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:7
-msgid "org.a11y.atspi.Image:ImageDescription"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:9
+msgid "Properties"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:11
+msgid "org.a11y.atspi.Image:ImageDescription"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:15
 msgid "ImageDescription readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:13
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:17
 msgid "org.a11y.atspi.Image:ImageLocale"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:17
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:21
 msgid "ImageLocale readable s\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:19
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:23
 msgid "Methods {#org.a11y.atspi.Image Methods}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:21
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:25
 msgid "org.a11y.atspi.Image.GetImageExtents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:25
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:29
 msgid ""
 "GetImageExtents (\n"
 "  IN coordType u,\n"
@@ -61,20 +69,20 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:30
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:44
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:34
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:48
 msgid "coordType"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:32
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:36
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:34
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:38
 msgid "org.a11y.atspi.Image.GetImagePosition"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:38
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:42
 msgid ""
 "GetImagePosition (\n"
 "  IN coordType u,\n"
@@ -83,19 +91,19 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:46
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:50
 msgid "x"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:48
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:52
 msgid "y"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:50
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:54
 msgid "org.a11y.atspi.Image.GetImageSize"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:54
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:58
 msgid ""
 "GetImageSize (\n"
 "  OUT width i,\n"
@@ -103,10 +111,10 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:59
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:63
 msgid "width"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:61
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Image.md:65
 msgid "height"
 msgstr ""

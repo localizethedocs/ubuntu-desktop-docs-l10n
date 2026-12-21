@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,31 +21,39 @@ msgstr ""
 msgid "org.a11y.atspi.Selection"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:5
-msgid "Properties"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Selection)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:7
-msgid "org.a11y.atspi.Selection:NSelectedChildren"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:9
+msgid "Properties"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:11
-msgid "NSelectedChildren readable i\n"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:13
-msgid "Methods {#org.a11y.atspi.Selection Methods}"
+msgid "org.a11y.atspi.Selection:NSelectedChildren"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:15
-msgid "org.a11y.atspi.Selection.GetSelectedChild"
+msgid "NSelectedChildren readable i\n"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:17
+msgid "Methods {#org.a11y.atspi.Selection Methods}"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:19
+msgid "org.a11y.atspi.Selection.GetSelectedChild"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:23
 msgid ""
 "GetSelectedChild (\n"
 "  IN selectedChildIndex i,\n"
@@ -53,24 +61,24 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:24
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:50
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:28
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:54
 msgid "selectedChildIndex"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:26
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:39
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:52
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:65
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:98
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:30
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:56
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:69
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:102
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:28
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:32
 msgid "org.a11y.atspi.Selection.SelectChild"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:32
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:36
 msgid ""
 "SelectChild (\n"
 "  IN childIndex i,\n"
@@ -78,17 +86,17 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:37
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:63
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:96
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:41
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:67
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:100
 msgid "childIndex"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:41
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:45
 msgid "org.a11y.atspi.Selection.DeselectSelectedChild"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:45
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:49
 msgid ""
 "DeselectSelectedChild (\n"
 "  IN selectedChildIndex i,\n"
@@ -96,11 +104,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:54
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:58
 msgid "org.a11y.atspi.Selection.IsChildSelected"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:58
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:62
 msgid ""
 "IsChildSelected (\n"
 "  IN childIndex i,\n"
@@ -108,38 +116,38 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:67
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:71
 msgid "org.a11y.atspi.Selection.SelectAll"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:71
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:75
 msgid ""
 "SelectAll (\n"
 "  OUT unnamed_arg0 b\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:75
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:85
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:79
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:89
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:77
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:81
 msgid "org.a11y.atspi.Selection.ClearSelection"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:81
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:85
 msgid ""
 "ClearSelection (\n"
 "  OUT unnamed_arg0 b\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:87
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:91
 msgid "org.a11y.atspi.Selection.DeselectChild"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:91
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Selection.md:95
 msgid ""
 "DeselectChild (\n"
 "  IN childIndex i,\n"

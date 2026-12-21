@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,60 +31,68 @@ msgstr ""
 msgid "Install languages"
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:13
+#: ../../../how-to/software/install-languages.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/system-management/system-"
+"utilities/install-languages)."
+msgstr ""
+
+#: ../../../how-to/software/install-languages.md:17
 msgid ""
 "When you install Ubuntu, the language that you select in the installer gets "
 "installed, together with English. You can add further languages."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:15
+#: ../../../how-to/software/install-languages.md:19
 msgid ""
 "In addition to the user interface translations, installing a new language "
 "also enables various language support components such as dictionaries for "
 "spell checking, fonts and input methods."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:18
+#: ../../../how-to/software/install-languages.md:22
 msgid ""
 "Some translations may be incomplete, and certain applications may not "
 "support your language at all."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:21
+#: ../../../how-to/software/install-languages.md:25
 msgid "Open the *Language Support* application."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:23
+#: ../../../how-to/software/install-languages.md:27
 msgid "You can search for it in the Activities overview."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:25
+#: ../../../how-to/software/install-languages.md:29
 msgid ""
 "You can also access the application from {menuselection}`Settings --> System "
 "--> Region & Language --> Manage Installed Languages`."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:27
+#: ../../../how-to/software/install-languages.md:31
 msgid "Click {guilabel}`Install / Remove Languages…`."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:29
+#: ../../../how-to/software/install-languages.md:33
 msgid ""
 "The Installed Languages window lists all the available languages, with the "
 "currently installed languages checked."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:31
+#: ../../../how-to/software/install-languages.md:35
 msgid ""
 "Check the languages that you want to install, and uncheck those currently "
 "installed languages that you want to remove."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:33
+#: ../../../how-to/software/install-languages.md:37
 msgid "Click {guilabel}`Apply`."
 msgstr ""
 
-#: ../../../how-to/software/install-languages.md:35
+#: ../../../how-to/software/install-languages.md:39
 msgid ""
 "Enter your password, or the password for the requested administrator account."
 msgstr ""

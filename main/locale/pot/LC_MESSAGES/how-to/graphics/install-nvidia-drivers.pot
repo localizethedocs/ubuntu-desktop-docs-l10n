@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,31 +31,39 @@ msgstr ""
 msgid "Install NVIDIA drivers"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:15
+#: ../../../how-to/graphics/install-nvidia-drivers.md:16
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-"
+"drivers/install-nvidia-drivers)."
+msgstr ""
+
+#: ../../../how-to/graphics/install-nvidia-drivers.md:19
 msgid ""
 "If you have an NVIDIA GPU, you can install official NVIDIA drivers to "
 "improve desktop and gaming performance or support computing tasks."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:18
+#: ../../../how-to/graphics/install-nvidia-drivers.md:22
 msgid ""
 "NVIDIA drivers installed from sources outside of those listed in this guide "
 "might potentially overwrite those provided by Ubuntu and might break Secure "
 "Boot."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:20
+#: ../../../how-to/graphics/install-nvidia-drivers.md:24
 msgid ""
 "We recommend installing the drivers provided by Ubuntu packages rather than "
 "downloading drivers from NVIDIA. The Ubuntu packages ensure that you install "
 "libraries compatible with your Ubuntu release."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:24
+#: ../../../how-to/graphics/install-nvidia-drivers.md:28
 msgid "Driver management tools"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:26
+#: ../../../how-to/graphics/install-nvidia-drivers.md:30
 msgid ""
 "We recommend using the `ubuntu-drivers` tool or the Additional Drivers app "
 "to manage drivers. They share the same logic. By default, these tools only "
@@ -63,72 +71,72 @@ msgid ""
 "Boot**."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:28
+#: ../../../how-to/graphics/install-nvidia-drivers.md:32
 msgid ""
 "You can also install NVIDIA drivers as deb packages using the APT tool. This "
 "is useful in certain cases:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:30
+#: ../../../how-to/graphics/install-nvidia-drivers.md:34
 msgid ""
 "You're provisioning Ubuntu on multiple machines and you want to ensure the "
 "same driver configuration on all of them."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:31
+#: ../../../how-to/graphics/install-nvidia-drivers.md:35
 msgid "You want to learn how the drivers work on a lower level."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:33
+#: ../../../how-to/graphics/install-nvidia-drivers.md:37
 msgid ""
 "In some scenarios, you have to {ref}`install the DKMS driver package <build-"
 "your-own-nvidia-modules-using-the-dkms-package>`, which builds the NVIDIA "
 "driver for the exact kernel that you're running. For example:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:35
+#: ../../../how-to/graphics/install-nvidia-drivers.md:39
 msgid "You're running a custom kernel."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:36
+#: ../../../how-to/graphics/install-nvidia-drivers.md:40
 msgid "The NVIDIA driver for your kernel version isn't available yet."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:39
+#: ../../../how-to/graphics/install-nvidia-drivers.md:43
 msgid "Driver versions and branches"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:41
+#: ../../../how-to/graphics/install-nvidia-drivers.md:45
 msgid ""
 "NVIDIA drivers come with several different support life cycles, also known "
 "as branches."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:43
+#: ../../../how-to/graphics/install-nvidia-drivers.md:47
 msgid ""
 "Generally, we recommend that you install the **Production Branch** (PB) "
 "drivers. These drivers are supported for one year and provide a good balance "
 "of performance, latest features and stability."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:44
+#: ../../../how-to/graphics/install-nvidia-drivers.md:48
 msgid ""
 "If you need the latest driver, such as to support a newly released game or "
 "the latest CUDA APIs, you can opt for the **New Feature Branch** (NFB) "
 "drivers."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:45
+#: ../../../how-to/graphics/install-nvidia-drivers.md:49
 msgid ""
 "In a regulated enterprise environment, you might prefer the **Long Term "
 "Support Branch** (LTSB) drivers, which are supported for three years."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:47
+#: ../../../how-to/graphics/install-nvidia-drivers.md:51
 msgid "Check your driver version"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:49
+#: ../../../how-to/graphics/install-nvidia-drivers.md:53
 msgid "To check the version of your currently running driver:"
 msgstr ""
 
@@ -136,23 +144,23 @@ msgstr ""
 msgid "Graphical interface"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:55
-#: ../../../how-to/graphics/install-nvidia-drivers.md:144
+#: ../../../how-to/graphics/install-nvidia-drivers.md:59
+#: ../../../how-to/graphics/install-nvidia-drivers.md:148
 msgid "Open the Additional Drivers app."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:57
-#: ../../../how-to/graphics/install-nvidia-drivers.md:146
+#: ../../../how-to/graphics/install-nvidia-drivers.md:61
+#: ../../../how-to/graphics/install-nvidia-drivers.md:150
 msgid ""
 "If you can't find the app on your system, you can install it from the "
 "`software-properties-gtk` package."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:59
+#: ../../../how-to/graphics/install-nvidia-drivers.md:63
 msgid "See which driver is selected under \"NVIDIA Corporation\"."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:61
+#: ../../../how-to/graphics/install-nvidia-drivers.md:65
 msgid ""
 "[*Nouveau*](https://nouveau.freedesktop.org/) is usually pre-selected as the "
 "default, open-source driver."
@@ -162,23 +170,23 @@ msgstr ""
 msgid "Command line"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:75
+#: ../../../how-to/graphics/install-nvidia-drivers.md:79
 msgid ""
 "If you currently have a version of the NVIDIA drivers installed that "
 "conflicts with those being installed, `ubuntu-drivers` will uninstall your "
 "original drivers before installing the new drivers."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:77
+#: ../../../how-to/graphics/install-nvidia-drivers.md:81
 msgid "Check a driver's support branch"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:79
+#: ../../../how-to/graphics/install-nvidia-drivers.md:83
 msgid ""
 "You can use the following command to check which branch a driver belongs to:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:90
+#: ../../../how-to/graphics/install-nvidia-drivers.md:94
 msgid "The output shows the acronym of the branch. For example:"
 msgstr ""
 
@@ -186,44 +194,44 @@ msgstr ""
 msgid "Support: PB"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:103
+#: ../../../how-to/graphics/install-nvidia-drivers.md:107
 msgid "Transitional packages to new driver branches"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:105
+#: ../../../how-to/graphics/install-nvidia-drivers.md:109
 msgid ""
 "When NVIDIA stops support on a driver branch, Ubuntu will transition you to "
 "the next supported driver branch automatically if you try to install that "
 "driver branch."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:107
+#: ../../../how-to/graphics/install-nvidia-drivers.md:111
 msgid ""
 "See NVIDIA's [current support matrix](https://docs.nvidia.com/datacenter/"
 "tesla/drivers/index.html) in their documentation."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:110
+#: ../../../how-to/graphics/install-nvidia-drivers.md:114
 msgid "Update your system and kernel"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:112
+#: ../../../how-to/graphics/install-nvidia-drivers.md:116
 msgid "Apply all updates."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:118
+#: ../../../how-to/graphics/install-nvidia-drivers.md:122
 msgid "Open the Software Updater app and install all available updates."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:133
+#: ../../../how-to/graphics/install-nvidia-drivers.md:137
 msgid "After the update is complete, reboot your system."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:136
+#: ../../../how-to/graphics/install-nvidia-drivers.md:140
 msgid "Install the drivers for desktop and gaming use"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:138
+#: ../../../how-to/graphics/install-nvidia-drivers.md:142
 msgid ""
 "For the generic desktop use and gaming, we package the **Unified Driver "
 "Architecture (UDA)** drivers. These drivers also support computing use cases "
@@ -231,35 +239,35 @@ msgid ""
 "website](https://www.nvidia.com/en-us/drivers/unix/)."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:148
+#: ../../../how-to/graphics/install-nvidia-drivers.md:152
 msgid "Under \"NVIDIA Corporation\", choose your preferred driver version."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:150
+#: ../../../how-to/graphics/install-nvidia-drivers.md:154
 msgid ""
 "We recommend the most recent NVIDIA driver with the \"proprietary, tested\" "
 "label. Avoid the \"Server\" drivers."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:152
+#: ../../../how-to/graphics/install-nvidia-drivers.md:156
 msgid ""
 "For example, you might select {guilabel}`Using NVIDIA driver (open kernel) "
 "metapackage from nvidia-driver-525 (proprietary, tested)`."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:155
+#: ../../../how-to/graphics/install-nvidia-drivers.md:159
 msgid ""
 "The \"open kernel\" driver is a new, open-source implementation of the "
 "NVIDIA kernel driver for recent GPUs. It depends on proprietary GPU firmware "
 "and proprietary user-space libraries."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:158
+#: ../../../how-to/graphics/install-nvidia-drivers.md:162
 msgid "Click {guilabel}`Apply changes` and enter your password."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:160
-#: ../../../how-to/graphics/install-nvidia-drivers.md:255
+#: ../../../how-to/graphics/install-nvidia-drivers.md:164
+#: ../../../how-to/graphics/install-nvidia-drivers.md:259
 msgid ""
 "When the installation is complete, restart your system for the changes to "
 "take effect."
@@ -269,28 +277,28 @@ msgstr ""
 msgid "Using `ubuntu-drivers`"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:165
+#: ../../../how-to/graphics/install-nvidia-drivers.md:169
 msgid "Check the available drivers for your hardware:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:175
+#: ../../../how-to/graphics/install-nvidia-drivers.md:179
 msgid "Install the drivers."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:177
+#: ../../../how-to/graphics/install-nvidia-drivers.md:181
 msgid ""
 "You can rely on automatic detection, which will install the driver that is "
 "considered the best match for your hardware:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:187
+#: ../../../how-to/graphics/install-nvidia-drivers.md:191
 msgid ""
 "Alternatively, you can specify which driver you want. You have to type the "
 "driver version (such as `535`) that you saw when you used the `ubuntu-"
 "drivers list` command."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:189
+#: ../../../how-to/graphics/install-nvidia-drivers.md:193
 msgid "Let's assume we want to install the `535` driver:"
 msgstr ""
 
@@ -298,36 +306,36 @@ msgstr ""
 msgid "Selecting packages manually"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:202
+#: ../../../how-to/graphics/install-nvidia-drivers.md:206
 msgid ""
 "Install the metapackage for your kernel flavor (e.g. `generic`, "
 "`lowlatency`, etc.), which is specific to the driver branch (e.g. `535`) "
 "that you want to install:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:212
+#: ../../../how-to/graphics/install-nvidia-drivers.md:216
 msgid "For example, install `linux-modules-nvidia-535-generic`."
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:214
+#: ../../../how-to/graphics/install-nvidia-drivers.md:218
 msgid ""
 "Check that the modules for your specific kernel/{term}`ABI` were installed "
 "by the metapackage:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:224
-#: ../../../how-to/graphics/install-nvidia-drivers.md:244
+#: ../../../how-to/graphics/install-nvidia-drivers.md:228
+#: ../../../how-to/graphics/install-nvidia-drivers.md:248
 msgid "For example:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:234
+#: ../../../how-to/graphics/install-nvidia-drivers.md:238
 msgid ""
 "If the modules were not installed for your current running kernel, upgrade "
 "to the latest kernel or install them by specifying the running kernel "
 "version:"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:257
+#: ../../../how-to/graphics/install-nvidia-drivers.md:261
 msgid ""
 "<!--\n"
 "This section is disabled for the Ubuntu Desktop guide.\n"
@@ -493,14 +501,14 @@ msgid ""
 "-->\n"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:394
+#: ../../../how-to/graphics/install-nvidia-drivers.md:398
 msgid "Troubleshooting"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:396
+#: ../../../how-to/graphics/install-nvidia-drivers.md:400
 msgid "{ref}`build-your-own-nvidia-modules-using-the-dkms-package`"
 msgstr ""
 
-#: ../../../how-to/graphics/install-nvidia-drivers.md:397
+#: ../../../how-to/graphics/install-nvidia-drivers.md:401
 msgid "{ref}`troubleshoot-your-nvidia-gpu-and-drivers`"
 msgstr ""

@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-27 17:17:19 +0100",
-      "hash" : "6bfe29babc0d7d5c280ad2d8e68cc11050e00e99",
-      "title" : "Merge pull request #225 from ubuntu/remove-rst2html"
+      "date" : "2026-12-15 11:59:07 +0100",
+      "hash" : "2e6590415138a02a39c28bccac188b5761cc6309",
+      "title" : "Merge pull request #231 from s-makin/deprecation-notice"
     }
   },
   "type" : "branch",

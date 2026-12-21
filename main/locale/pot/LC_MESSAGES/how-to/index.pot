@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,155 +21,162 @@ msgstr ""
 msgid "How-to guides"
 msgstr ""
 
-#: ../../../how-to/index.md:4
+#: ../../../how-to/index.md:5
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/)."
+msgstr ""
+
+#: ../../../how-to/index.md:8
 msgid ""
 "These guides accompany you through the complete Ubuntu Desktop operations "
 "lifecycle."
 msgstr ""
 
-#: ../../../how-to/index.md:6
+#: ../../../how-to/index.md:10
 msgid "Installation"
 msgstr ""
 
-#: ../../../how-to/index.md:8
+#: ../../../how-to/index.md:12
 msgid ""
 "The Ubuntu installation presents many choices, such as disk layout and "
 "encryption. When dual-booting with Windows, special configuration is needed."
 msgstr ""
 
-#: ../../../how-to/index.md:10
+#: ../../../how-to/index.md:14
 msgid ""
 "For the basic installation tutorial, refer to {ref}`install-ubuntu-desktop`."
 msgstr ""
 
-#: ../../../how-to/index.md:21
+#: ../../../how-to/index.md:25
 msgid "Accessibility"
 msgstr ""
 
-#: ../../../how-to/index.md:23
+#: ../../../how-to/index.md:27
 msgid ""
 "You can enable several accessibility features to help with different types "
 "of impairment."
 msgstr ""
 
-#: ../../../how-to/index.md:32
+#: ../../../how-to/index.md:36
 msgid "{ref}`find-the-accessibility-menu`"
 msgstr ""
 
-#: ../../../how-to/index.md:33
+#: ../../../how-to/index.md:37
 msgid "{ref}`accessibility-visual`"
 msgstr ""
 
-#: ../../../how-to/index.md:34
+#: ../../../how-to/index.md:38
 msgid "{ref}`accessibility-hearing`"
 msgstr ""
 
-#: ../../../how-to/index.md:35
+#: ../../../how-to/index.md:39
 msgid "{ref}`accessibility-mobility`"
 msgstr ""
 
-#: ../../../how-to/index.md:37
+#: ../../../how-to/index.md:41
 msgid "Software"
 msgstr ""
 
-#: ../../../how-to/index.md:39
+#: ../../../how-to/index.md:43
 msgid ""
 "You can install applications and other software that comes from Ubuntu or "
 "third-party sources. You can also update or uninstall software."
 msgstr ""
 
-#: ../../../how-to/index.md:48
+#: ../../../how-to/index.md:52
 msgid "{ref}`install-an-application`"
 msgstr ""
 
-#: ../../../how-to/index.md:49
+#: ../../../how-to/index.md:53
 msgid "{ref}`remove-an-application`"
 msgstr ""
 
-#: ../../../how-to/index.md:50
+#: ../../../how-to/index.md:54
 msgid "{ref}`install-languages`"
 msgstr ""
 
-#: ../../../how-to/index.md:51
+#: ../../../how-to/index.md:55
 msgid "{ref}`add-a-software-repository`"
 msgstr ""
 
-#: ../../../how-to/index.md:53
+#: ../../../how-to/index.md:57
 msgid "Graphics"
 msgstr ""
 
-#: ../../../how-to/index.md:55
+#: ../../../how-to/index.md:59
 msgid ""
 "You can configure your graphics card (GPU), install drivers and monitor your "
 "GPU's performance. You can also capture your screen."
 msgstr ""
 
-#: ../../../how-to/index.md:65
+#: ../../../how-to/index.md:69
 msgid "{ref}`install-nvidia-drivers`"
 msgstr ""
 
-#: ../../../how-to/index.md:66
+#: ../../../how-to/index.md:70
 msgid "{ref}`build-your-own-nvidia-modules-using-the-dkms-package`"
 msgstr ""
 
-#: ../../../how-to/index.md:67
+#: ../../../how-to/index.md:71
 msgid "{ref}`troubleshoot-your-nvidia-gpu-and-drivers`"
 msgstr ""
 
-#: ../../../how-to/index.md:68
+#: ../../../how-to/index.md:72
 msgid "{ref}`record-the-screen`"
 msgstr ""
 
-#: ../../../how-to/index.md:70
+#: ../../../how-to/index.md:74
 msgid "Security"
 msgstr ""
 
-#: ../../../how-to/index.md:72
+#: ../../../how-to/index.md:76
 msgid ""
 "You can configure user authentication, disk encryption and other security "
 "aspects of your system."
 msgstr ""
 
-#: ../../../how-to/index.md:83
+#: ../../../how-to/index.md:87
 msgid "Screen sharing"
 msgstr ""
 
-#: ../../../how-to/index.md:85
+#: ../../../how-to/index.md:89
 msgid ""
 "You can share your screen or connect to a screen shared from a different "
 "system."
 msgstr ""
 
-#: ../../../how-to/index.md:94
+#: ../../../how-to/index.md:98
 msgid "Customization"
 msgstr ""
 
-#: ../../../how-to/index.md:96
+#: ../../../how-to/index.md:100
 msgid "You can customize your user interface."
 msgstr ""
 
-#: ../../../how-to/index.md:105
+#: ../../../how-to/index.md:109
 msgid "Updates and support"
 msgstr ""
 
-#: ../../../how-to/index.md:107
+#: ../../../how-to/index.md:111
 msgid ""
 "You can update your system, upgrade it to a new release, or change its "
 "upgrade path."
 msgstr ""
 
-#: ../../../how-to/index.md:116
+#: ../../../how-to/index.md:120
 msgid "Troubleshooting"
 msgstr ""
 
-#: ../../../how-to/index.md:118
+#: ../../../how-to/index.md:122
 msgid "You can troubleshoot and fix common problems with Ubuntu Desktop."
 msgstr ""
 
-#: ../../../how-to/index.md:127
+#: ../../../how-to/index.md:131
 msgid "{ref}`troubleshoot-bluetooth`"
 msgstr ""
 
-#: ../../../how-to/index.md:128
+#: ../../../how-to/index.md:132
 msgid "{ref}`improve-screen-reader-usability`"
 msgstr ""

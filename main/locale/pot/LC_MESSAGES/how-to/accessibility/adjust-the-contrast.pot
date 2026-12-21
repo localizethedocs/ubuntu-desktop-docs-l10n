@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,30 +31,38 @@ msgstr ""
 msgid "Adjust the contrast"
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-contrast.md:13
+#: ../../../how-to/accessibility/adjust-the-contrast.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/visual-"
+"impairments/adjust-the-contrast)."
+msgstr ""
+
+#: ../../../how-to/accessibility/adjust-the-contrast.md:17
 msgid ""
 "You can adjust the contrast of windows and buttons so that they’re easier to "
 "see. This is not the same as changing the brightness of the whole screen; "
 "only parts of the user interface will change."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-contrast.md:15
+#: ../../../how-to/accessibility/adjust-the-contrast.md:19
 msgid "Open the Activities overview and start typing **accessibility**."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-contrast.md:16
+#: ../../../how-to/accessibility/adjust-the-contrast.md:20
 msgid "Click {guilabel}`Accessibility` to open the panel."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-contrast.md:17
+#: ../../../how-to/accessibility/adjust-the-contrast.md:21
 msgid "Open the {guilabel}`Seeing` section."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-contrast.md:18
+#: ../../../how-to/accessibility/adjust-the-contrast.md:22
 msgid "Enable the {guilabel}`High Contrast` option."
 msgstr ""
 
-#: ../../../how-to/accessibility/adjust-the-contrast.md:21
+#: ../../../how-to/accessibility/adjust-the-contrast.md:25
 msgid ""
 "You can turn high contrast on and off by clicking the {ref}`accessibility "
 "icon <find-the-accessibility-menu>` on the top bar and selecting {guilabel}"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,39 +31,47 @@ msgstr ""
 msgid "Find the accessibility menu"
 msgstr ""
 
-#: ../../../how-to/accessibility/find-the-accessibility-menu.md:13
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/accessibility/find-the-"
+"accessibility-menu)."
+msgstr ""
+
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:17
 msgid ""
 "The *accessibility menu* is where you can turn on some of the accessibility "
 "settings. You can find this menu by clicking the icon which looks like a "
 "person on the top bar."
 msgstr ""
 
-#: ../../../how-to/accessibility/find-the-accessibility-menu.md:15
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:19
 msgid ""
 "<!--\n"
 "![The accessibility menu can be found on the top bar.](person.png)\n"
 "-->\n"
 msgstr ""
 
-#: ../../../how-to/accessibility/find-the-accessibility-menu.md:19
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:23
 msgid ""
 "If you do not see the accessibility menu, you can enable it from the "
 "Accessibility settings panel:"
 msgstr ""
 
-#: ../../../how-to/accessibility/find-the-accessibility-menu.md:21
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:25
 msgid "Open the Activities overview and start typing **accessibility**."
 msgstr ""
 
-#: ../../../how-to/accessibility/find-the-accessibility-menu.md:22
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:26
 msgid "Click {guilabel}`Accessibility` to open the panel."
 msgstr ""
 
-#: ../../../how-to/accessibility/find-the-accessibility-menu.md:23
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:27
 msgid "Enable the {guilabel}`Accessibility Menu` option."
 msgstr ""
 
-#: ../../../how-to/accessibility/find-the-accessibility-menu.md:25
+#: ../../../how-to/accessibility/find-the-accessibility-menu.md:29
 msgid ""
 "To access this menu using the keyboard rather than the mouse, press {kbd}"
 "`Ctrl+Alt+Tab` to move the keyboard focus to the top bar. The Activities "

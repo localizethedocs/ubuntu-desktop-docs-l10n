@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,71 +21,79 @@ msgstr ""
 msgid "org.a11y.atspi.Table"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:3
-msgid "Description"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:5
-msgid "Properties"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Table)."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:7
-msgid "org.a11y.atspi.Table:NRows"
+msgid "Description"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:9
+msgid "Properties"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:11
+msgid "org.a11y.atspi.Table:NRows"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:15
 msgid "NRows readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:13
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:17
 msgid "org.a11y.atspi.Table:NColumns"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:17
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:21
 msgid "NColumns readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:19
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:23
 msgid "org.a11y.atspi.Table:Caption"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:23
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:27
 msgid "Caption readable (so)\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:25
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:29
 msgid "org.a11y.atspi.Table:Summary"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:29
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:33
 msgid "Summary readable (so)\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:31
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:35
 msgid "org.a11y.atspi.Table:NSelectedRows"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:35
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:39
 msgid "NSelectedRows readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:37
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:41
 msgid "org.a11y.atspi.Table:NSelectedColumns"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:41
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:45
 msgid "NSelectedColumns readable i\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:43
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:47
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:45
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:49
 msgid "org.a11y.atspi.Table.GetAccessibleAt"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:49
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:53
 msgid ""
 "GetAccessibleAt (\n"
 "  IN row i,\n"
@@ -94,46 +102,46 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:55
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:71
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:112
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:139
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:153
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:166
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:204
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:227
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:240
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:262
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:293
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:59
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:75
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:116
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:143
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:157
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:170
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:208
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:231
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:244
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:266
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:297
 msgid "row"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:57
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:73
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:125
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:141
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:155
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:177
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:215
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:229
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:251
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:273
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:61
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:77
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:129
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:145
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:159
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:181
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:219
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:233
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:255
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:277
 msgid "column"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:59
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:75
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:143
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:157
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:231
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:63
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:79
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:147
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:161
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:235
 msgid "unnamed_arg2"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:61
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:65
 msgid "org.a11y.atspi.Table.GetIndexAt"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:65
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:69
 msgid ""
 "GetIndexAt (\n"
 "  IN row i,\n"
@@ -142,11 +150,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:77
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:81
 msgid "org.a11y.atspi.Table.GetRowAtIndex"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:81
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:85
 msgid ""
 "GetRowAtIndex (\n"
 "  IN index i,\n"
@@ -154,33 +162,33 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:86
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:99
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:289
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:90
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:103
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:293
 msgid "index"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:88
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:101
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:114
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:127
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:168
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:179
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:206
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:217
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:242
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:253
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:264
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:275
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:291
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:92
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:105
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:118
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:131
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:172
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:183
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:210
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:221
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:246
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:257
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:268
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:279
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:295
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:90
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:94
 msgid "org.a11y.atspi.Table.GetColumnAtIndex"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:94
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:98
 msgid ""
 "GetColumnAtIndex (\n"
 "  IN index i,\n"
@@ -188,11 +196,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:103
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:107
 msgid "org.a11y.atspi.Table.GetRowDescription"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:107
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:111
 msgid ""
 "GetRowDescription (\n"
 "  IN row i,\n"
@@ -200,11 +208,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:116
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:120
 msgid "org.a11y.atspi.Table.GetColumnDescription"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:120
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:124
 msgid ""
 "GetColumnDescription (\n"
 "  IN column i,\n"
@@ -212,11 +220,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:129
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:133
 msgid "org.a11y.atspi.Table.GetRowExtentAt"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:133
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:137
 msgid ""
 "GetRowExtentAt (\n"
 "  IN row i,\n"
@@ -225,13 +233,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:145
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:149
 msgid ""
 "org.a11y.atspi.Table.GetColumnExtentAt "
 "{#org.a11y.atspi.Table.GetColumnExtentAt}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:147
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:151
 msgid ""
 "GetColumnExtentAt (\n"
 "  IN row i,\n"
@@ -240,11 +248,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:159
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:163
 msgid "org.a11y.atspi.Table.GetRowHeader {#org.a11y.atspi.Table.GetRowHeader}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:161
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:165
 msgid ""
 "GetRowHeader (\n"
 "  IN row i,\n"
@@ -252,12 +260,12 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:170
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:174
 msgid ""
 "org.a11y.atspi.Table.GetColumnHeader {#org.a11y.atspi.Table.GetColumnHeader}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:172
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:176
 msgid ""
 "GetColumnHeader (\n"
 "  IN column i,\n"
@@ -265,42 +273,42 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:181
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:185
 msgid ""
 "org.a11y.atspi.Table.GetSelectedRows {#org.a11y.atspi.Table.GetSelectedRows}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:183
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:187
 msgid ""
 "GetSelectedRows (\n"
 "  OUT unnamed_arg0 ai\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:187
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:195
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:191
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:199
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:189
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:193
 msgid ""
 "org.a11y.atspi.Table.GetSelectedColumns "
 "{#org.a11y.atspi.Table.GetSelectedColumns}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:191
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:195
 msgid ""
 "GetSelectedColumns (\n"
 "  OUT unnamed_arg0 ai\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:197
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:201
 msgid ""
 "org.a11y.atspi.Table.IsRowSelected {#org.a11y.atspi.Table.IsRowSelected}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:199
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:203
 msgid ""
 "IsRowSelected (\n"
 "  IN row i,\n"
@@ -308,13 +316,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:208
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:212
 msgid ""
 "org.a11y.atspi.Table.IsColumnSelected "
 "{#org.a11y.atspi.Table.IsColumnSelected}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:210
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:214
 msgid ""
 "IsColumnSelected (\n"
 "  IN column i,\n"
@@ -322,11 +330,11 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:219
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:223
 msgid "org.a11y.atspi.Table.IsSelected {#org.a11y.atspi.Table.IsSelected}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:221
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:225
 msgid ""
 "IsSelected (\n"
 "  IN row i,\n"
@@ -335,12 +343,12 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:233
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:237
 msgid ""
 "org.a11y.atspi.Table.AddRowSelection {#org.a11y.atspi.Table.AddRowSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:235
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:239
 msgid ""
 "AddRowSelection (\n"
 "  IN row i,\n"
@@ -348,13 +356,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:244
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:248
 msgid ""
 "org.a11y.atspi.Table.AddColumnSelection "
 "{#org.a11y.atspi.Table.AddColumnSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:246
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:250
 msgid ""
 "AddColumnSelection (\n"
 "  IN column i,\n"
@@ -362,13 +370,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:255
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:259
 msgid ""
 "org.a11y.atspi.Table.RemoveRowSelection "
 "{#org.a11y.atspi.Table.RemoveRowSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:257
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:261
 msgid ""
 "RemoveRowSelection (\n"
 "  IN row i,\n"
@@ -376,13 +384,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:266
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:270
 msgid ""
 "org.a11y.atspi.Table.RemoveColumnSelection "
 "{#org.a11y.atspi.Table.RemoveColumnSelection}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:268
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:272
 msgid ""
 "RemoveColumnSelection (\n"
 "  IN column i,\n"
@@ -390,13 +398,13 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:277
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:281
 msgid ""
 "org.a11y.atspi.Table.GetRowColumnExtentsAtIndex "
 "{#org.a11y.atspi.Table.GetRowColumnExtentsAtIndex}"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:279
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:283
 msgid ""
 "GetRowColumnExtentsAtIndex (\n"
 "  IN index i,\n"
@@ -409,18 +417,18 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:295
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:299
 msgid "col"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:297
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:301
 msgid "row_extents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:299
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:303
 msgid "col_extents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:301
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Table.md:305
 msgid "is_selected"
 msgstr ""

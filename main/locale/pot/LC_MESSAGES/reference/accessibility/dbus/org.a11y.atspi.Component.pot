@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,25 +21,33 @@ msgstr ""
 msgid "org.a11y.atspi.Component"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:3
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:4
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/at-spi-"
+"dbus-xml-interfaces/org.a11y.atspi.Component)."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:7
 msgid "Description"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:5
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:9
 msgid ""
 "Interface that provides spatial and graphical information about the GUI "
 "component."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:7
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:11
 msgid "Methods"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:9
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:13
 msgid "org.a11y.atspi.Component.Contains"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:13
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:17
 msgid ""
 "Contains (\n"
 "  IN x i,\n"
@@ -49,97 +57,97 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:22
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:26
 msgid "Component\\'s top level window; see the description."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:24
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:28
 msgid "Queries whether a point (x, y) is inside the component."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:26
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:66
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:106
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:136
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:289
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:334
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:443
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:30
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:70
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:110
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:140
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:293
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:338
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:447
 msgid "The `coord_type` values are as follows, and correspond to AtkCoordType:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:30
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:68
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:108
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:138
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:291
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:336
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:445
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:34
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:72
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:112
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:142
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:295
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:340
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:449
 msgid ""
 "0 - Coordinates are relative to the screen. 1 - Coordinates are relative to "
 "the component\\'s toplevel window. 2 - Coordinates are relative to the "
 "component\\'s immediate parent."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:34
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:76
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:148
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:297
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:342
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:455
-msgid "x"
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:36
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:78
-msgid "X coordinate of point."
-msgstr ""
-
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:38
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:80
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:150
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:152
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:301
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:346
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:457
-msgid "y"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:459
+msgid "x"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:40
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:82
-msgid "Y coordinate of point."
+msgid "X coordinate of point."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:42
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:84
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:115
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:144
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:313
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:154
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:305
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:350
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:451
-msgid "coord_type"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:461
+msgid "y"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:44
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:86
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:117
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:146
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:315
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:352
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:453
-msgid "Whether the coordinates are relative to the screen or to the"
+msgid "Y coordinate of point."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:46
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:88
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:119
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:148
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:317
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:354
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:459
-msgid "unnamed_arg3"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:455
+msgid "coord_type"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:48
-msgid "org.a11y.atspi.Component.GetAccessibleAtPoint"
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:90
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:121
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:150
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:319
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:356
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:457
+msgid "Whether the coordinates are relative to the screen or to the"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:50
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:92
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:358
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:463
+msgid "unnamed_arg3"
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:52
+msgid "org.a11y.atspi.Component.GetAccessibleAtPoint"
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:56
 msgid ""
 "GetAccessibleAtPoint (\n"
 "  IN x i,\n"
@@ -149,32 +157,32 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:61
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:102
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:132
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:285
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:330
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:65
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:106
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:136
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:289
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:334
 msgid "component\\'s top level window; see the description."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:63
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:67
 msgid ""
 "Gets a reference to the accessible object that contains an (x, y) pair of "
 "coordinates."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:72
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:76
 msgid ""
 "Returns: A D-Bus name and object reference (so) for the sought object, or a "
 "null object reference \\\"/org/a11y/atspi/null\\\" if there is no object at "
 "the specified coordinates."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:90
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:94
 msgid "org.a11y.atspi.Component.GetExtents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:95
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:99
 msgid ""
 "GetExtents (\n"
 "  IN coord_type u,\n"
@@ -182,26 +190,26 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:104
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:108
 msgid "Queries the pixel extents of a component."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:112
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:116
 msgid ""
 "Returns: a tuple (x, y, width, height) corresponding to the rectangle for "
 "the component\\'s extents."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:119
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:423
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:123
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:427
 msgid "unnamed_arg1"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:121
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:125
 msgid "org.a11y.atspi.Component.GetPosition"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:126
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:130
 msgid ""
 "GetPosition (\n"
 "  IN coord_type u,\n"
@@ -210,19 +218,19 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:134
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:138
 msgid "Queries the upper-left position of a component."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:142
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:146
 msgid "Returns: (x, y) coordinates of the component\\'s upper-left corner."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:152
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:156
 msgid "org.a11y.atspi.Component.GetSize"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:157
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:161
 msgid ""
 "GetSize (\n"
 "  OUT width i,\n"
@@ -230,44 +238,44 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:162
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:166
 msgid "Queries the pixel size of a component."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:164
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:168
 msgid "Returns: (width, height) of the component\\'s rectangular area."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:166
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:305
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:370
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:170
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:309
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:374
 msgid "width"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:168
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:309
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:374
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:172
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:313
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:378
 msgid "height"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:170
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:174
 msgid "org.a11y.atspi.Component.GetLayer"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:175
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:179
 msgid ""
 "GetLayer (\n"
 "  OUT unnamed_arg0 u\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:179
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:183
 msgid ""
 "Queries the UI layer at which a component is rendered, which can help in "
 "determining when components occlude one another."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:182
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:186
 msgid ""
 "The layer of a component indicates its relative stacking order with respect "
 "to the onscreen visual representation of the UI. The layer index, in "
@@ -284,128 +292,128 @@ msgid ""
 "bottom to top, is as follows:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:197
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:201
 msgid "0 - INVALID: Error condition."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:199
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:203
 msgid ""
 "1 - BACKGROUND: Reserved for the desktop background; this is the bottom-most "
 "layer, over which everything else is painted."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:202
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:206
 msgid ""
 "2 - CANVAS: The \\'background\\' layer for most content renderers and UI "
 "component containers."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:205
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:209
 msgid ""
 "3 - WIDGET: The layer in which the majority of ordinary \\'foreground\\' "
 "widgets reside."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:208
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:212
 msgid ""
 "4 - MDI: A special layer between CANVAS and WIDGET, in which the \\'pseudo-"
 "windows\\' (e.g. the Multiple-Document Interface frames) reside. See the "
 "GetMDIZOrder method."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:212
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:216
 msgid "5 - POPUP: Layer for popup window content, above WIDGET."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:214
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:218
 msgid "6 - OVERLAY: The topmost layer."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:216
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:220
 msgid ""
 "7 - WINDOW: The layer in which a toplevel window background usually resides."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:219
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:237
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:252
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:269
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:223
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:241
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:256
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:273
 msgid "unnamed_arg0"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:221
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:225
 msgid "org.a11y.atspi.Component.GetMDIZOrder"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:226
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:230
 msgid ""
 "GetMDIZOrder (\n"
 "  OUT unnamed_arg0 n\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:230
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:234
 msgid ""
 "Queries the Z stacking order of a component which is in the MDI or WINDOW "
 "layer, per the GetLayer method. Bigger z-order numbers are nearer the top."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:234
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:238
 msgid ""
 "Returns: The z order of the component, or -1 if it is not in the MDI layer."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:239
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:243
 msgid "org.a11y.atspi.Component.GrabFocus"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:244
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:248
 msgid ""
 "GrabFocus (\n"
 "  OUT unnamed_arg0 b\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:248
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:252
 msgid "Attempts to set the keyboard input focus to the component."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:250
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:295
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:340
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:368
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:416
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:449
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:254
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:299
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:344
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:372
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:420
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:453
 msgid "Returns: true if successful, or false otherwise."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:254
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:258
 msgid "org.a11y.atspi.Component.GetAlpha"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:259
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:263
 msgid ""
 "GetAlpha (\n"
 "  OUT unnamed_arg0 d\n"
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:263
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:267
 msgid ""
 "Gets the opacity/alpha value of a component, if alpha blending is in use."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:266
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:270
 msgid ""
 "Returns: opacity value in the \\[0.0, 1.0\\] range. 0 is fully transparent "
 "and 1 is fully opaque."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:271
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:275
 msgid "org.a11y.atspi.Component.SetExtents"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:276
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:280
 msgid ""
 "SetExtents (\n"
 "  IN x i,\n"
@@ -417,39 +425,39 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:287
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:291
 msgid "Moves and resizes the component."
-msgstr ""
-
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:299
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:344
-msgid "the new horizontal position to which the component should be moved."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:303
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:348
-msgid "the new vertical position to which the component should be moved."
+msgid "the new horizontal position to which the component should be moved."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:307
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:372
-msgid "the width to which the component should be resized."
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:352
+msgid "the new vertical position to which the component should be moved."
 msgstr ""
 
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:311
 #: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:376
+msgid "the width to which the component should be resized."
+msgstr ""
+
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:315
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:380
 msgid "the height to which the component should be resized."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:317
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:321
 msgid "unnamed_arg5"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:319
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:323
 msgid "org.a11y.atspi.Component.SetPosition"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:323
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:327
 msgid ""
 "SetPosition (\n"
 "  IN x i,\n"
@@ -459,15 +467,15 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:332
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:336
 msgid "Moves the component to the specified position."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:356
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:360
 msgid "org.a11y.atspi.Component.SetSize"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:360
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:364
 msgid ""
 "SetSize (\n"
 "  IN width i,\n"
@@ -476,19 +484,19 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:366
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:370
 msgid "Resizes the component to the given pixel dimensions."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:378
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:382
 msgid "unnamed_arg2"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:380
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:384
 msgid "org.a11y.atspi.Component.ScrollTo"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:384
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:388
 msgid ""
 "ScrollTo (\n"
 "  IN type u,\n"
@@ -496,71 +504,71 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:389
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:393
 msgid ""
 "Makes the component visible on the screen by scrolling all necessary parents."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:392
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:396
 msgid "The `type` corresponds to AtkScrollType:"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:394
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:398
 msgid ""
 "0 - TOP_LEFT: Scroll the object vertically and horizontally to bring its top "
 "left corner to the top left corner of the window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:397
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:401
 msgid ""
 "1 - BOTTOM_RIGHT: Scroll the object vertically and horizontally to bring its "
 "bottom right corner to the bottom right corner of the window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:400
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:404
 msgid ""
 "2 - TOP_EDGE: Scroll the object vertically to bring its top edge to the top "
 "edge of the window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:403
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:407
 msgid ""
 "3 - BOTTOM_EDGE: Scroll the object vertically to bring its bottom edge to "
 "the bottom edge of the window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:406
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:410
 msgid ""
 "4 - LEFT_EDGE: Scroll the object vertically and horizontally to bring its "
 "left edge to the left edge of the window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:409
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:413
 msgid ""
 "5 - RIGHT_EDGE: Scroll the object vertically and horizontally to bring its "
 "right edge to the right edge of the window."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:412
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:416
 msgid ""
 "6 - ANYWHERE: Scroll the object vertically and horizontally so that as much "
 "as possible of the object becomes visible. The exact placement is determined "
 "by the application."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:418
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:422
 msgid "type"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:420
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:424
 msgid "How to position the component within its parent; see the   description."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:425
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:429
 msgid "org.a11y.atspi.Component.ScrollToPoint"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:429
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:433
 msgid ""
 "ScrollToPoint (\n"
 "  IN coord_type u,\n"
@@ -570,14 +578,14 @@ msgid ""
 ")\n"
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:436
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:440
 msgid ""
 "component\\'s top level window; see the description. `x`: X coordinate "
 "within the component to make visible. `y`: Y coordinate within the component "
 "to make visible."
 msgstr ""
 
-#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:440
+#: ../../../reference/accessibility/dbus/org.a11y.atspi.Component.md:444
 msgid ""
 "Similar to the ScrollTo method, but makes a specific point from the "
 "component visible in its parent."

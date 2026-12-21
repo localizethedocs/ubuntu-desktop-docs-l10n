@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,7 +31,15 @@ msgstr ""
 msgid "Hardware-backed disk encryption requirements"
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:13
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/storage/hardware-backed-"
+"disk-encryption-requirements)."
+msgstr ""
+
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:17
 msgid ""
 "Ubuntu checks certain system requirements before it allows you to enable "
 "{ref}`hardware-backed disk encryption <hardware-backed-disk-encryption>` "
@@ -40,45 +48,45 @@ msgid ""
 "made since 2021, the disk can unlock automatically by default."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:15
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:19
 msgid "Your hardware must meet the following requirements to support TPM/FDE:"
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:17
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:21
 msgid ""
 "Your device comes with the Unified Extensible Firmware Interface (UEFI) "
 "version 2.5 or later with the following features:"
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:19
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:23
 msgid ""
 "It meets the Platform Configuration Register (PCR) usage and log "
 "requirements of the Trusted Computing Group (TCG) EFI PC Client Platform "
 "Profile specification (2.0 family)."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:20
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:24
 msgid ""
 "It implements the TCG EFI Protocol spec (2.0 family). Some older UEFI "
 "implementations only support 1.2 family versions of the TCG specifications, "
 "which is insufficient for TPM/FDE."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:22
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:26
 msgid ""
 "Your device has a PC-client Trusted Platform Module version 2 (TPM2) chip, "
 "version 1.32 of the reference library specification or later."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:24
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:28
 msgid "Secure Boot is enabled and in Deployed Mode."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:26
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:30
 msgid "Automatic unlocking"
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:28
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:32
 msgid ""
 "Your disk can unlock automatically without a PIN or passphrase if the UEFI "
 "firmware is verified or measured by a **hardware root of trust**. This is "
@@ -86,35 +94,35 @@ msgid ""
 "known as *TPM-only unlock*."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:30
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:34
 msgid ""
 "To verify or measure the firmware, your device must feature a dedicated "
 "security chip:"
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:32
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:36
 msgid "The Boot Guard Authenticated Code Module (ACM) on Intel systems."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:33
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:37
 msgid "Platform Secure Boot (PSB) enabled on AMD systems."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:36
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:40
 msgid ""
 "Certain hardware vendors might enable firmware options that alter your "
 "system's chain of trust, such as the [Absolute Persistence](https://"
 "www.absolute.com/platform/persistence) technology."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:38
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:42
 msgid ""
 "The Ubuntu installer alerts you to this. You can choose to disable the "
 "feature if you have the permissions or you can ignore the notice to keep the "
 "feature enabled."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:41
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:45
 msgid ""
 "With a hardware root of trust, your hardware verifies the UEFI firmware "
 "before the firmware runs, based on a read-only piece of code in your CPU. "
@@ -123,7 +131,7 @@ msgid ""
 "handled after manufacture."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:43
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:47
 msgid ""
 "If your system does not have a hardware root of trust, the Ubuntu installer "
 "makes it mandatory to add a PIN or passphrase. After installation, you can "
@@ -131,11 +139,11 @@ msgid ""
 "against the described hardware and firmware threats."
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:46
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:50
 msgid "Report bugs"
 msgstr ""
 
-#: ../../../reference/hardware-backed-disk-encryption-requirements.md:48
+#: ../../../reference/hardware-backed-disk-encryption-requirements.md:52
 msgid ""
 "If you think that your system should be eligible for TPM/FDE given these "
 "requirements, but Ubuntu still doesn't enable TPM/FDE, [open a bug](https://"

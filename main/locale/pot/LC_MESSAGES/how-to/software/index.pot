@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,20 +27,27 @@ msgstr ""
 msgid "Install or remove software"
 msgstr ""
 
-#: ../../../how-to/software/index.md:10
+#: ../../../how-to/software/index.md:11
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/software/)."
+msgstr ""
+
+#: ../../../how-to/software/index.md:14
 msgid ""
 "By default, many useful programs are already installed when you set up "
 "Ubuntu on your computer. However, you may need a particular piece of "
 "software for a purpose not served by the default applications."
 msgstr ""
 
-#: ../../../how-to/software/index.md:12
+#: ../../../how-to/software/index.md:16
 msgid ""
 "You can install applications and other software that comes from Ubuntu or "
 "third-party sources. You can also update or uninstall software."
 msgstr ""
 
-#: ../../../how-to/software/index.md:14
+#: ../../../how-to/software/index.md:18
 msgid ""
 "If you'd like to get some background information on what's happening when "
 "you install software, read {ref}`snap-and-deb-packages`."

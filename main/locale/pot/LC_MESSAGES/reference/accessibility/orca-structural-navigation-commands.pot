@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,14 +31,22 @@ msgstr ""
 msgid "Orca Structural Navigation commands"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:13
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/graphical-interface/orca-"
+"structural-navigation-commands)."
+msgstr ""
+
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:17
 msgid ""
 "The following commands navigate the document by headings, links and other "
 "elements. You can use them on web pages and in certain text editors. Learn "
 "more at {ref}`orca-navigate-the-document-structure`."
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:15
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:19
 msgid "Enable or disable Structural Navigation keys:"
 msgstr ""
 
@@ -46,7 +54,7 @@ msgstr ""
 msgid "Laptop layout"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:22
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:26
 msgid "{kbd}`CapsLock+Z`"
 msgstr ""
 
@@ -54,542 +62,542 @@ msgstr ""
 msgid "Desktop layout"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:28
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:32
 msgid "{kbd}`Insert+Z`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:31
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:35
 msgid "Headings"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:37
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:93
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:166
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:194
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:217
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:251
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:279
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:41
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:97
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:170
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:198
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:221
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:255
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:283
 msgid "Action"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:38
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:94
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:167
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:195
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:218
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:252
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:280
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:42
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:98
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:171
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:199
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:222
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:256
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:284
 msgid "Keys"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:40
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:44
 msgid "Next heading"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:41
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:45
 msgid "{kbd}`H`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:43
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:47
 msgid "Previous heading"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:44
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:48
 msgid "{kbd}`Shift+H`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:46
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:50
 msgid "Display a list of headings"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:47
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:51
 msgid "{kbd}`Alt+Shift+H`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:49
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:53
 msgid "Next and previous heading at level 1"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:50
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:54
 msgid "{kbd}`1` and {kbd}`Shift+1`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:52
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:56
 msgid "Display a list of headings at level 1"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:53
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:57
 msgid "{kbd}`Alt+Shift+1`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:55
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:59
 msgid "Next and previous heading at level 2"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:56
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:60
 msgid "{kbd}`2` and {kbd}`Shift+2`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:58
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:62
 msgid "Display a list of headings at level 2"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:59
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:63
 msgid "{kbd}`Alt+Shift+2`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:61
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:65
 msgid "Next and previous heading at level 3"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:62
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:66
 msgid "{kbd}`3` and {kbd}`Shift+3`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:64
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:68
 msgid "Display a list of headings at level 3"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:65
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:69
 msgid "{kbd}`Alt+Shift+3`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:67
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:71
 msgid "Next and previous heading at level 4"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:68
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:72
 msgid "{kbd}`4` and {kbd}`Shift+4`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:70
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:74
 msgid "Display a list of headings at level 4"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:71
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:75
 msgid "{kbd}`Alt+Shift+4`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:73
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:77
 msgid "Next and previous heading at level 5"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:74
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:78
 msgid "{kbd}`5` and {kbd}`Shift+5`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:76
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:80
 msgid "Display a list of headings at level 5"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:77
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:81
 msgid "{kbd}`Alt+Shift+5`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:79
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:83
 msgid "Next and previous heading at level 6"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:80
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:84
 msgid "{kbd}`6` and {kbd}`Shift+6`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:82
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:86
 msgid "Display a list of headings at level 6"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:83
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:87
 msgid "{kbd}`Alt+Shift+6`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:87
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:91
 msgid "Forms"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:96
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:100
 msgid "Next form field"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:102
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:106
 msgid "{kbd}`CapsLock+Tab`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:108
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:112
 msgid "{kbd}`Insert+Tab`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:111
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:115
 msgid "Previous form field"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:117
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:121
 msgid "{kbd}`CapsLock+Shift+Tab`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:123
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:127
 msgid "{kbd}`Insert+Shift+Tab`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:126
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:130
 msgid "Display a list of form fields"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:127
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:131
 msgid "{kbd}`Alt+Shift+F`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:129
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:133
 msgid "Next and previous button"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:130
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:134
 msgid "{kbd}`B` and {kbd}`Shift+B`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:132
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:136
 msgid "Display a list of buttons"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:133
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:137
 msgid "{kbd}`Alt+Shift+B`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:135
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:139
 msgid "Next and previous combo box"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:136
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:140
 msgid "{kbd}`C` and {kbd}`Shift+C`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:138
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:142
 msgid "Display a list of combo boxes"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:139
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:143
 msgid "{kbd}`Alt+Shift+C`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:141
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:145
 msgid "Next and previous entry"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:142
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:146
 msgid "{kbd}`E` and {kbd}`Shift+E`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:144
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:148
 msgid "Display a list of entries"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:145
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:149
 msgid "{kbd}`Alt+Shift+E`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:147
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:151
 msgid "Next and previous radio button"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:148
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:152
 msgid "{kbd}`R` and {kbd}`Shift+R`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:150
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:154
 msgid "Display a list of radio buttons"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:151
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:155
 msgid "{kbd}`Alt+Shift+R`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:153
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:157
 msgid "Next and previous checkbox"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:154
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:158
 msgid "{kbd}`X` and {kbd}`Shift+X`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:156
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:160
 msgid "Display a list of checkboxes"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:157
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:161
 msgid "{kbd}`Alt+Shift+X`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:160
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:164
 msgid "Links"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:169
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:173
 msgid "Next and previous link"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:170
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:174
 msgid "{kbd}`K` and {kbd}`Shift+K`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:172
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:176
 msgid "Display a list of links"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:173
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:177
 msgid "{kbd}`Alt+Shift+K`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:175
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:179
 msgid "Next and previous unvisited link"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:176
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:180
 msgid "{kbd}`U` and {kbd}`Shift+U`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:178
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:182
 msgid "Display a list of unvisited links"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:179
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:183
 msgid "{kbd}`Alt+Shift+U`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:181
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:185
 msgid "Next and previous visited link"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:182
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:186
 msgid "{kbd}`V` and {kbd}`Shift+V`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:184
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:188
 msgid "Display a list of visited links"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:185
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:189
 msgid "{kbd}`Alt+Shift+V`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:188
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:192
 msgid "Lists"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:197
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:201
 msgid "Next and previous list"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:198
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:202
 msgid "{kbd}`L` and {kbd}`Shift+L`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:200
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:204
 msgid "Display a list of lists"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:201
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:205
 msgid "{kbd}`Alt+Shift+L`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:203
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:207
 msgid "Next and previous list item"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:204
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:208
 msgid "{kbd}`I` and {kbd}`Shift+I`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:206
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:210
 msgid "Display a list of list items"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:207
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:211
 msgid "{kbd}`Alt+Shift+I`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:211
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:215
 msgid "Tables"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:220
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:224
 msgid "Next and previous table"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:221
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:225
 msgid "{kbd}`T` and {kbd}`Shift+T`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:223
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:227
 msgid "Display a list of tables"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:224
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:228
 msgid "{kbd}`Alt+Shift+T`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:226
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:230
 msgid "Cell on left"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:227
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:231
 msgid "{kbd}`Alt+Shift+Left`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:229
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:233
 msgid "Cell on right"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:230
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:234
 msgid "{kbd}`Alt+Shift+Right`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:232
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:236
 msgid "Cell above"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:233
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:237
 msgid "{kbd}`Alt+Shift+Up`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:235
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:239
 msgid "Cell below"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:236
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:240
 msgid "{kbd}`Alt+Shift+Down`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:238
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:242
 msgid "First cell in table"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:239
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:243
 msgid "{kbd}`Alt+Shift+Home`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:241
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:245
 msgid "Last cell in table"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:242
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:246
 msgid "{kbd}`Alt+Shift+End`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:245
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:249
 msgid "Text blocks"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:254
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:258
 msgid "Next and previous paragraph"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:255
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:259
 msgid "{kbd}`P` and {kbd}`Shift+P`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:257
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:261
 msgid "Display a list of paragraphs"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:258
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:262
 msgid "{kbd}`Alt+Shift+P`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:260
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:264
 msgid "Next and previous block quote"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:261
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:265
 msgid "{kbd}`Q` and {kbd}`Shift+Q`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:263
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:267
 msgid "Display a list of block quotes"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:264
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:268
 msgid "{kbd}`Alt+Shift+Q`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:266
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:270
 msgid "Next and previous \"large object\""
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:267
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:271
 msgid "{kbd}`O` and {kbd}`Shift+O`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:269
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:273
 msgid "Display a list of \"large objects\""
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:270
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:274
 msgid "{kbd}`Alt+Shift+O`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:273
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:277
 msgid "Other elements"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:282
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:286
 msgid "Next and previous landmark"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:283
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:287
 msgid "{kbd}`M` and {kbd}`Shift+M`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:285
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:289
 msgid "Display a list of landmarks"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:286
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:290
 msgid "{kbd}`Alt+Shift+M`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:288
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:292
 msgid "Next and previous separator"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:289
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:293
 msgid "{kbd}`S` and {kbd}`Shift+S`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:291
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:295
 msgid "Next and previous \"clickable\""
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:292
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:296
 msgid "{kbd}`A` and {kbd}`Shift+A`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:294
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:298
 msgid "Display a list of \"clickables\""
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:295
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:299
 msgid "{kbd}`Alt+Shift+A`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:297
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:301
 msgid "Next and previous image"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:298
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:302
 msgid "{kbd}`G` and {kbd}`Shift+G`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:300
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:304
 msgid "Display a list of images"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:301
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:305
 msgid "{kbd}`Alt+Shift+G`"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:303
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:307
 msgid "Start and end of current container"
 msgstr ""
 
-#: ../../../reference/accessibility/orca-structural-navigation-commands.md:304
+#: ../../../reference/accessibility/orca-structural-navigation-commands.md:308
 msgid "{kbd}`Shift+,` and {kbd}`,`"
 msgstr ""

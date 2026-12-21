@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,13 +31,21 @@ msgstr ""
 msgid "Remove an application"
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:13
+#: ../../../how-to/software/remove-an-application.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/how-to/software/packages/remove-an-"
+"application)."
+msgstr ""
+
+#: ../../../how-to/software/remove-an-application.md:17
 msgid ""
 "An application is software that has a graphical user interface (GUI). You "
 "can use *App Center* to remove applications that you no longer use."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:15
+#: ../../../how-to/software/remove-an-application.md:19
 msgid ""
 "Applications are available in {ref}`two formats <snap-and-deb-packages>`: "
 "snap packages (\"snaps\") and Debian packages (\"debs\"). Some applications "
@@ -45,41 +53,41 @@ msgid ""
 "in App Center."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:18
+#: ../../../how-to/software/remove-an-application.md:22
 msgid ""
 "You can also use App Center to remove software that doesn't have any GUI."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:21
+#: ../../../how-to/software/remove-an-application.md:25
 msgid "To remove an application:"
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:23
+#: ../../../how-to/software/remove-an-application.md:27
 msgid ""
 "Click the App Center icon in the Dock, or search for *Software* in the "
 "Activities search bar."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:25
+#: ../../../how-to/software/remove-an-application.md:29
 msgid ""
 "When App Center opens, click the {guilabel}`Manage` button in the side bar."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:27
+#: ../../../how-to/software/remove-an-application.md:31
 msgid ""
 "Find the application that you want to remove by looking through the list of "
 "installed applications, or by using the search bar."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:29
+#: ../../../how-to/software/remove-an-application.md:33
 msgid "Select the application and click {guilabel}`Uninstall`."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:31
+#: ../../../how-to/software/remove-an-application.md:35
 msgid "Enter your password to confirm that you want to remove the application."
 msgstr ""
 
-#: ../../../how-to/software/remove-an-application.md:34
+#: ../../../how-to/software/remove-an-application.md:38
 msgid ""
 "Some applications depend on other applications to work properly. If you try "
 "to remove an application that is needed by another application, both will be "

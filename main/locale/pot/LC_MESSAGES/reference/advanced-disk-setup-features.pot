@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ubuntu Desktop main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"POT-Creation-Date: 2026-12-21 17:48+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,69 +31,77 @@ msgstr ""
 msgid "Advanced disk setup features"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:13
+#: ../../../reference/advanced-disk-setup-features.md:14
+msgid ""
+"This page will be moved to its new home in the Ubuntu OS documentation in "
+"early 2027. Please update your bookmark to point to the [new version of this "
+"page](https://ubuntu.com/os/docs/latest/reference/storage/advanced-disk-"
+"setup-features)."
+msgstr ""
+
+#: ../../../reference/advanced-disk-setup-features.md:17
 msgid ""
 "When installing Ubuntu Desktop, the installer offers several disk setup "
 "options. The recommended ones are as follows:"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:15
+#: ../../../reference/advanced-disk-setup-features.md:19
 msgid "No encryption"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:16
+#: ../../../reference/advanced-disk-setup-features.md:20
 msgid "Use regular disk partitioning with no extra features."
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:18
+#: ../../../reference/advanced-disk-setup-features.md:22
 msgid "Encrypt with a passphrase"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:19
+#: ../../../reference/advanced-disk-setup-features.md:23
 msgid ""
 "Enable Logical Volume Management (LVM) with disk encryption. This is the "
 "recommended option to encrypt your data."
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:21
+#: ../../../reference/advanced-disk-setup-features.md:25
 msgid "Use hardware-backed disk encryption"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:22
+#: ../../../reference/advanced-disk-setup-features.md:26
 msgid ""
 "This is a new encryption method that can unlock your disk automatically "
 "without a password. For details, see {ref}`hardware-backed-disk-encryption`."
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:24
+#: ../../../reference/advanced-disk-setup-features.md:28
 msgid "The following advanced features are available:"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:26
+#: ../../../reference/advanced-disk-setup-features.md:30
 msgid "Use LVM without encryption"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:27
+#: ../../../reference/advanced-disk-setup-features.md:31
 msgid ""
 "LVM makes it easier to create and manage partitions after the installation. "
 "For details, see {external:ref}`about-lvm`."
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:29
+#: ../../../reference/advanced-disk-setup-features.md:33
 msgid "Use ZFS without encryption"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:30
+#: ../../../reference/advanced-disk-setup-features.md:34
 msgid ""
 "This advanced file system allows you to create pooled storage volumes that "
 "span multiple drives. It supports snapshots and data repair features. It is "
 "a powerful option for advanced users."
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:32
+#: ../../../reference/advanced-disk-setup-features.md:36
 msgid "Encrypt with a passphrase using ZFS"
 msgstr ""
 
-#: ../../../reference/advanced-disk-setup-features.md:33
+#: ../../../reference/advanced-disk-setup-features.md:37
 msgid "Use ZFS and enable its data encryption feature."
 msgstr ""
