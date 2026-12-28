@@ -1,0 +1,2060 @@
+<!doctype html>
+<html class="no-js" lang="zh-CN" data-content_root="../../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta content="Learn to navigate and manage files, chain commands with pipes, and use sudo safely in the Linux terminal through hands-on exercises." name="description" />
+<meta property="og:title" content="Linux 命令行入门" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ubuntu.com/desktop/docs/en/latest/tutorial/the-linux-command-line-for-beginners/" />
+<meta property="og:site_name" content="Ubuntu Desktop" />
+<meta property="og:description" content="Linux 命令行是您计算机上的文本界面。它常被称为 shell、终端、控制台、提示符或其他各种名称，使用起来可能显得复杂而令人困惑。不过，能够从网站复制粘贴命令，再加上命令行所提供的强大功能和灵活性，意味着在尝试遵循网上的操作说明时，包括本网站上的许多说明，使用它可能是必不可少的。 让我们通过一些动手练习来熟悉几个基本命令和概念。我们假设您没有任何基础知识，但希望到最后，当您再次面对以“打..." />
+<meta property="og:image" content="https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg" />
+<meta property="og:image:alt" content="Ubuntu Desktop" />
+
+    <meta property="article:modified_time" content="2026-10-13T10:48:22+00:00" /><link rel="index" title="索引" href="../../genindex/"><link rel="search" title="搜索" href="../../search/"><link rel="next" title="操作指南" href="../../how-to/"><link rel="prev" title="开始使用屏幕阅读器" href="../get-started-with-the-screen-reader/">
+        <link rel="canonical" href="https://projects.localizethedocs.org/ubuntu-desktop-docs-l10ntutorial/the-linux-command-line-for-beginners/">
+
+    <link rel="shortcut icon" href="../../_static/favicon.png"><!-- Generated with Sphinx 7.4.7 and Furo 2025.12.19 -->
+        <title>Linux 命令行入门 - Ubuntu Desktop documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/config-options.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/contributors.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/related-links.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/terminal.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/youtube.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/cookie-banner.css?v=3810d303" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=022106c6" />
+    <link rel="stylesheet" type="text/css" href="../../_static/header.css?v=a8078839" />
+    <link rel="stylesheet" type="text/css" href="../../_static/github_issue_links.css?v=3d761185" />
+    <link rel="stylesheet" type="text/css" href="../../_static/furo_colors.css?v=4cd1adcf" />
+    
+
+
+<script type="text/javascript" src="../../ltd-provenance.js"></script>
+<script type="text/javascript" src="../../ltd-current.js"></script>
+<script type="text/javascript" src="../../../../ltd-config.js"></script>
+<script type="text/javascript" src="../../../../ltd-flyout.js"></script>
+</head>
+  <body>
+    <header id="header" class="p-navigation">
+
+  <div class="p-navigation__nav" role="menubar">
+
+    <ul class="p-navigation__links" role="menu">
+
+      <li>
+        
+        <a class="p-logo" href="https://ubuntu.com/desktop" aria-current="page">
+          <img src="../../_static/tag.png" alt="Logo" class="p-logo-image">
+          <div class="p-logo-text p-heading--4">Ubuntu Desktop
+          </div>
+        </a>
+        
+      </li>
+
+      <li class="nav-ubuntu-com">
+        
+        <a href="https://ubuntu.com/desktop" class="p-navigation__link">ubuntu.com/desktop</a>
+        
+      </li>
+
+      <li class="nav-dropdown">
+        <a href="#" class="p-navigation__link nav-more-links"
+           id="more-resources-toggle"
+           aria-haspopup="true"
+           aria-expanded="false">
+          More resources
+        </a>
+        <ul class="more-links-dropdown" aria-labelledby="more-resources-toggle">
+          
+          <li>
+            <a href="https://discourse.ubuntu.com/c/project/desktop/" class="p-navigation__sub-link p-dropdown__link">Discourse</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://chat.canonical.com/canonical/channels/desktop" class="p-navigation__sub-link p-dropdown__link">Mattermost</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://matrix.to/#/#desktop-dev:ubuntu.com" class="p-navigation__sub-link p-dropdown__link">Matrix</a>
+          </li>
+          
+      
+          
+          <li>
+            <a href="https://github.com/ubuntu/ubuntu-desktop-documentation" class="p-navigation__sub-link p-dropdown__link">GitHub</a>
+          </li>
+          
+
+        </ul>
+      </li>
+
+    </ul>
+  </div>
+</header>
+   
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../../"><div class="brand">Ubuntu Desktop documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../../">
+  
+  <span class="sidebar-brand-text">Ubuntu Desktop documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../../search/" role="search">
+    <input class="sidebar-search" placeholder="搜索" name="q" aria-label="搜索">
+    <input type="submit" value="Go">
+    <input type="hidden" name="check_keywords" value="yes">
+    <input type="hidden" name="area" value="default">
+  </form>
+  <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../">Tutorials</a><input aria-label="Toggle navigation of Tutorials" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../try-ubuntu-desktop/">试用 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../install-ubuntu-desktop/">安装 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../get-started-with-the-screen-reader/">开始使用屏幕阅读器</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Linux 命令行入门</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../how-to/">操作指南</a><input aria-label="Toggle navigation of 操作指南" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/create-a-bootable-usb-stick/">创建一个可启动 U 盘</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/reconfigure-windows-to-use-ahci/">重新配置 Windows 以使用 AHCI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/turn-off-bitlocker-in-windows/">在 Windows 中关闭 BitLocker</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/encrypt-your-disk-with-tpm/">使用 TPM 加密磁盘</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/accessibility/">Accessibility</a><input aria-label="Toggle navigation of Accessibility" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/find-the-accessibility-menu/">Find the accessibility menu</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../how-to/accessibility/orca/">屏幕阅读器</a><input aria-label="Toggle navigation of 屏幕阅读器" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/read-screen-aloud/">Read the screen aloud</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/read-screen-in-braille/">Read the screen in Braille</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/navigate-the-screen-using-the-screen-reader/">Navigate the screen using the screen reader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/read-documents-and-web-pages-using-the-screen-reader/">Read documents and web pages using the screen reader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../how-to/accessibility/orca/add-dictionary-entries/">Add, edit, or remove dictionary entries</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/adjust-the-contrast/">Adjust the contrast</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/change-text-size-on-the-screen/">Change text size on the screen</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/magnify-a-screen-area/">Magnify a screen area</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/make-the-keyboard-cursor-blink/">Make the keyboard cursor blink</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/flash-the-screen-for-alert-sounds/">Flash the screen for alert sounds</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/adjust-the-speed-of-the-mouse-and-touchpad/">Adjust the speed of the mouse and touchpad</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/click-and-move-the-mouse-pointer-using-the-keypad/">Click and move the mouse pointer using the keypad</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/adjust-the-double-click-speed/">Adjust the double-click speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/simulate-a-right-mouse-click/">Simulate a right mouse click</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/simulate-clicking-by-hovering/">Simulate clicking by hovering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/navigate-the-interface-using-the-keyboard/">Navigate the interface using the keyboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/manage-repeated-key-presses/">Manage repeated key presses</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/turn-on-bounce-keys/">Turn on bounce keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/turn-on-slow-keys/">Turn on slow keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/turn-on-sticky-keys/">Turn on sticky keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/accessibility/use-an-on-screen-keyboard/">Use an on-screen keyboard</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/software/">Install or remove software</a><input aria-label="Toggle navigation of Install or remove software" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/install-an-application/">Install an application</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/remove-an-application/">Remove an application</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/install-languages/">Install languages</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/software/add-a-software-repository/">Add a software repository</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/graphics/">Graphics</a><input aria-label="Toggle navigation of Graphics" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/graphics/install-nvidia-drivers/">Install NVIDIA drivers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/graphics/build-your-own-nvidia-modules-using-the-dkms-package/">Build your own NVIDIA modules using the DKMS package</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/graphics/troubleshoot-nvidia/">Troubleshoot your NVIDIA GPU and drivers</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/record-the-screen/">录制屏幕</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/log-in-using-a-smart-card/">使用智能卡登录</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/enable-smart-cards-in-snapped-browsers/">在 snap 版浏览器中启用智能卡</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/configure-hardware-backed-disk-encryption/">配置硬件支持的磁盘加密</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/recover-data-from-hardware-backed-disk-encryption/">Recover data from hardware-backed disk encryption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/share-your-desktop-remotely/">远程共享您的桌面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/access-a-remote-desktop/">访问远程桌面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/change-the-default-terminal/">更改默认终端</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/start-an-application-at-login/">在登录时启动应用程序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/upgrade-ubuntu-desktop/">升级 Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../how-to/switch-between-an-lts-and-interim-release/">在 LTS 和过渡版本之间切换</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../how-to/troubleshoot/">Common problems</a><input aria-label="Toggle navigation of Common problems" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/troubleshoot/bluetooth/">Bluetooth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../how-to/troubleshoot/improve-screen-reader-usability/">Improve screen reader usability</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../reference/">Reference</a><input aria-label="Toggle navigation of Reference" class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" role="switch" type="checkbox"/><label for="toctree-checkbox-8"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/advanced-disk-setup-features/">Advanced disk setup features</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/hardware-backed-disk-encryption-requirements/">Hardware-backed disk encryption requirements</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/intel-rst-during-ubuntu-installation/">Intel RST during Ubuntu installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/bitlocker-during-ubuntu-installation/">BitLocker during Ubuntu installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../reference/keyboard-navigation-shortcuts/">Keyboard navigation shortcuts</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../reference/accessibility/">Accessibility</a><input aria-label="Toggle navigation of Accessibility" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../reference/accessibility/orca-preferences/">Screen reader preferences</a><input aria-label="Toggle navigation of Screen reader preferences" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-general/">General preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-profile/">Profiles</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-key-binding/">Key bindings preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-voice/">Voice preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-speech/">Speech preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-key-echo/">Key echo preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-braille/">Braille preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-text-attributes/">Text attributes preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-table-navigation/">Table navigation preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-spellcheck/">Spellcheck preferences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/orca-preferences/orca-preferences-chat/">Chat preferences</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../reference/accessibility/orca-structural-navigation-commands/">Orca Structural Navigation commands</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../reference/accessibility/dbus/">AT-SPI DBus XML interfaces</a><input aria-label="Toggle navigation of AT-SPI DBus XML interfaces" class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" role="switch" type="checkbox"/><label for="toctree-checkbox-11"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Accessible/">org.a11y.atspi.Accessible</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Action/">org.a11y.atspi.Action</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Application/">org.a11y.atspi.Application</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Cache/">org.a11y.atspi.Cache</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Collection/">org.a11y.atspi.Collection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Component/">org.a11y.atspi.Component</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventController/">org.a11y.atspi.DeviceEventController</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.DeviceEventListener/">org.a11y.atspi.DeviceEventListener</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Document/">org.a11y.atspi.Document</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.EditableText/">org.a11y.atspi.EditableText</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Document/">org.a11y.atspi.Event.Document</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Focus/">org.a11y.atspi.Event.Focus</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Keyboard/">org.a11y.atspi.Event.Keyboard</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Mouse/">org.a11y.atspi.Event.Mouse</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Object/">org.a11y.atspi.Event.Object</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Terminal/">org.a11y.atspi.Event.Terminal</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Event.Window/">org.a11y.atspi.Event.Window</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Hyperlink/">org.a11y.atspi.Hyperlink</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Hypertext/">org.a11y.atspi.Hypertext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Image/">org.a11y.atspi.Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Registry/">org.a11y.atspi.Registry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Selection/">org.a11y.atspi.Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Socket/">org.a11y.atspi.Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Table/">org.a11y.atspi.Table</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.TableCell/">org.a11y.atspi.TableCell</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Text/">org.a11y.atspi.Text</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../reference/accessibility/dbus/org.a11y.atspi.Value/">org.a11y.atspi.Value</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../explanation/">Explanation</a><input aria-label="Toggle navigation of Explanation" class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" role="switch" type="checkbox"/><label for="toctree-checkbox-12"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/about-ubuntu-desktop/">About Ubuntu Desktop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/why-we-use-the-terminal-on-linux/">Why we use the terminal on Linux</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/what-is-the-menu-key/">What is the Menu key?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/accessibility-stack/">Accessibility stack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/snap-and-deb-packages/">Snap and deb packages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/hardware-backed-disk-encryption/">Hardware-backed disk encryption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../explanation/hardware-stack/">Hardware stack</a></li>
+</ul>
+</li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="edit-this-page">
+  <a class="muted-link" href="https://github.com/ubuntu/ubuntu-desktop-documentation/edit/main/docs/tutorial/the-linux-command-line-for-beginners.md" title="Contribute to this page">
+    <svg><use href="#svg-pencil"></use></svg>
+    <span class="visually-hidden">Contribute to this page</span>
+  </a>
+</div><div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="the-linux-command-line-for-beginners">
+<span id="id1"></span><h1>Linux 命令行入门<a class="headerlink" href="#the-linux-command-line-for-beginners" title="Link to this heading">¶</a></h1>
+<!--
+Originally a Tutorial: https://discourse.ubuntu.com/t/the-linux-command-line-for-beginners/14304
+Editor: Thomas Bille
+Original author: [peppertop](https://github.com/peppertop)
+-->
+<p>Linux 命令行是您计算机上的文本界面。它常被称为 shell、终端、控制台、提示符或其他各种名称，使用起来可能显得复杂而令人困惑。不过，能够从网站复制粘贴命令，再加上命令行所提供的强大功能和灵活性，意味着在尝试遵循网上的操作说明时，包括本网站上的许多说明，使用它可能是必不可少的。</p>
+<p>让我们通过一些动手练习来熟悉几个基本命令和概念。我们假设您没有任何基础知识，但希望到最后，当您再次面对以“打开终端”开头的说明时，会感到从容一些。</p>
+<p class="rubric">我们将要探索的内容</p>
+<ul class="simple">
+<li><p>如何从您自己的计算机访问命令行</p></li>
+<li><p>如何执行一些基本的文件操作</p></li>
+<li><p>其他几个有用的命令</p></li>
+<li><p>如何将命令串联起来，构建更强大的工具</p></li>
+<li><p>使用管理员权限的最佳方式</p></li>
+</ul>
+<p>如需了解一段简明的历史，请参阅 <a class="reference internal" href="../../explanation/why-we-use-the-terminal-on-linux/#why-we-use-the-terminal-on-linux"><span class="std std-ref">Why we use the terminal on Linux</span></a>。</p>
+<p class="rubric">您需要准备的内容</p>
+<ul>
+<li><p>一台运行 Ubuntu 或其他 Linux 版本的计算机</p>
+<p>每个 Linux 系统都包含某种形式的命令行。本教程包含了一些针对 Ubuntu Desktop 的特定步骤，但大部分内容无论您使用哪种 Linux 发行版都适用。</p>
+</li>
+</ul>
+<section id="opening-a-terminal">
+<h2>打开终端<a class="headerlink" href="#opening-a-terminal" title="Link to this heading">¶</a></h2>
+<p>在 Ubuntu Desktop 系统上，您可以通过点击屏幕左上角的活动按钮，然后输入“terminal”、“command”、“prompt”或“shell”的前几个字母来找到终端启动器。没错，开发者已经用所有最常见的同义词配置好了启动器，因此您应该不会找不到它。</p>
+<p><img alt="Ubuntu 26.04 中的终端启动器" src="../../_images/ptyxis-26-04-launch.png" /></p>
+<p>其他 Linux 版本或其他 Ubuntu 衍生版通常也会将终端启动器放在与其他应用程序启动器相同的位置。它可能隐藏在子菜单中，或者您可能需要在启动器内搜索它，但它很可能就在某处。</p>
+<p>如果您找不到启动器，或者只是想用更快的方式调出终端，大多数 Linux 系统都使用相同的默认快捷键来启动它：<kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">Alt</kbd>-<kbd class="kbd docutils literal notranslate">T</kbd></kbd>。</p>
+<p>无论您如何启动终端，最终都会得到一个外观相当单调的窗口，顶部还有一小段奇怪的文字，就像下图这样。取决于您的 Linux 系统，颜色可能并不相同，文字内容也可能有所不同，但窗口的整体布局，以及一个大面积（大部分为空）的文本区域，应该都大同小异。</p>
+<p><img alt="Ubuntu 26.04 中新建的终端窗口" src="../../_images/ptyxis-26-04.png" /></p>
+<p>让我们运行第一条命令。用鼠标点击窗口内部，确保您的按键输入会发送到这里，然后输入 <code class="docutils literal notranslate"><span class="pre">pwd</span></code> 命令，<em>全部使用小写字母</em>。按 <kbd class="kbd docutils literal notranslate">Enter</kbd> 或 <kbd class="kbd docutils literal notranslate">Return</kbd> 键运行它。</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+</div>
+<p>您应该会看到打印出一个目录路径（大概是 <code class="docutils literal notranslate"><span class="pre">/home/YOUR_USERNAME</span></code> 之类的内容），然后又是那段奇怪文字的副本：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home/user
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command"><code class="docutils literal notranslate"><span class="pre">▮</span></code></span></div>
+</div>
+<p>在我们深入了解这条命令实际做了什么之前，这里有几项基础知识需要理解。首先，当您输入命令时，它会与那段奇怪的文字出现在同一行。那段文字的作用是告诉您计算机已准备好接受命令，这是计算机提示您的方式。实际上，它通常被称为<strong>提示符</strong>，您有时可能会看到“调出提示符”、“打开命令提示符”、“在 bash 提示符下”之类或类似的说明。它们都只是要求您打开终端的不同的说法。</p>
+<p>终端有时也被称为 <strong>shell</strong>。实际上，当您查看终端窗口时，您会看到两个不同的程序在同时运行。一个是带有按钮和菜单的图形窗口。另一个则负责在窗口内生成文本。它被称为 <em>shell</em>。它理解您的命令，执行所有操作，并将结果回复给您。</p>
+<p>说到同义词，看待提示符的另一种方式是：终端中有一行供您输入命令。也可以说是一条命令行。同样，如果您看到“命令行”的说法，包括本教程的标题，它也只是在谈论终端中运行着的 shell 的另一种方式。</p>
+<p>需要理解的第二点是，当您运行命令时，它所产生的任何输出通常会直接打印在终端中，完成后会再显示一个提示符。有些命令可能输出大量文本，另一些则静默运行，完全不输出任何内容。如果您运行了命令后提示符立刻出现，请不要惊慌，这通常意味着命令执行成功。在 20 世纪 70 年代，早期的程序员认为，如果一切顺利，不如干脆什么都不输出，从而在缓慢的网络上节省几个宝贵的数据传输字节。</p>
+<div class="warning admonition">
+<p class="admonition-title">大小写的重要性</p>
+<p>在命令行中输入时，请格外注意大小写。输入 <code class="docutils literal notranslate"><span class="pre">PWD</span></code> 而不是 <code class="docutils literal notranslate"><span class="pre">pwd</span></code> 会产生错误，但有时错误的大小写会导致命令看似运行了，却没有执行您预期的操作。我们会在下一页进一步讨论大小写问题，但现在，请确保完全按照所示的大小写输入下面所有行。</p>
+</div>
+<section id="a-sense-of-location">
+<h3>了解所在位置<a class="headerlink" href="#a-sense-of-location" title="Link to this heading">¶</a></h3>
+<p>现在来说说命令本身。<code class="docutils literal notranslate"><span class="pre">pwd</span></code> 是 ‘<strong>p</strong>rint <strong>w</strong>orking <strong>d</strong>irectory’（打印工作目录）的缩写。它所做的就是打印出 shell 当前的工作目录。但什么是<strong>工作目录</strong>呢？</p>
+<p>有一个重要概念需要理解：shell 有一个默认位置的概念，任何文件操作都在其中进行。这就是它的工作目录。如果您尝试创建新文件或目录、查看现有文件，甚至删除它们，除非您采取措施另行指定，否则 shell 会假定您是在当前工作目录中查找它们。因此，随时清楚 shell 处在哪个目录中相当重要，毕竟，从错误的目录中删除文件可能会造成灾难性后果。如果您有任何疑问，<code class="docutils literal notranslate"><span class="pre">pwd</span></code> 命令会确切告诉您当前的工作目录是什么。</p>
+<p>您可以使用 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 命令更改工作目录，它是 ‘<strong>c</strong>hange <strong>d</strong>irectory’（切换目录）的缩写。试着输入以下内容：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/
+</pre></div>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>目录分隔符是正斜杠（<code class="docutils literal notranslate"><span class="pre">/</span></code>），而不是您可能从 Windows 或 DOS 系统习惯的反斜杠（<code class="docutils literal notranslate"><span class="pre">\</span></code>）。</p>
+</div>
+<p>现在您的工作目录是 <code class="docutils literal notranslate"><span class="pre">/</span></code>。如果您有 Windows 背景，可能已经习惯每个驱动器都有自己的盘符，主硬盘通常是 <code class="docutils literal notranslate"><span class="pre">C:</span></code>。类 Unix 系统不会这样拆分驱动器。相反，它们有一个统一的文件系统，各个驱动器可以附加（“挂载”）到文件系统中最合理的位置。<code class="docutils literal notranslate"><span class="pre">/</span></code> 目录（通常称为<strong>根</strong>目录）就是这个统一文件系统的根基。其他一切都在此基础上分叉，形成目录和子目录组成的树状结构。</p>
+<div class="warning admonition">
+<p class="admonition-title">多个“root”的含义</p>
+<p>尽管 <code class="docutils literal notranslate"><span class="pre">/</span></code> 目录有时被称为 <em>root</em> 目录，但“root”一词还有另一种含义。自 Unix 早期以来，<em>root</em> 也一直是超级用户的名称。</p>
+<p>顾名思义，超级用户拥有比普通用户更多的权限，因此一条输入错误的命令就可能轻易造成严重破坏。我们将在 <a class="reference internal" href="#the-command-line-and-the-superuser"><span class="std std-ref">命令行与超级用户</span></a> 中进一步了解超级用户账户。</p>
+<p>目前您只需知道，在 Linux 世界中“root”一词有多种含义，因此上下文很重要。</p>
+</div>
+<p>在根目录下，以下命令会将您移动到“home”目录（它是 <code class="docutils literal notranslate"><span class="pre">/</span></code> 的直接子目录）：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">home</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/home$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home
+</pre></div>
+</div>
+</div>
+<p>要向上进入父目录（在本例中是回到 <code class="docutils literal notranslate"><span class="pre">/</span></code>），请在切换目录时使用两个点（<code class="docutils literal notranslate"><span class="pre">..</span></code>）的特殊语法。请注意 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 和 <code class="docutils literal notranslate"><span class="pre">..</span></code> 之间的空格：与 DOS 不同，您不能只输入 <code class="docutils literal notranslate"><span class="pre">cd..</span></code> 作为一条命令。</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/home$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">..</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/
+</pre></div>
+</div>
+</div>
+<p>单独输入 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 是返回主目录的快捷方式：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home/user
+</pre></div>
+</div>
+</div>
+<p>如果您需要向上穿过多个层级的父目录，也可以多次使用 <code class="docutils literal notranslate"><span class="pre">..</span></code>：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">../..</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/
+</pre></div>
+</div>
+</div>
+<p>请注意，在上一个示例中，我们描述了一条穿越目录的路径。我们使用的路径含义是“从工作目录出发，移动到父目录，然后从这个新位置再次移动到父目录”。因此，如果我们想直接从主目录前往 <code class="docutils literal notranslate"><span class="pre">etc</span></code> 目录（它直接位于文件系统的根目录内），可以使用这种方法：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home/user
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">../../etc</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/etc
+</pre></div>
+</div>
+</div>
+</section>
+<section id="relative-and-absolute-paths">
+<h3>相对路径与绝对路径<a class="headerlink" href="#relative-and-absolute-paths" title="Link to this heading">¶</a></h3>
+<p>到目前为止，我们看过的大多数示例都使用<strong>相对</strong>路径。也就是说，您最终到达的位置取决于当前的工作目录。假设您想 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 进入 <code class="docutils literal notranslate"><span class="pre">etc</span></code> 文件夹。如果您已经在根目录中，那就可以正常工作：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">etc</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>etc
+</pre></div>
+</div>
+</div>
+<p>但如果您在主目录中呢？</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home/user
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">etc</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>bash: cd: etc: No such file or directory
+</pre></div>
+</div>
+</div>
+<p>您会看到一个错误。通过指定目录名或使用 <code class="docutils literal notranslate"><span class="pre">..</span></code> 来切换目录，其效果会因您的起始位置而异。该路径只有<em>相对于</em>您的工作目录才有意义。</p>
+<p>但我们已经见过两条<strong>绝对</strong>路径命令。无论您当前的工作目录是什么，它们的效果都相同。第一条是单独运行 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 直接前往主目录。第二条是使用 <code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/</span></code> 切换到根目录。实际上，任何以正斜杠开头的路径都是<em>绝对</em>路径。您可以把它理解为“切换到根目录，然后从那里沿着路线走”。这样我们就有了一个更简单的方法来切换到 <code class="docutils literal notranslate"><span class="pre">etc</span></code> 目录，无论我们当前在文件系统中的哪个位置：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/etc</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/etc
+</pre></div>
+</div>
+</div>
+<p>它还提供了另一种返回主目录的方法，甚至可以进入其中的文件夹。假设您想从磁盘上的任何位置直接前往 <code class="docutils literal notranslate"><span class="pre">Desktop</span></code> 文件夹（注意大写 <code class="docutils literal notranslate"><span class="pre">D</span></code>）。在下面的命令中，您需要将 <code class="docutils literal notranslate"><span class="pre">user</span></code> 替换为您自己的用户名。<code class="docutils literal notranslate"><span class="pre">whoami</span></code> 命令可以提醒您自己的用户名，以防您不确定：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">whoami</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>user
+</pre></div>
+</div>
+</div>
+<p>现在使用绝对路径前往您的 <code class="docutils literal notranslate"><span class="pre">Desktop</span></code> 目录：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/home/user/Desktop</span></code></span></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>如果您的系统语言不是英语，这个目录也会被<strong>翻译</strong>。例如，在法语系统上，您可能想改为进入 <code class="docutils literal notranslate"><span class="pre">/home/user/Bureau</span></code>。</p>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/home/user/Desktop$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home/user/Desktop
+</pre></div>
+</div>
+</div>
+<p>还有一个方便的快捷方式，它的作用相当于绝对路径。正如您所见，在路径开头使用 <code class="docutils literal notranslate"><span class="pre">/</span></code> 表示“从根目录开始”。在路径开头使用波浪号（<code class="docutils literal notranslate"><span class="pre">~</span></code>）同样表示“从我的主目录开始”。</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/home/user/Desktop$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">~</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home/user
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">~/Desktop</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~/Desktop$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">pwd</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>/home/user/Desktop
+</pre></div>
+</div>
+</div>
+<p>现在，提示符中那段奇怪的文字可能就有点意思了。您有没有注意到当您在文件系统中移动时它会发生变化？在 Ubuntu 系统上，它会显示您的用户名、计算机的网络名称以及当前工作目录。但如果您身处主目录中的某个位置，它会使用 <code class="docutils literal notranslate"><span class="pre">~</span></code> 作为缩写。让我们在文件系统中稍微逛一逛，并留意提示符的变化：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~/Desktop$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">~/Desktop</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~/Desktop$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/etc</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/etc$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/var/log</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/var/log$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">..</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/var$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span></code></span></div>
+</div>
+<p>您现在一定已经厌倦了只是在文件系统中转来转去，但在我们继续创建一些新文件夹和文件时，充分理解绝对路径和相对路径将会非常宝贵！</p>
+</section>
+</section>
+<section id="creating-folders-and-files">
+<h2>创建文件夹和文件<a class="headerlink" href="#creating-folders-and-files" title="Link to this heading">¶</a></h2>
+<p>在本节中，我们将创建一些真实的文件来进行操作。为了避免意外覆盖您的真实文件，我们首先会在远离主文件夹的地方创建一个新目录，作为一个更安全的实验环境：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">/tmp/tutorial</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/tmp/tutorial</span></code></span></div>
+</div>
+<p>请注意这里使用了绝对路径，以确保我们在 <code class="docutils literal notranslate"><span class="pre">/tmp</span></code> 内创建 <code class="docutils literal notranslate"><span class="pre">tutorial</span></code> 目录。如果开头没有正斜杠，<code class="docutils literal notranslate"><span class="pre">mkdir</span></code> 命令会尝试在当前工作目录中查找 <code class="docutils literal notranslate"><span class="pre">tmp</span></code> 目录，然后尝试在其中创建 <code class="docutils literal notranslate"><span class="pre">tutorial</span></code> 目录。如果找不到 <code class="docutils literal notranslate"><span class="pre">tmp</span></code> 目录，命令就会失败。</p>
+<p>如果您还没猜到，<code class="docutils literal notranslate"><span class="pre">mkdir</span></code> 是 ‘<strong>m</strong>a<strong>k</strong>e <strong>dir</strong>ectory’（创建目录）的缩写。现在我们已经安全地进入了测试区域（如果不确定，可以用 <code class="docutils literal notranslate"><span class="pre">pwd</span></code> 再检查一下），让我们创建几个子目录：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">dir1</span> <span class="pre">dir2</span> <span class="pre">dir3</span></code></span></div>
+</div>
+<p>那条命令有一点不太一样。到目前为止，我们只见过单独工作的命令（<code class="docutils literal notranslate"><span class="pre">cd</span></code>、<code class="docutils literal notranslate"><span class="pre">pwd</span></code>），或者后面跟一个项目的命令（<code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/</span></code>、<code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">~/Desktop</span></code>）。但这一次我们在 <code class="docutils literal notranslate"><span class="pre">mkdir</span></code> 命令后面加了三个东西。这些东西被称为<strong>参数</strong>或<strong>实参</strong>，不同的命令可以接受不同数量的参数。<code class="docutils literal notranslate"><span class="pre">mkdir</span></code> 命令至少需要一个参数，而 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 命令可以使用零个或一个参数，但不能更多。看看当您向命令传递错误数量的参数时会发生什么：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>mkdir: missing operand
+Try 'mkdir --help' for more information.
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/etc</span> <span class="pre">~/Desktop</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>bash: cd: too many arguments
+</pre></div>
+</div>
+</div>
+<p>回到我们的新目录。上面的命令将在我们的文件夹中创建三个新的子目录。让我们用 <code class="docutils literal notranslate"><span class="pre">ls</span></code>（<strong>l</strong>i<strong>s</strong>t，列出）命令来看看它们：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>dir1 dir2 dir3
+</pre></div>
+</div>
+</div>
+<p>请注意，<code class="docutils literal notranslate"><span class="pre">mkdir</span></code> 在一个目录中创建了所有文件夹。它<em>并没有</em>把 <code class="docutils literal notranslate"><span class="pre">dir3</span></code> 创建在 <code class="docutils literal notranslate"><span class="pre">dir1</span></code> 内的 <code class="docutils literal notranslate"><span class="pre">dir2</span></code> 内，也没有创建任何其他嵌套结构。但有时能够做到这一点很方便，而 <code class="docutils literal notranslate"><span class="pre">mkdir</span></code> 确实有一种办法：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">-p</span> <span class="pre">dir4/dir5/dir6</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>dir1  dir2  dir3  dir4
+</pre></div>
+</div>
+</div>
+<p>这一次您会看到列表中只新增了 <code class="docutils literal notranslate"><span class="pre">dir4</span></code>，因为 <code class="docutils literal notranslate"><span class="pre">dir5</span></code> 在它里面，而 <code class="docutils literal notranslate"><span class="pre">dir6</span></code> 又在 <code class="docutils literal notranslate"><span class="pre">dir5</span></code> 里面。稍后，我们将安装一个有用的工具来可视化这个结构，但您现在已有足够的知识来确认这一点：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">dir4</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial/dir4$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>dir5
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial/dir4$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">dir5</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial/dir4/dir5$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>dir6
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial/dir4/dir5$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">../..</span></code></span></div>
+</div>
+<p>我们使用的 <code class="docutils literal notranslate"><span class="pre">-p</span></code> 被称为<strong>选项</strong>或<strong>开关</strong>（在本例中，它的意思是“同时创建<strong>父</strong>目录”）。选项用于修改命令的运行方式，使单条命令能够以各种不同的方式行事。遗憾的是，由于历史和人性方面的一些怪癖，选项在不同的命令中可能采取不同的形式。您经常会看到它们是以连字符开头的单个字符（就像本例这样），或是以两个连字符开头的较长单词。单字符形式允许将多个选项组合在一起，不过并非所有命令都接受这种写法。更让人困惑的是，有些命令根本不明确标识它们的选项，某个东西是不是选项完全由参数顺序决定！您不必担心所有可能性，只需知道选项存在，并且可以采取多种不同形式。例如，以下命令的含义完全相同。请不要输入它们，这里只是为了演示：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">--parents</span> <span class="pre">--verbose</span> <span class="pre">dir4/dir5</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">-p</span> <span class="pre">--verbose</span> <span class="pre">dir4/dir5</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">-p</span> <span class="pre">-v</span> <span class="pre">dir4/dir5</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">-pv</span> <span class="pre">dir4/dir5</span></code></span></div>
+</div>
+<p>现在我们知道了如何通过将多个目录作为单独的参数传递给 <code class="docutils literal notranslate"><span class="pre">mkdir</span></code> 命令来创建多个目录。但假设我们想创建一个名称中带空格的目录呢？让我们试一试：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">another</span> <span class="pre">folder</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another  dir1  dir2  dir3  dir4  folder
+</pre></div>
+</div>
+</div>
+<p>您可能甚至不需要输入那条命令就能猜到会发生什么：创建两个新文件夹，一个叫 <code class="docutils literal notranslate"><span class="pre">another</span></code>，另一个叫 <code class="docutils literal notranslate"><span class="pre">folder</span></code>。如果您想在目录或文件名中使用空格，就需要对它们进行<strong>转义</strong>。别担心，没有人要越狱；<em>转义</em>（escaping）是一个计算机术语，指的是使用特殊代码告诉计算机以不同于常规的方式处理某些字符。输入以下命令，尝试用不同方式创建名称中带空格的文件夹：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">&quot;folder</span> <span class="pre">1&quot;</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">'folder</span> <span class="pre">2'</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">folder\</span> <span class="pre">3</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">&quot;folder</span> <span class="pre">4&quot;</span> <span class="pre">&quot;folder</span> <span class="pre">5&quot;</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">-p</span> <span class="pre">&quot;folder</span> <span class="pre">6&quot;/&quot;folder</span> <span class="pre">7&quot;</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another   dir2   dir4    'folder 1'  'folder 3'  'folder 5'
+dir1      dir3   folder  'folder 2'  'folder 4'  'folder 6'
+</pre></div>
+</div>
+</div>
+<p>尽管命令行<em>可以</em>用来处理名称中带空格的文件和文件夹，但需要用引号或反斜杠转义会让事情稍微麻烦一些。您常常仅凭文件名就能看出一个人是否经常使用命令行：他们往往会坚持使用字母和数字，并用下划线（<code class="docutils literal notranslate"><span class="pre">_</span></code>）或连字符（<code class="docutils literal notranslate"><span class="pre">-</span></code>）代替空格。</p>
+<section id="creating-files-using-redirection">
+<h3>使用重定向创建文件<a class="headerlink" href="#creating-files-using-redirection" title="Link to this heading">¶</a></h3>
+<p>我们的演示文件夹现在看起来已经满是目录了，但文件有些不足。我们来弥补一下：将命令的输出重定向，使其不再打印到屏幕上，而是写入一个新文件。首先，回想一下 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 命令当前显示的内容：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another   dir2   dir4    'folder 1'  'folder 3'  'folder 5'
+dir1      dir3   folder  'folder 2'  'folder 4'  'folder 6'
+</pre></div>
+</div>
+</div>
+<p>假设我们想把该命令的输出捕获为一个文本文件，以便查看或进一步处理。我们只需在命令行末尾加上大于号（<code class="docutils literal notranslate"><span class="pre">&gt;</span></code>），后面跟上要写入的文件名：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">&gt;</span> <span class="pre">output.txt</span></code></span></div>
+</div>
+<p>这一次屏幕上没有打印任何内容，因为输出被重定向到了我们的文件。如果您单独运行 <code class="docutils literal notranslate"><span class="pre">ls</span></code>，应该会看到 <code class="docutils literal notranslate"><span class="pre">output.txt</span></code> 文件已经创建。我们可以使用 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 命令查看它的内容：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">output.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another
+dir1
+dir2
+dir3
+dir4
+folder
+folder 1
+folder 2
+folder 3
+folder 4
+folder 5
+folder 6
+output.txt
+</pre></div>
+</div>
+</div>
+<p>好吧，它并不<em>完全</em>是之前屏幕上显示的内容，但它包含完全相同的数据，而且格式对于进一步处理更有用。</p>
+</section>
+<section id="cancelling-a-command">
+<h3>取消命令<a class="headerlink" href="#cancelling-a-command" title="Link to this heading">¶</a></h3>
+<p>如果您在命令中出了错，不带任何参数运行 <code class="docutils literal notranslate"><span class="pre">cat</span></code>，可能会让自己陷入一个小陷阱：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>hello
+hello
+quit
+quit
+Please close this app!
+Please close this app!
+</pre></div>
+</div>
+</div>
+<p>那里发生了什么？<code class="docutils literal notranslate"><span class="pre">cat</span></code> 程序持续运行，您输入的任何内容都会被原样抛回给您。原来 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 有一种特殊的交互模式。不过现在，我们只想停止它，继续我们的课程。</p>
+<p>每当您想取消正在运行的命令时，都可以按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">C</kbd></kbd>。这时会出现一段奇怪的文字，代表您的快捷键，然后命令就消失了：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>^C
+</pre></div>
+</div>
+</div>
+</section>
+<section id="copy-pasting">
+<h3>复制粘贴<a class="headerlink" href="#copy-pasting" title="Link to this heading">¶</a></h3>
+<p>现在您可能在想：如果 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">C</kbd></kbd> 取消命令，那我该如何<strong>复制粘贴</strong>呢？其实，<kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">V</kbd></kbd> 快捷键在终端中也有特殊含义，而且这两个快捷键在复制粘贴出现之前很久就已经标准化了。因此，您必须在终端中加上 <kbd class="kbd docutils literal notranslate">Shift</kbd>。</p>
+<p>试着用鼠标在终端中高亮选中内容。然后按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">Shift</kbd>-<kbd class="kbd docutils literal notranslate">C</kbd></kbd>。那段文本现在已在您的剪贴板中。转到您最喜欢的文本编辑器应用程序，用 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">V</kbd></kbd> 粘贴文本。那里不用加 <kbd class="kbd docutils literal notranslate">Shift</kbd>，因为它是一个普通的图形应用程序。</p>
+<p>将鼠标移到本教程中的某个终端块上。您会注意到右上角出现一个 <em>Copy</em>（复制）按钮。您可以复制该命令。要将其粘贴到终端中，您必须按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">Shift</kbd>-<kbd class="kbd docutils literal notranslate">V</kbd></kbd>。不过，请不要过度使用！自己输入命令能学到更多。</p>
+</section>
+<section id="adding-text-to-a-file">
+<h3>向文件添加文本<a class="headerlink" href="#adding-text-to-a-file" title="Link to this heading">¶</a></h3>
+<p>回到创建文本文件的话题。让我们看看另一个命令 <code class="docutils literal notranslate"><span class="pre">echo</span></code>：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;This</span> <span class="pre">is</span> <span class="pre">a</span> <span class="pre">test&quot;</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>This is a test
+</pre></div>
+</div>
+</div>
+<p>是的，<code class="docutils literal notranslate"><span class="pre">echo</span></code> 只是把它的参数原样打印出来（因此得名）。但把它与重定向结合起来，您就有了一种轻松创建小型测试文件的方法：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;This</span> <span class="pre">is</span> <span class="pre">a</span> <span class="pre">test&quot;</span> <span class="pre">&gt;</span> <span class="pre">test_1.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;This</span> <span class="pre">is</span> <span class="pre">a</span> <span class="pre">second</span> <span class="pre">test&quot;</span> <span class="pre">&gt;</span> <span class="pre">test_2.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;This</span> <span class="pre">is</span> <span class="pre">a</span> <span class="pre">third</span> <span class="pre">test&quot;</span> <span class="pre">&gt;</span> <span class="pre">test_3.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another   dir3    'folder 1'  'folder 4'   output.txt   test_3.txt
+dir1      dir4    'folder 2'  'folder 5'   test_1.txt
+dir2      folder  'folder 3'  'folder 6'   test_2.txt
+</pre></div>
+</div>
+</div>
+</section>
+<section id="linking-text-together">
+<h3>将文本连接在一起<a class="headerlink" href="#linking-text-together" title="Link to this heading">¶</a></h3>
+<p>您应该对每个文件运行 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 来检查它们的内容。但 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 不仅仅是一个文件查看器——它的名字来自 ‘con<strong>cat</strong>enate’（连接），意思是“链接在一起”。如果您向 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 传递多个文件名，它会将它们逐个输出，作为一个文本块：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">test_1.txt</span> <span class="pre">test_2.txt</span> <span class="pre">test_3.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>This is a test
+This is a second test
+This is a third test
+</pre></div>
+</div>
+</div>
+<p>当您想向单条命令传递多个文件名时，如果这些文件名称相似，有一些有用的快捷方式可以省去大量输入。问号（<code class="docutils literal notranslate"><span class="pre">?</span></code>）可用于表示文件名中的“任意单个字符”。星号（<code class="docutils literal notranslate"><span class="pre">*</span></code>）可用于表示“零个或多个字符”。它们有时被称为“通配符”字符。举几个例子可能有帮助，以下命令的作用完全相同：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">test_1.txt</span> <span class="pre">test_2.txt</span> <span class="pre">test_3.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">test_?.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">test_*</span></code></span></div>
+</div>
+<div class="warning admonition">
+<p class="admonition-title">还需要更多转义</p>
+<p>您可能已经猜到，这种能力也意味着您需要对名称中包含 <code class="docutils literal notranslate"><span class="pre">?</span></code> 或 <code class="docutils literal notranslate"><span class="pre">*</span></code> 字符的文件名进行转义。如果您想从命令行操作文件，最好避免在文件名中使用任何标点符号。</p>
+</div>
+<p>如果您查看 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 的输出，会注意到唯一以 <code class="docutils literal notranslate"><span class="pre">t</span></code> 开头的文件或文件夹就是我们刚刚创建的三个测试文件，因此您甚至可以将最后那条命令进一步简化为 <code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">t*</span></code>，意思是“连接所有以 <code class="docutils literal notranslate"><span class="pre">t</span></code> 开头、后跟零个或多个其他字符的文件”。让我们利用这个能力将所有文件合并成一个新文件，然后查看它：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">t*</span> <span class="pre">&gt;</span> <span class="pre">combined.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">combined.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>This is a test
+This is a second test
+This is a third test
+</pre></div>
+</div>
+</div>
+<p>您认为如果我们再次运行这两条命令会发生什么？计算机会因为文件已存在而报错吗？它会把文本追加到文件中，使其包含两份副本吗？还是会完全替换它？请试一试，看看会发生什么。不过，为了避免再次输入命令，您可以使用 <kbd class="kbd docutils literal notranslate">Up</kbd> 和 <kbd class="kbd docutils literal notranslate">Down</kbd> 键在使用过的命令历史中来回移动。按几次 <kbd class="kbd docutils literal notranslate">Up</kbd> 来到第一条 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 命令，按 <kbd class="kbd docutils literal notranslate">Enter</kbd> 运行它，然后再重复一次来到第二条。</p>
+<p>如您所见，文件看起来没什么变化。这并不是因为它没有被改动，而是因为 shell 在将 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 命令的输出写入文件之前会先清除文件的全部内容。因此，在使用重定向时要格外小心，确保不要意外覆盖您需要的文件。如果您想追加而不是替换文件内容，请把大于号写两次：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">t*</span> <span class="pre">&gt;&gt;</span> <span class="pre">combined.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;I've</span> <span class="pre">appended</span> <span class="pre">a</span> <span class="pre">line!&quot;</span> <span class="pre">&gt;&gt;</span> <span class="pre">combined.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">combined.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>This is a test
+This is a second test
+This is a third test
+This is a test
+This is a second test
+This is a third test
+I've appended a line!
+</pre></div>
+</div>
+</div>
+<p>使用 <kbd class="kbd docutils literal notranslate">Up</kbd> 键来方便地重复执行第一条 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 命令几次，或许再添加几条随意的 <code class="docutils literal notranslate"><span class="pre">echo</span></code> 命令，直到您的文本文档变得非常大，以至于用 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 显示时无法一次全部显示在终端中。为了查看整个文件，我们现在需要使用另一个程序，称为<strong>分页器</strong>（因为它一次显示文件的一“页”）。过去的标准分页器叫作 <code class="docutils literal notranslate"><span class="pre">more</span></code>，因为它会在每页底部显示一行 <code class="docutils literal notranslate"><span class="pre">--More--</span></code> 文字，表示您还没有读完。如今有一个好得多的分页器可供您使用：由于它取代了 <code class="docutils literal notranslate"><span class="pre">more</span></code>，程序员们决定把它叫做 <code class="docutils literal notranslate"><span class="pre">less</span></code>。</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">less</span> <span class="pre">combined.txt</span></code></span></div>
+</div>
+<p>使用 <code class="docutils literal notranslate"><span class="pre">less</span></code> 查看文件时，您可以使用 <kbd class="kbd docutils literal notranslate">Up</kbd>、<kbd class="kbd docutils literal notranslate">Down</kbd>、<kbd class="kbd docutils literal notranslate">PageUp</kbd>、<kbd class="kbd docutils literal notranslate">PageDown</kbd>、<kbd class="kbd docutils literal notranslate">Home</kbd> 和 <kbd class="kbd docutils literal notranslate">End</kbd> 键在文件中移动。试一试，看看它们之间的区别。查看完文件后，按 <kbd class="kbd docutils literal notranslate">q</kbd> <strong>退</strong>出 <code class="docutils literal notranslate"><span class="pre">less</span></code>，返回命令行。</p>
+</section>
+<section id="a-note-about-case">
+<h3>关于大小写的说明<a class="headerlink" href="#a-note-about-case" title="Link to this heading">¶</a></h3>
+<p>Unix 系统区分大小写，也就是说，它们认为 <code class="docutils literal notranslate"><span class="pre">A.txt</span></code> 和 <code class="docutils literal notranslate"><span class="pre">a.txt</span></code> 是两个不同的文件。如果您运行以下各行，最终会得到三个文件：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;Lower</span> <span class="pre">case&quot;</span> <span class="pre">&gt;</span> <span class="pre">a.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;Upper</span> <span class="pre">case&quot;</span> <span class="pre">&gt;</span> <span class="pre">A.TXT</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">echo</span> <span class="pre">&quot;Mixed</span> <span class="pre">case&quot;</span> <span class="pre">&gt;</span> <span class="pre">A.txt</span></code></span></div>
+</div>
+<p>通常您应该尽量避免创建名称仅大小写不同的文件和文件夹。这不仅有助于避免混淆，还能防止在不同操作系统上工作时出现问题。例如，Windows 是大小写<em>不敏感</em>的，因此它会把上面三个文件名都视为同一个文件，可能导致数据丢失或其他问题。</p>
+<p>您可能想干脆按下 <kbd class="kbd docutils literal notranslate">CapsLock</kbd> 键，让所有文件名都使用大写。但绝大多数 shell 命令都是小写的，因此您在输入时会频繁地开关它。大多数经验丰富的命令行用户倾向于让文件名和目录名主要使用小写，这样他们几乎不必担心文件名冲突，也不必纠结名称中每个字母该用大写还是小写。</p>
+<div class="note admonition">
+<p class="admonition-title">良好的命名习惯</p>
+<p>当您同时考虑大小写敏感性和转义时，一条好的经验法则是：让文件名全部使用小写，只包含字母、数字、下划线和连字符。对于文件，通常末尾还会有一个点和几个字符来表明文件类型（称为“文件扩展名”）。这条准则可能看起来有些限制，但如果您最终经常使用命令行，您会庆幸自己坚持了这种模式。</p>
+</div>
+</section>
+</section>
+<section id="moving-and-manipulating-files">
+<h2>移动和操作文件<a class="headerlink" href="#moving-and-manipulating-files" title="Link to this heading">¶</a></h2>
+<p>现在我们已经有了一些文件，让我们看看您可能需要对其执行的那类日常任务。在实践中，当您想移动、重命名或删除一两个文件时，您很可能仍会使用图形程序，但了解如何通过命令行完成这些操作，对于批量更改或文件分散在不同文件夹中的情况会很有用。此外，您还会在此过程中学到更多命令行的知识。</p>
+<p>让我们首先使用 <code class="docutils literal notranslate"><span class="pre">mv</span></code>（<strong>m</strong>o<strong>v</strong>e，移动）命令将 <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code> 文件放入 <code class="docutils literal notranslate"><span class="pre">dir1</span></code> 目录：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">combined.txt</span> <span class="pre">dir1</span></code></span></div>
+</div>
+<p>您可以通过以下方式确认任务已完成：使用 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 查看该文件已不在工作目录中，然后 <code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">dir1</span></code> 切换到 <code class="docutils literal notranslate"><span class="pre">dir1</span></code>，<code class="docutils literal notranslate"><span class="pre">ls</span></code> 查看它在那里，然后 <code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">..</span></code> 将工作目录移回原处。或者，您可以直接将路径传递给 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 命令，省去大量输入，直接得到您想要的确认结果：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">dir1</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>combined.txt
+</pre></div>
+</div>
+</div>
+<p>现在假设该文件终究不该放在 <code class="docutils literal notranslate"><span class="pre">dir1</span></code> 中。让我们把它移回工作目录。我们可以 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 进入 <code class="docutils literal notranslate"><span class="pre">dir1</span></code>，然后使用 <code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">combined.txt</span> <span class="pre">..</span></code> 表示“将 <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code> 移到父目录”。但我们可以使用另一个路径快捷方式，完全不必切换目录。正如两个点（<code class="docutils literal notranslate"><span class="pre">..</span></code>）代表父目录一样，单个点（<code class="docutils literal notranslate"><span class="pre">.</span></code>）可以用来代表当前工作目录。因为我们知道 <code class="docutils literal notranslate"><span class="pre">dir1</span></code> 中只有一个文件，所以也可以直接用 <code class="docutils literal notranslate"><span class="pre">*</span></code> 匹配该目录中的任何文件名，再省几次按键。因此，将文件移回工作目录的命令就变成了这样（注意点前面的空格，这里向 <code class="docutils literal notranslate"><span class="pre">mv</span></code> 传递了<em>两个</em>参数）：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">dir1/*</span> <span class="pre">.</span></code></span></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">mv</span></code> 命令还允许我们一次移动多个文件。如果您传递两个以上的参数，最后一个会被视为目标目录，其余则被视为要移动的文件（或目录）。让我们用一条命令将 <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code>、所有 <code class="docutils literal notranslate"><span class="pre">test_n.txt</span></code> 文件和 <code class="docutils literal notranslate"><span class="pre">dir3</span></code> 移动到 <code class="docutils literal notranslate"><span class="pre">dir2</span></code> 中。这里涉及的内容稍多一点，但如果您逐个查看每个参数，应该能弄清楚发生了什么：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">combined.txt</span> <span class="pre">test_*</span> <span class="pre">dir3</span> <span class="pre">dir2</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another   dir2   folder     'folder 2'  'folder 4'  'folder 6'
+dir1      dir4  'folder 1'  'folder 3'  'folder 5'   output.txt
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">dir2</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>combined.txt  dir3  test_1.txt  test_2.txt  test_3.txt
+</pre></div>
+</div>
+</div>
+<p>现在 <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code> 已移到 <code class="docutils literal notranslate"><span class="pre">dir2</span></code> 中，如果我们又觉得它放错地方了怎么办？它不该放在 <code class="docutils literal notranslate"><span class="pre">dir2</span></code>，而应放在 <code class="docutils literal notranslate"><span class="pre">dir6</span></code> 中，也就是 <code class="docutils literal notranslate"><span class="pre">dir4</span></code> 里 <code class="docutils literal notranslate"><span class="pre">dir5</span></code> 里面的那个目录。凭借我们现在掌握的路径知识，这也不成问题：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">dir2/combined.txt</span> <span class="pre">dir4/dir5/dir6</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">dir2</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>dir3  test_1.txt  test_2.txt  test_3.txt
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">dir4/dir5/dir6</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>combined.txt
+</pre></div>
+</div>
+</div>
+<p>请注意，我们的 <code class="docutils literal notranslate"><span class="pre">mv</span></code> 命令让我们将文件从一个目录移动到另一个目录，即使我们的工作目录完全是另一个地方。这是命令行的一个强大特性：无论您身处文件系统中的哪个位置，都可以操作完全不同位置的文件和文件夹。</p>
+<p>既然我们似乎经常使用（和移动）那个文件，也许我们应该在工作目录中保留一份<strong>副本</strong>。正如 <code class="docutils literal notranslate"><span class="pre">mv</span></code> 命令移动文件一样，<code class="docutils literal notranslate"><span class="pre">cp</span></code> 命令<strong>复</strong>制文件（同样，注意点前面的空格）：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cp</span> <span class="pre">dir4/dir5/dir6/combined.txt</span> <span class="pre">.</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">dir4/dir5/dir6</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>combined.txt
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another        dir2    'folder 1'  'folder 4'   output.txt
+combined.txt   dir4    'folder 2'  'folder 5'
+dir1           folder  'folder 3'  'folder 6'
+</pre></div>
+</div>
+</div>
+<p>很好！现在让我们再创建该文件的一个副本，放在工作目录中，但使用不同的名称。我们可以再次使用 <code class="docutils literal notranslate"><span class="pre">cp</span></code> 命令，不过这次不是把目录路径作为最后一个参数，而是给它一个新文件名：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cp</span> <span class="pre">combined.txt</span> <span class="pre">backup_combined.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another               dir1   folder     'folder 3'  'folder 6'
+backup_combined.txt   dir2  'folder 1'  'folder 4'   output.txt
+combined.txt          dir4  'folder 2'  'folder 5'
+</pre></div>
+</div>
+</div>
+<p>这还不错，但备份名称也许可以取得更好。为什么不<strong>重命名</strong>它，使其在排序列表中始终紧挨着原始文件呢？传统的 Unix 命令行将重命名视为将文件从一个名称<em>移动</em>到另一个名称，因此我们的老朋友 <code class="docutils literal notranslate"><span class="pre">mv</span></code> 就是该用的命令。在这种情况下，您只需指定两个参数：要重命名的文件，以及您希望使用的新名称。</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">backup_combined.txt</span> <span class="pre">combined_backup.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another               dir1   folder     'folder 3'  'folder 6'
+combined_backup.txt   dir2  'folder 1'  'folder 4'   output.txt
+combined.txt          dir4  'folder 2'  'folder 5'
+</pre></div>
+</div>
+</div>
+<p>这也适用于目录，让我们能够整理之前创建的那些名称中带空格的棘手目录。为了避免在第一条命令之后重新输入每条命令，请使用 <kbd class="kbd docutils literal notranslate">UpArrow</kbd> 键调出历史记录中的上一条命令。然后，您可以在运行之前编辑命令：用箭头键左右移动光标，用 <kbd class="kbd docutils literal notranslate">Backspace</kbd> 删除左侧的字符，或用 <kbd class="kbd docutils literal notranslate">Delete</kbd> 删除光标所在的字符。最后，在相应位置输入新字符，完成后按 <kbd class="kbd docutils literal notranslate">Enter</kbd> 或 <kbd class="kbd docutils literal notranslate">Return</kbd> 运行命令。请确保更改这些行中每次出现的数字。</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">&quot;folder</span> <span class="pre">1&quot;</span> <span class="pre">folder_1</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">&quot;folder</span> <span class="pre">2&quot;</span> <span class="pre">folder_2</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">&quot;folder</span> <span class="pre">3&quot;</span> <span class="pre">folder_3</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">&quot;folder</span> <span class="pre">4&quot;</span> <span class="pre">folder_4</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">&quot;folder</span> <span class="pre">5&quot;</span> <span class="pre">folder_5</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">&quot;folder</span> <span class="pre">6&quot;</span> <span class="pre">folder_6</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another              dir1  folder    folder_3  folder_6
+combined_backup.txt  dir2  folder_1  folder_4  output.txt
+combined.txt         dir4  folder_2  folder_5
+</pre></div>
+</div>
+</div>
+<section id="deleting-files-and-folders">
+<h3>删除文件和文件夹<a class="headerlink" href="#deleting-files-and-folders" title="Link to this heading">¶</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>在下一节中，我们将开始删除文件和文件夹。为了绝对确保您不会意外删除主文件夹中的任何内容，请使用 <code class="docutils literal notranslate"><span class="pre">pwd</span></code> 命令再次确认您仍在 <code class="docutils literal notranslate"><span class="pre">/tmp/tutorial</span></code> 目录中，然后再继续。</p>
+</div>
+<p>现在我们知道如何移动、复制和重命名文件和目录了。不过，鉴于这些只是测试文件，我们也许并不真的需要 <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code> 的三个不同副本。让我们用 <code class="docutils literal notranslate"><span class="pre">rm</span></code>（<strong>r</strong>e<strong>m</strong>ove，删除）命令稍作清理：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">dir4/dir5/dir6/combined.txt</span> <span class="pre">combined_backup.txt</span></code></span></div>
+</div>
+<p>也许我们还应该删除一些多余的目录：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">folder_*</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>rm: cannot remove 'folder_1': Is a directory
+rm: cannot remove 'folder_2': Is a directory
+rm: cannot remove 'folder_3': Is a directory
+rm: cannot remove 'folder_4': Is a directory
+rm: cannot remove 'folder_5': Is a directory
+rm: cannot remove 'folder_6': Is a directory
+</pre></div>
+</div>
+</div>
+<p>那里发生了什么？原来 <code class="docutils literal notranslate"><span class="pre">rm</span></code> 确实有一张小小的安全网。当然，您可以用它在一条命令中删除目录中的每一个文件，瞬间抹掉成千上万个文件且无法恢复。但它不会让您删除目录。我<em>想</em>这确实有助于防止您意外再删除成千上万个文件，但对于这样一条破坏性如此之强的命令来说，连删除空目录都推三阻四，似乎有点小家子气。幸运的是，有一个 <code class="docutils literal notranslate"><span class="pre">rmdir</span></code>（<strong>r</strong>e<strong>m</strong>ove <strong>dir</strong>ectory，删除目录）命令可以代劳：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">rmdir</span> <span class="pre">folder_*</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>rmdir: failed to remove 'folder_6': Directory not empty
+</pre></div>
+</div>
+</div>
+<p>这下好一些了，但仍然有错误。如果您运行 <code class="docutils literal notranslate"><span class="pre">ls</span></code>，会看到大多数文件夹都已消失，但 <code class="docutils literal notranslate"><span class="pre">folder_6</span></code> 仍然还在。您可能记得，<code class="docutils literal notranslate"><span class="pre">folder_6</span></code> 里面还有一个 <code class="docutils literal notranslate"><span class="pre">folder</span> <span class="pre">7</span></code>，而 <code class="docutils literal notranslate"><span class="pre">rmdir</span></code> 只会删除空文件夹。这同样是一张小小的安全网，防止您在本不打算删除的情况下意外删除一个装满文件的文件夹。</p>
+<p>然而在这种情况下，我们<em>确实</em>是想删除它。给 <code class="docutils literal notranslate"><span class="pre">rm</span></code> 或 <code class="docutils literal notranslate"><span class="pre">rmdir</span></code> 命令添加选项，就能让我们在没有安全网保护的情况下执行危险操作！对于 <code class="docutils literal notranslate"><span class="pre">rmdir</span></code>，我们可以添加 <code class="docutils literal notranslate"><span class="pre">-p</span></code> 开关，让它同时删除父目录。可以把它看作 <code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">-p</span></code> 的对应操作。因此，如果您运行 <code class="docutils literal notranslate"><span class="pre">rmdir</span> <span class="pre">-p</span> <span class="pre">dir1/dir2/dir3</span></code>，它会先删除 <code class="docutils literal notranslate"><span class="pre">dir3</span></code>，然后删除 <code class="docutils literal notranslate"><span class="pre">dir2</span></code>，最后删除 <code class="docutils literal notranslate"><span class="pre">dir1</span></code>。不过，它仍遵循 <code class="docutils literal notranslate"><span class="pre">rmdir</span></code> 只删除空目录的常规规则，所以例如如果 <code class="docutils literal notranslate"><span class="pre">dir1</span></code> 中还有一个文件，那么只会删除 <code class="docutils literal notranslate"><span class="pre">dir3</span></code> 和 <code class="docutils literal notranslate"><span class="pre">dir2</span></code>。</p>
+<p>一种更常见的做法是，当您真的、<em>真的</em>确定要删除整个目录及其中的所有内容时，使用 <code class="docutils literal notranslate"><span class="pre">-r</span></code> 开关告诉 <code class="docutils literal notranslate"><span class="pre">rm</span></code> 以<strong>递归</strong>方式工作，这样它就会很乐意地同时删除文件夹和文件。考虑到这一点，下面是删除那个讨厌的 <code class="docutils literal notranslate"><span class="pre">folder_6</span></code> 及其内部子目录的命令：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">-r</span> <span class="pre">folder_6</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another  combined.txt  dir1  dir2  dir4  folder  output.txt
+</pre></div>
+</div>
+</div>
+<p>请记住：尽管 <code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">-r</span></code> 快捷方便，但也很危险。最安全的做法是显式删除文件以清空目录，然后用 <code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">..</span></code> 切换到父目录，再使用 <code class="docutils literal notranslate"><span class="pre">rmdir</span></code> 将其删除。</p>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>与图形界面不同，<code class="docutils literal notranslate"><span class="pre">rm</span></code> 不会把文件移到名为“<strong>回收站</strong>”之类的文件夹中。相反，它会完全、彻底且不可逆地删除它们。您需要格外小心与 <code class="docutils literal notranslate"><span class="pre">rm</span></code> 一起使用的参数，确保只删除您打算删除的文件。</p>
+<p>使用通配符时要特别小心，因为很容易意外删除比预期更多的文件。命令中一个多余的空格字符就可能完全改变其含义：<code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">t*</span></code> 表示“删除所有以 <code class="docutils literal notranslate"><span class="pre">t</span></code> 开头的文件”，而 <code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">t</span> <span class="pre">*</span></code> 表示“删除文件 <code class="docutils literal notranslate"><span class="pre">t</span></code> 以及任何名称由零个或多个字符组成的文件，也就是该目录中的所有内容！”</p>
+<p>如果您有任何不确定，请使用 <code class="docutils literal notranslate"><span class="pre">rm</span></code> 的 <code class="docutils literal notranslate"><span class="pre">-i</span></code>（<strong>i</strong>nteractive，交互式）选项，它会提示您确认每个文件的删除；输入 <code class="docutils literal notranslate"><span class="pre">Y</span></code> 删除，输入 <code class="docutils literal notranslate"><span class="pre">N</span></code> 保留，按 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">C</kbd></kbd> 完全停止操作。</p>
+</div>
+</section>
+</section>
+<section id="a-bit-of-plumbing">
+<h2>一些管道知识<a class="headerlink" href="#a-bit-of-plumbing" title="Link to this heading">¶</a></h2>
+<p>如今的计算机和手机拥有我们 70 年代的终端用户根本无法想象的图形和音频能力。然而，文本仍然是组织和分类文件的一种手段。无论是文件名本身、手机拍摄照片中嵌入的 GPS 坐标，还是音频文件中存储的元数据，文本在计算的方方面面仍然扮演着至关重要的角色。幸运的是，Linux 命令行包含一些强大的文本内容处理工具，以及将这些工具连接起来、构建出功能更强大工具的方法。</p>
+<p>让我们从一个简单的问题开始。您的 <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code> 文件中有多少行？<code class="docutils literal notranslate"><span class="pre">wc</span></code>（<strong>w</strong>ord <strong>c</strong>ount，单词计数）命令可以告诉我们，使用 <code class="docutils literal notranslate"><span class="pre">-l</span></code> 开关表示我们只需要行数（它也可以计算字符数，以及顾名思义计算单词数）：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">wc</span> <span class="pre">-l</span> <span class="pre">combined.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>7 combined.txt
+</pre></div>
+</div>
+</div>
+<p>同样地，如果您想知道主目录中有多少个文件和文件夹，然后顺手清理一下，可以这样做：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">~</span> <span class="pre">&gt;</span> <span class="pre">file_list.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">wc</span> <span class="pre">-l</span> <span class="pre">file_list.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>9 file_list.txt
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">file_list.txt</span></code></span></div>
+</div>
+<p>这种方法可行，但为了保存 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 的输出而创建一个临时文件，然后仅仅两行之后就把它删掉，似乎有点小题大做。幸运的是，Unix 命令行提供了一个快捷方式，让您无需创建临时文件：将一条命令的输出（称为<strong>标准输出</strong>或 STDOUT）直接作为另一条命令的输入（<strong>标准输入</strong>或 STDIN）。这就像是您在一条命令的输出和下一条命令的输入之间连接了一根管道，以至于这个过程实际上被称为将数据从一条命令<strong>管道传递</strong>（piping）到另一条命令。以下是将 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 命令的输出通过管道传递给 <code class="docutils literal notranslate"><span class="pre">wc</span></code> 的方法：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">~</span> <span class="pre">|</span> <span class="pre">wc</span> <span class="pre">-l</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>9
+</pre></div>
+</div>
+</div>
+<p>请注意，这里没有创建临时文件，也不需要指定文件名。管道完全在内存中运行，如果您没有为大多数 Unix 命令行工具指定要操作的文件，它们会期望从管道接收输入。看看上面那一行，您可以看到它是两条命令，<code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">~</span></code>（列出主目录的内容）和 <code class="docutils literal notranslate"><span class="pre">wc</span> <span class="pre">-l</span></code>（统计行数），由一个竖线字符（<code class="docutils literal notranslate"><span class="pre">|</span></code>）分隔。这种将一条命令通过管道传递给另一条命令的过程非常常用，因此这个字符本身常被称为 <em>pipe</em>（管道）字符，所以如果您看到这个术语，现在就知道它指的就是竖线。</p>
+<p>请注意，管道字符两侧的空格并不重要，我们加空格是为了清晰，但以下命令同样有效，这次是告诉我们 <code class="docutils literal notranslate"><span class="pre">/etc</span></code> 目录中有多少个项目：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">/etc|wc</span> <span class="pre">-l</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>268
+</pre></div>
+</div>
+</div>
+<p>呼！文件可真不少。如果我们想把它们全部列出来，显然会超过一屏。正如我们之前所发现的，当一条命令产生大量输出时，最好使用 <code class="docutils literal notranslate"><span class="pre">less</span></code> 来查看，而这条建议在使用管道时同样适用（记得按 <code class="docutils literal notranslate"><span class="pre">q</span></code> 退出）：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">/etc</span> <span class="pre">|</span> <span class="pre">less</span></code></span></div>
+</div>
+<p>回到我们自己的文件，我们知道如何获取 <code class="docutils literal notranslate"><span class="pre">combined.txt</span></code> 的行数，但考虑到它是通过多次连接相同文件而创建的，我想知道其中有多少个不重复的行？Unix 有一个命令 <code class="docutils literal notranslate"><span class="pre">uniq</span></code>，它只会输出文件中的不重复行。因此我们需要用 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 把文件内容输出并通过管道传给 <code class="docutils literal notranslate"><span class="pre">uniq</span></code>。但我们只想要行数，所以还需要使用 <code class="docutils literal notranslate"><span class="pre">wc</span></code>。幸运的是，命令行不会限制您一次只能使用一个管道，因此我们可以按需要继续串联任意多条命令：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">combined.txt</span> <span class="pre">|</span> <span class="pre">uniq</span> <span class="pre">|</span> <span class="pre">wc</span> <span class="pre">-l</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>7
+</pre></div>
+</div>
+</div>
+<p>那一行得到的结果可能与文件中的总行数相当接近，甚至完全一样。这肯定不对吧？去掉最后一个管道，看看命令的输出，以便更好地理解发生了什么。如果您的文件很长，您可能想通过管道传给 <code class="docutils literal notranslate"><span class="pre">less</span></code>，以便更容易查看：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">combined.txt</span> <span class="pre">|</span> <span class="pre">uniq</span> <span class="pre">|</span> <span class="pre">less</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>This is a test
+This is a second test
+This is a third test
+This is a test
+This is a second test
+This is a third test
+I've appended a line!
+</pre></div>
+</div>
+</div>
+<p>看来我们的重复行中只有很少几行（如果有的话）被删除了。要理解原因，我们需要查看 <code class="docutils literal notranslate"><span class="pre">uniq</span></code> 命令的<strong>文档</strong>。大多数命令行工具都附带一份简短（有时并不那么简短）的使用手册，可通过 <code class="docutils literal notranslate"><span class="pre">man</span></code>（<strong>man</strong>ual，手册）命令访问。其输出会自动通过管道传给您的分页器（通常是 <code class="docutils literal notranslate"><span class="pre">less</span></code>），因此您可以在输出中来回移动，完成后按 <code class="docutils literal notranslate"><span class="pre">q</span></code>：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">man</span> <span class="pre">uniq</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>UNIQ(1)                  User Commands                  UNIQ(1)
+
+NAME
+       uniq - report or omit repeated lines
+
+SYNOPSIS
+       uniq [OPTION]... [INPUT [OUTPUT]]
+
+DESCRIPTION
+       Filter  adjacent  matching lines from INPUT (or standard
+       input), writing to OUTPUT (or standard output).
+
+       With no options, matching lines are merged to the  first
+       occurrence.
+...
+</pre></div>
+</div>
+</div>
+<p>由于这类文档是通过 <code class="docutils literal notranslate"><span class="pre">man</span></code> 命令访问的，您会听到它被称为“man 手册页”（man page），例如“查看 man 手册页了解更多详情”。man 手册页的格式通常很简洁，可以将其视为命令的快速概览，而不是完整的教程。它们通常非常技术化，但您通常可以跳过大部分内容，只查找您正在使用的选项或参数的详细信息。</p>
+<p><code class="docutils literal notranslate"><span class="pre">uniq</span></code> 的 man 手册页就是一个典型例子：它以一行简短的命令描述开头，接着是如何使用的概要，然后详细描述每个选项或参数。但尽管 man 手册页非常宝贵，它们也可能晦涩难懂。最好在您需要回忆某个特定开关或参数时使用它们，而不是把它们当作学习如何使用命令行的通用资源。尽管如此，<code class="docutils literal notranslate"><span class="pre">man</span> <span class="pre">uniq</span></code> 的 <em>DESCRIPTION</em>（描述）部分第一行确实回答了为什么重复行没有被删除的问题：它只对<em>相邻</em>的匹配行有效。</p>
+<p>那么问题来了，如何重新排列文件中的行，使重复项位于相邻行？如果我们按字母顺序对文件内容进行<strong>排序</strong>，就能达到目的。Unix 提供了一个 <code class="docutils literal notranslate"><span class="pre">sort</span></code> 命令正是用来做这件事的。快速查看 <code class="docutils literal notranslate"><span class="pre">man</span> <span class="pre">sort</span></code> 可以看到，我们可以直接将文件名传递给该命令，那就看看它会对我们的文件做什么：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sort</span> <span class="pre">combined.txt</span> <span class="pre">|</span> <span class="pre">less</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>I've appended a line!
+This is a second test
+This is a second test
+This is a test
+This is a test
+This is a third test
+This is a third test
+</pre></div>
+</div>
+</div>
+<p>各行已经重新排序，现在适合直接通过管道传给 <code class="docutils literal notranslate"><span class="pre">uniq</span></code>。我们终于可以完成统计文件中不重复行数的任务了：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sort</span> <span class="pre">combined.txt</span> <span class="pre">|</span> <span class="pre">uniq</span> <span class="pre">|</span> <span class="pre">wc</span> <span class="pre">-l</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>4
+</pre></div>
+</div>
+</div>
+<p>如您所见，将数据从一条命令通过管道传给另一条命令、构建起长长的命令链来操作数据，是一种强大的工具，它还能减少对临时文件的需求，并为您节省<em>大量</em>输入。因此，您会看到它在命令行中相当常用。一长串命令乍看之下可能令人生畏，但请记住，即使是最长的命令链也可以拆分成单条命令（并查看它们的 man 手册页），以便更好地理解它在做什么。</p>
+<div class="note admonition">
+<p class="admonition-title">更多手册</p>
+<p>大多数 Linux 命令行工具都包含 man 手册页。试着简要看一下您已经遇到过的某些命令的手册页：<code class="docutils literal notranslate"><span class="pre">man</span> <span class="pre">ls</span></code>、<code class="docutils literal notranslate"><span class="pre">man</span> <span class="pre">cp</span></code>、<code class="docutils literal notranslate"><span class="pre">man</span> <span class="pre">rmdir</span></code> 等等。甚至 man 程序本身也有 man 手册页，当然，是用 <code class="docutils literal notranslate"><span class="pre">man</span> <span class="pre">man</span></code> 访问的。</p>
+</div>
+</section>
+<section id="the-command-line-and-the-superuser">
+<span id="id2"></span><h2>命令行与超级用户<a class="headerlink" href="#the-command-line-and-the-superuser" title="Link to this heading">¶</a></h2>
+<p>学习一些命令行基础的一个很好的理由是，网上的说明往往更倾向于使用 shell 命令而不是图形界面。当这些说明要求对您的机器所做的更改超出修改主目录中几个文件的范围时，您不可避免地会遇到需要以机器管理员（在 Unix 行话中称为<strong>超级用户</strong>）身份运行的命令。在您开始运行从互联网某个阴暗角落找到的任意命令之前，值得了解以管理员身份运行的后果，以及如何识别那些需要管理员权限的说明，以便更好地判断它们是否安全可运行。</p>
+<section id="the-old-school-approach">
+<h3>老派做法<a class="headerlink" href="#the-old-school-approach" title="Link to this heading">¶</a></h3>
+<p>顾名思义，超级用户就是拥有超级权限的用户。在较旧的系统中，它是一个真实的用户，拥有真实的用户名（几乎总是 <strong>root</strong>），只要您知道密码就可以登录。至于那些超级权限：<em>root</em> 可以修改或删除系统上任何目录中的任何文件，无论这些文件属于谁；<em>root</em> 可以重写防火墙规则，或启动可能使机器面临攻击风险的网络服务；即使其他人仍在使用，<em>root</em> 也可以关闭机器。简而言之，<em>root</em> 几乎可以做<em>任何事</em>，能轻而易举地绕过通常用来防止用户越界的安全保障。</p>
+<p>当然，以 <em>root</em> 身份登录的人和其他任何人一样也会犯错。计算历史的编年史中充满了输错命令而导致整个文件系统被删除或杀死关键服务器的故事。此外还存在恶意攻击的可能性：如果用户以 <em>root</em> 身份登录后离开座位，心怀不满的同事想趁机上机捣乱并不太难。尽管如此，人性就是如此，多年来许多管理员都曾因将 <em>root</em> 用作主要甚至唯一账户而犯错。</p>
+<div class="warning admonition">
+<p class="admonition-title">不要使用 root 账户</p>
+<p>如果有人要求您启用 <em>root</em> 账户，或以 <em>root</em> 身份登录，请非常怀疑他们的意图。</p>
+</div>
+</section>
+<section id="a-security-improvement">
+<h3>一项安全性改进<a class="headerlink" href="#a-security-improvement" title="Link to this heading">¶</a></h3>
+<p>为了减少这些问题，许多 Linux 发行版开始鼓励使用 <code class="docutils literal notranslate"><span class="pre">su</span></code> 命令。它的名称被解释为 ‘<strong>s</strong>uper<strong>u</strong>ser’（超级用户）或 ‘<strong>s</strong>witch <strong>u</strong>ser’（切换用户）的缩写，允许您切换到机器上的另一个用户，而无需注销并重新登录。不带参数使用时，它假定您想切换到 <em>root</em> 用户（因此有了名称的第一种解释），但您可以向它传递用户名，以便切换到特定的用户账户（第二种解释）。通过鼓励使用 <code class="docutils literal notranslate"><span class="pre">su</span></code>，目的是说服管理员将大部分时间用于普通账户，只在需要时才切换到超级用户账户，然后尽快使用 <code class="docutils literal notranslate"><span class="pre">exit</span></code> 命令（或 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">D</kbd></kbd> 快捷键）回到用户级账户。</p>
+<p>通过尽量减少以 <em>root</em> 身份登录的时间，使用 <code class="docutils literal notranslate"><span class="pre">su</span></code> 缩小了犯下灾难性错误的时机窗口。尽管如此，人性就是如此，许多管理员都曾因长期保持打开的终端而犯错，他们在其中使用 <code class="docutils literal notranslate"><span class="pre">su</span></code> 切换到了 <em>root</em> 账户。在这方面，<code class="docutils literal notranslate"><span class="pre">su</span></code> 对安全性的提升只是很小的一步。</p>
+<div class="warning admonition">
+<p class="admonition-title">不要使用 <code class="docutils literal notranslate"><span class="pre">su</span></code></p>
+<p>如果有人要求您使用 <code class="docutils literal notranslate"><span class="pre">su</span></code>，请保持警惕。如果您使用的是 Ubuntu，<em>root</em> 账户默认是禁用的，因此不带参数的 <code class="docutils literal notranslate"><span class="pre">su</span></code> 不会起作用。但即便如此，也不值得冒险，以防该账户已在您不知情的情况下被启用。如果被要求使用带用户名的 <code class="docutils literal notranslate"><span class="pre">su</span></code>，那么（如果您知道密码）您将有权访问该用户的所有文件，可能会意外删除或修改它们。</p>
+</div>
+</section>
+<section id="the-modern-solution">
+<h3>现代解决方案<a class="headerlink" href="#the-modern-solution" title="Link to this heading">¶</a></h3>
+<p>使用 <code class="docutils literal notranslate"><span class="pre">su</span></code> 时，您的整个终端会话都会切换到另一个用户。不需要 <em>root</em> 权限的命令，例如 <code class="docutils literal notranslate"><span class="pre">pwd</span></code> 或 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 这样普通的命令，也会在超级用户的名义下运行，增加了程序中的错误导致重大问题的风险。更糟的是，如果您搞不清当前是以哪个用户身份操作，您可能会发出某条命令——以普通用户身份运行时相当无害，但以 <em>root</em> 身份运行却可能摧毁整个系统。</p>
+<p>更好的做法是完全禁用 <em>root</em> 账户，然后不允许拥有危险权限的长期终端会话，而是要求用户对每条命令单独申请超级用户权限。这种方法的关键是一个叫做 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 的命令（取自 ‘<strong>s</strong>witch <strong>u</strong>ser and <strong>do</strong> this command’，即切换用户并执行此命令）。</p>
+<p><code class="docutils literal notranslate"><span class="pre">sudo</span></code> 用于为必须以超级用户权限运行的命令添加前缀。通过配置文件定义哪些用户可以使用 <code class="docutils literal notranslate"><span class="pre">sudo</span></code>，以及他们可以运行哪些命令。运行此类命令时，系统会提示用户输入<em>自己的</em>密码，然后该密码会被缓存一段时间（默认为 15 分钟），这样如果他们需要运行多条超级用户级命令，就不会持续被要求输入密码。</p>
+<p>在 Ubuntu 系统上，安装系统时创建的第一个用户被视为超级用户。添加新用户时，有一个选项可以将其创建为管理员，在这种情况下，他们也能使用 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 运行超级用户命令。</p>
+</section>
+<section id="accessing-sensitive-files">
+<h3>访问敏感文件<a class="headerlink" href="#accessing-sensitive-files" title="Link to this heading">¶</a></h3>
+<p>假设您使用的 Linux 系统启用了 <code class="docutils literal notranslate"><span class="pre">sudo</span></code>，并且您的账户已配置为管理员，请尝试以下操作，看看当您试图访问一个被认为是敏感的文件（其中包含加密密码）时会发生什么：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">/etc/shadow</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>cat: /etc/shadow: Permission denied
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">cat</span> <span class="pre">/etc/shadow</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>[sudo] password for user:
+...
+</pre></div>
+</div>
+</div>
+<p>出现提示时输入您的密码。如果看不到任何字符，请不要担心：出于安全考虑，您的密码是隐藏的。</p>
+<p>您应该会看到 <code class="docutils literal notranslate"><span class="pre">/etc/shadow</span></code> 文件的内容。现在通过运行 <code class="docutils literal notranslate"><span class="pre">reset</span></code> 命令清空终端，然后再次运行 <code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">cat</span> <span class="pre">/etc/shadow</span></code>。这一次，文件会直接显示而不会提示您输入密码，因为它仍在缓存中。</p>
+<div class="warning admonition">
+<p class="admonition-title">谨慎使用 sudo</p>
+<p>如果收到使用 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 运行某条命令的指示，请务必在继续之前弄清楚该命令在做什么。使用 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 运行会让该命令拥有与超级用户相同的全部权限。</p>
+<p>例如，某软件发布商的网站可能会要求您下载一个文件、更改其权限，然后使用 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 运行它。除非您确切知道该文件在做什么，否则您就是在打开一个可能让恶意软件安装到您系统上的漏洞。</p>
+<p><code class="docutils literal notranslate"><span class="pre">sudo</span></code> 一次可能只运行一条命令，但那条命令本身可能运行许多其他命令。请把任何对 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 的新用法都视为与以 <em>root</em> 身份登录同样危险。</p>
+</div>
+</section>
+<section id="installing-software">
+<h3>安装软件<a class="headerlink" href="#installing-software" title="Link to this heading">¶</a></h3>
+<p>在 Ubuntu 上，您经常使用 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 配合 <code class="docutils literal notranslate"><span class="pre">apt</span></code> 或 <code class="docutils literal notranslate"><span class="pre">apt-get</span></code> 命令来在系统上安装新软件。如果说明要求您先向系统添加新的软件源，例如使用 <code class="docutils literal notranslate"><span class="pre">apt-add-repository</span></code> 命令、编辑 <code class="docutils literal notranslate"><span class="pre">/etc/apt</span></code> 中的文件，或使用个人软件包档案（PPA），请务必小心，因为这些来源并不由 Canonical 审核。但通常说明只要求您从标准软件源安装软件，这应该是安全的。</p>
+<div class="warning admonition">
+<p class="admonition-title">安装新软件</p>
+<p>在 Linux 系统上安装软件有很多不同的方式。直接从发行版的官方软件源安装是最安全的选择，但有时您想要的应用程序或版本根本无法通过这种方式获得。通过任何其他机制安装时，请确保您是从相关项目的官方来源获取文件。</p>
+<p>文件来自发行版软件源之外的迹象包括（但不限于）使用以下任何命令：<code class="docutils literal notranslate"><span class="pre">curl</span></code>、<code class="docutils literal notranslate"><span class="pre">wget</span></code>、<code class="docutils literal notranslate"><span class="pre">pip</span></code>、<code class="docutils literal notranslate"><span class="pre">npm</span></code>、<code class="docutils literal notranslate"><span class="pre">make</span></code>，或任何告诉您更改文件权限使其可执行的说明。</p>
+<p>Ubuntu 还使用“snap”，这是一种新的软件包格式，通过更严格地限制程序，阻止它们访问系统上不需要的部分，从而提供了一些安全性改进。但有些选项会降低安全级别，因此，如果被要求运行带有 snap 名称以外任何参数的 <code class="docutils literal notranslate"><span class="pre">snap</span> <span class="pre">install</span></code>，值得检查一下该命令究竟想做什么。</p>
+</div>
+<p>让我们从标准 Ubuntu 软件源安装一个新的命令行程序，以演示 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 的这种用法：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">tree</span></code></span></div>
+</div>
+<p>输入密码后，<code class="docutils literal notranslate"><span class="pre">apt</span></code> 程序会打印出不少行文字，告诉您它正在做什么。<code class="docutils literal notranslate"><span class="pre">tree</span></code> 程序很小，对大多数用户来说下载和安装应该不会超过一两分钟。一旦回到正常的命令行提示符，程序就已安装并可以使用。让我们运行它，更好地概览我们的文件和文件夹集合是什么样子：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/tmp/tutorial</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">tree</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>.
+├── another
+├── combined.txt
+├── dir1
+├── dir2
+│   ├── dir3
+│   ├── test_1.txt
+│   ├── test_2.txt
+│   └── test_3.txt
+├── dir4
+│   └── dir5
+│       └── dir6
+├── folder
+└── output.txt
+
+9 directories, 5 files
+</pre></div>
+</div>
+</div>
+<p>回到实际安装新程序的那条命令（<code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">tree</span></code>），它看起来与您目前见过的略有不同。在实践中，它的工作原理是这样的：</p>
+<ol class="arabic">
+<li><p><code class="docutils literal notranslate"><span class="pre">sudo</span></code> 命令在不带任何选项使用时，会假定第一个参数是要以超级用户权限运行的命令。任何其他参数都会直接传递给新命令。</p>
+<p><code class="docutils literal notranslate"><span class="pre">sudo</span></code> 的所有开关都以一个或两个连字符开头，并且必须紧跟 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 命令，因此不会对行中第二个参数是命令还是选项产生混淆。</p>
+</li>
+<li><p>在本例中，命令是 <code class="docutils literal notranslate"><span class="pre">apt</span></code>。</p>
+<p>与我们见过的其他命令不同，它不直接操作文件。相反，它期望第一个参数是要执行的指令（<code class="docutils literal notranslate"><span class="pre">install</span></code>），其余参数则根据该指令而变化。</p>
+</li>
+<li><p>在本例中，<code class="docutils literal notranslate"><span class="pre">install</span></code> 指令告诉 <code class="docutils literal notranslate"><span class="pre">apt</span></code>，命令行的其余部分由一个或多个要从系统软件源安装的软件包名称组成。</p>
+<p>通常，这会向机器添加新软件，但软件包可以是任何需要安装到特定位置的文件集合，例如字体或桌面图像。</p>
+</li>
+</ol>
+<p>您可以在任何命令前加上 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 以超级用户身份运行它，但很少有此必要。即使是系统配置文件，通常也可以以普通用户身份查看（使用 <code class="docutils literal notranslate"><span class="pre">cat</span></code> 或 <code class="docutils literal notranslate"><span class="pre">less</span></code>），只有在需要编辑它们时才需要 <em>root</em> 权限。</p>
+<div class="warning admonition">
+<p class="admonition-title">当心 <code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">su</span></code></p>
+<p><code class="docutils literal notranslate"><span class="pre">sudo</span></code> 的一个技巧是用它来运行 <code class="docutils literal notranslate"><span class="pre">su</span></code> 命令。即使 <em>root</em> 账户已被禁用，这也会给您一个 <em>root</em> shell。当您需要以超级用户身份运行一系列命令时，这很有用，可以避免为所有命令都加上 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 前缀，但它会让您面临与上文所述 <code class="docutils literal notranslate"><span class="pre">su</span></code> 完全相同的问题。</p>
+<p>如果您遵循任何告诉您运行 <code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">su</span></code> 的说明，请注意其后的每条命令都将以 <em>root</em> 用户身份运行。</p>
+</div>
+<p>在本节中，您了解了 <em>root</em> 账户的危险，以及像 Ubuntu 这样的现代 Linux 系统如何通过使用 <code class="docutils literal notranslate"><span class="pre">sudo</span></code> 来降低风险。但对超级用户权限的<em>任何</em>使用都应慎重考虑。在遵循网上找到的说明时，您现在应该能更好地识别出那些可能需要更仔细审查的命令。</p>
+</section>
+</section>
+<section id="hidden-files">
+<h2>隐藏文件<a class="headerlink" href="#hidden-files" title="Link to this heading">¶</a></h2>
+<p><strong>隐藏文件</strong>（和文件夹）在 Linux 系统中通常用于存储设置和配置数据，之所以被隐藏，通常只是为了不让它们弄乱您自己文件的视图。隐藏文件或文件夹除了名称之外并没有什么特别之处：只需让名称以点（<code class="docutils literal notranslate"><span class="pre">.</span></code>）开头，就足以让它消失。</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">/tmp/tutorial</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another  combined.txt  dir1  dir2  dir4  folder  output.txt
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">combined.txt</span> <span class="pre">.combined.txt</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another  dir1  dir2  dir4  folder  output.txt
+</pre></div>
+</div>
+</div>
+<p>您仍然可以处理隐藏文件，只要在指定其文件名时确保包含那个点：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">cat</span> <span class="pre">.combined.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>This is a test
+...
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mkdir</span> <span class="pre">.hidden</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">mv</span> <span class="pre">.combined.txt</span> <span class="pre">.hidden</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">less</span> <span class="pre">.hidden/.combined.txt</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>This is a test
+...
+</pre></div>
+</div>
+</div>
+<p>如果您运行 <code class="docutils literal notranslate"><span class="pre">ls</span></code>，会看到 <code class="docutils literal notranslate"><span class="pre">.hidden</span></code> 目录正如您所料被隐藏了。您仍然可以使用 <code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">.hidden</span></code> 列出其内容，但由于它只包含一个本身也被隐藏的文件，您不会得到太多输出。不过，您可以使用 <code class="docutils literal notranslate"><span class="pre">ls</span></code> 的 <code class="docutils literal notranslate"><span class="pre">-a</span></code>（显示<strong>全部</strong>）开关，让它显示目录中的所有内容，包括隐藏的文件和文件夹：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>another  dir1  dir2  dir4  folder  output.txt
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">-a</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>.  ..  another  dir1  dir2  dir4  folder  .hidden  output.txt
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">.hidden</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">-a</span> <span class="pre">.hidden</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>.  ..  .combined.txt
+</pre></div>
+</div>
+</div>
+<p>请注意，我们之前使用的快捷方式 <code class="docutils literal notranslate"><span class="pre">.</span></code> 和 <code class="docutils literal notranslate"><span class="pre">..</span></code> 也出现了，就好像它们是真实目录一样。</p>
+<p>至于我们最近安装的 <code class="docutils literal notranslate"><span class="pre">tree</span></code> 命令，它的工作方式类似（只是不会出现 <code class="docutils literal notranslate"><span class="pre">.</span></code> 和 <code class="docutils literal notranslate"><span class="pre">..</span></code>）：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">tree</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>.
+├── another
+├── dir1
+├── dir2
+│   ├── dir3
+│   ├── test_1.txt
+│   ├── test_2.txt
+│   └── test_3.txt
+├── dir4
+│   └── dir5
+│       └── dir6
+├── folder
+└── output.txt
+
+9 directories, 4 files
+</pre></div>
+</div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:/tmp/tutorial$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">tree</span> <span class="pre">-a</span></code></span></div>
+<div class="terminal-code highlight-text notranslate"><div class="highlight"><pre><span></span>.
+...
+├── .hidden
+│   └── .combined.txt
+└── output.txt
+
+10 directories, 5 files
+</pre></div>
+</div>
+</div>
+<p>切换回您的主目录（<code class="docutils literal notranslate"><span class="pre">cd</span></code>），尝试先不带 <code class="docutils literal notranslate"><span class="pre">-a</span></code> 开关、再带 <code class="docutils literal notranslate"><span class="pre">-a</span></code> 开关运行 <code class="docutils literal notranslate"><span class="pre">ls</span></code>。将输出通过管道传给 <code class="docutils literal notranslate"><span class="pre">wc</span> <span class="pre">-l</span></code>，让您更清楚地了解一直以来就在您鼻子底下有多少隐藏文件和文件夹。这些文件通常存储您的个人配置，这就是 Unix 系统一直以来的方式：提供系统级设置（通常在 <code class="docutils literal notranslate"><span class="pre">/etc</span></code> 中），并允许被各个用户覆盖（借助其主目录中的隐藏文件）。</p>
+<p>通常您应该不需要处理隐藏文件，但偶尔说明可能会要求您 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 进入 <code class="docutils literal notranslate"><span class="pre">.config</span></code>，或编辑某个名称以点开头的文件。至少现在，即使您无法在图形工具中轻松看到该文件，您也会明白发生了什么。</p>
+</section>
+<section id="cleaning-up">
+<h2>清理<a class="headerlink" href="#cleaning-up" title="Link to this heading">¶</a></h2>
+<p>我们已经到了本教程的结尾，您现在应该回到主目录了。使用 <code class="docutils literal notranslate"><span class="pre">pwd</span></code> 检查，如果不在那里，就用 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 前往。把计算机保持在和最初一样的状态才礼貌，因此作为最后一步，让我们删除之前使用的实验区域，然后再次确认它确实已被删除：</p>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">rm</span> <span class="pre">-r</span> <span class="pre">/tmp/tutorial</span></code></span></div>
+</div>
+<div class="terminal docutils container">
+<div class="input docutils container">
+<div class="prompt docutils container">
+<code class="docutils literal notranslate"><span class="pre">user&#64;computer:~$</span> </code></div>
+<span class="command copybutton"><code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">/tmp</span></code></span></div>
+</div>
+<p>最后一步，让我们关闭终端。您可以直接关闭窗口，但更好的做法是注销 shell。您可以使用 <code class="docutils literal notranslate"><span class="pre">exit</span></code> 命令，或 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">D</kbd></kbd> 快捷键。</p>
+<p>如果您打算经常使用终端，记住用 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">Alt</kbd>-<kbd class="kbd docutils literal notranslate">T</kbd></kbd> 启动终端、用 <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Ctrl</kbd>-<kbd class="kbd docutils literal notranslate">D</kbd></kbd> 关闭终端，很快它就会像是一个得力的助手，您可以随时召唤，也能同样轻松地让它退下。</p>
+</section>
+<section id="further-reading">
+<h2>延伸阅读<a class="headerlink" href="#further-reading" title="Link to this heading">¶</a></h2>
+<p>关于命令行有许多在线教程和商业出版的书籍，但如果您确实想深入了解这个主题，以下书籍可能是一个不错的起点：</p>
+<ul class="simple">
+<li><p><a class="reference external" href="http://linuxcommand.org/tlcl.php">Linux 命令行</a>，作者 William Shotts</p></li>
+</ul>
+<p>本书以 Creative Commons 许可协议发布，可免费下载 PDF 文件，非常适合还不确定自己愿意在命令行上投入多少精力的初学者。它也有纸质版，如果您发现自己迷上了命令行，想要一本纸质参考书的话。</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+   
+
+<div class="related-pages">
+  
+  
+    
+      
+    
+  
+  
+  <a class="next-page" href="../../how-to/">
+        <div class="page-info">
+          <div class="context">
+            <span>Next</span>
+          </div>
+          <div class="title">操作指南</div>
+        </div>
+        <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+      </a>
+    <a class="prev-page" href="../get-started-with-the-screen-reader/">
+        <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+        <div class="page-info">
+          <div class="context">
+            <span>Previous</span>
+          </div>
+          
+            <div class="title">开始使用屏幕阅读器</div>
+          
+        </div>
+      </a>
+</div>
+<div class="bottom-of-page">
+  <div class="left-details">
+    <div class="copyright">
+        &copy; 2026 Canonical Ltd.
+    </div><div class="license">
+        This page is licensed under CC-BY-SA-4.0
+      </div><div class="last-updated">
+      Last updated on 2026 年 10 月 13 日</div>
+  </div>
+  <div>
+   
+  </div>
+  <div class="right-details">
+  </div>
+</div>
+
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+<div class="toc-sticky toc-scroll">
+   
+    <div class="toc-title-container">
+      <span class="toc-title">
+       目录
+      </span>
+    </div>
+    <div class="toc-tree-container">
+      <div class="toc-tree">
+        <ul>
+<li><a class="reference internal" href="#">Linux 命令行入门</a><ul>
+<li><a class="reference internal" href="#opening-a-terminal">打开终端</a><ul>
+<li><a class="reference internal" href="#a-sense-of-location">了解所在位置</a></li>
+<li><a class="reference internal" href="#relative-and-absolute-paths">相对路径与绝对路径</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#creating-folders-and-files">创建文件夹和文件</a><ul>
+<li><a class="reference internal" href="#creating-files-using-redirection">使用重定向创建文件</a></li>
+<li><a class="reference internal" href="#cancelling-a-command">取消命令</a></li>
+<li><a class="reference internal" href="#copy-pasting">复制粘贴</a></li>
+<li><a class="reference internal" href="#adding-text-to-a-file">向文件添加文本</a></li>
+<li><a class="reference internal" href="#linking-text-together">将文本连接在一起</a></li>
+<li><a class="reference internal" href="#a-note-about-case">关于大小写的说明</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#moving-and-manipulating-files">移动和操作文件</a><ul>
+<li><a class="reference internal" href="#deleting-files-and-folders">删除文件和文件夹</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#a-bit-of-plumbing">一些管道知识</a></li>
+<li><a class="reference internal" href="#the-command-line-and-the-superuser">命令行与超级用户</a><ul>
+<li><a class="reference internal" href="#the-old-school-approach">老派做法</a></li>
+<li><a class="reference internal" href="#a-security-improvement">一项安全性改进</a></li>
+<li><a class="reference internal" href="#the-modern-solution">现代解决方案</a></li>
+<li><a class="reference internal" href="#accessing-sensitive-files">访问敏感文件</a></li>
+<li><a class="reference internal" href="#installing-software">安装软件</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#hidden-files">隐藏文件</a></li>
+<li><a class="reference internal" href="#cleaning-up">清理</a></li>
+<li><a class="reference internal" href="#further-reading">延伸阅读</a></li>
+</ul>
+</li>
+</ul>
+
+      </div>
+    </div>
+   
+    
+  </div>
+
+    </aside>
+  </div>
+</div><script src="../../_static/jquery.js?v=5d32c60e"></script>
+    <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="../../_static/documentation_options.js?v=7da643a4"></script>
+    <script src="../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=25066c07"></script>
+    <script src="../../_static/config-options.js"></script>
+    <script src="../../_static/contributors.js"></script>
+    <script src="../../_static/translations.js?v=beaddf03"></script>
+    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../_static/js/bundle.js?v=4baf66b4"></script>
+    <script src="../../_static/js/overwrite_links.js?v=d74d9203"></script>
+    <script src="../../_static/header-nav.js?v=e117ad08"></script>
+    <script src="../../_static/github_issue_links.js?v=355d2de4"></script>
+    
+<script>
+  const github_url = "https://github.com/ubuntu/ubuntu-desktop-documentation";
+  const feedback_link = "";
+</script>
+</body>
+</html>
