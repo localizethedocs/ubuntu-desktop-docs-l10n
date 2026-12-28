@@ -1,0 +1,359 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026
+# This file is distributed under the same license as the Ubuntu Desktop package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ubuntu Desktop main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:0
+msgid ""
+"Set or change a disk encryption PIN or passphrase, replace the recovery key "
+"and manage recovery keys with snap-tpmctl on TPM/FDE systems."
+msgstr ""
+"在 TPM/FDE 系统上使用 snap-tpmctl 设置或更改磁盘加密 PIN 或密码短语、替换恢复"
+"密钥并管理恢复密钥。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:7
+msgid "Topics: Installation Security"
+msgstr "主题：安装 安全"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:11
+msgid "Configure hardware-backed disk encryption"
+msgstr "配置硬件支持的磁盘加密"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:13
+msgid ""
+"On an Ubuntu installation where the hardware-backed disk encryption (TPM/"
+"FDE) is enabled, you can configure certain security options. You can also "
+"recover access to your disk in certain scenarios."
+msgstr ""
+"在启用了硬件支持的磁盘加密（TPM/FDE）的 Ubuntu 安装上，您可以配置某些安全选"
+"项。在某些场景下，您还可以恢复对磁盘的访问。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:17
+msgid "Set a disk encryption PIN or passphrase"
+msgstr "设置磁盘加密 PIN 或密码短语"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:19
+msgid ""
+"For an additional layer of security, you can add an encryption PIN or "
+"passphrase. You enter them every time your computer starts up to unlock the "
+"disk. A PIN or passphrase is also required on systems that don't provide a "
+"hardware root of trust, though you can disable it afterward."
+msgstr ""
+"作为额外的安全层，您可以添加加密 PIN 或密码短语。每次计算机启动时，您都需要输"
+"入它们来解锁磁盘。在不提供硬件信任根的系统上也需要 PIN 或密码短语，不过您之后"
+"可以将其禁用。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:21
+msgid ""
+"To learn when you might want to enable the PIN or passphrase, see {ref}`tpm-"
+"fde-encryption-passphrase`."
+msgstr ""
+"要了解何时可能需要启用 PIN 或密码短语，请参阅 {ref}`tpm-fde-encryption-"
+"passphrase`。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:0
+msgid "Graphical interface"
+msgstr "图形界面"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:27
+msgid "Open the Security Center app."
+msgstr "打开安全中心应用。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:28
+msgid "Go to the Disk Encryption tab."
+msgstr "转到磁盘加密标签页。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:29
+msgid "Click {guilabel}`Add PIN` or {guilabel}`Add passphrase`."
+msgstr "点击 {guilabel}`添加 PIN` 或 {guilabel}`添加密码短语`。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:30
+msgid "Enter a numeric PIN or an alphanumeric passphrase and confirm."
+msgstr "输入数字 PIN 或字母数字密码短语并确认。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:0
+msgid "Command line"
+msgstr "命令行"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:35
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:99
+msgid "Make sure that the `snap-tpmctl` tool is installed:"
+msgstr "输入数字 PIN 或字母数字密码短语并确认。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:45
+msgid "Add a PIN or passphrase:"
+msgstr "添加 PIN 或密码短语："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:47
+msgid "PIN:"
+msgstr "PIN："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:57
+msgid "Passphrase:"
+msgstr "密码短语："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:67
+msgid ""
+"Later, you can change your PIN or passphrase using the `replace-pin` and "
+"`replace-passphrase` subcommands."
+msgstr ""
+"之后，您可以使用 `replace-pin` 和 `replace-passphrase` 子命令更改 PIN 或密码"
+"短语。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:70
+msgid ""
+"The next time you reboot, your system asks for your PIN or passphrase. "
+"Alternatively, you can also enter the disk recovery key if you forget your "
+"PIN or passphrase."
+msgstr ""
+"下次重新启动时，系统会要求您输入 PIN 或密码短语。或者，如果您忘记 PIN 或密码"
+"短语，也可以输入磁盘恢复密钥。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:74
+msgid "Get a new recovery key"
+msgstr "获取新的恢复密钥"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:76
+msgid ""
+"Ubuntu Desktop shows you your disk recovery key right after installation. If "
+"you lose your recovery key, replace it as soon as possible. Otherwise, you "
+"risk losing access to your data. You can't retrieve the existing recovery "
+"key but you can get a new one."
+msgstr ""
+"Ubuntu Desktop 会在安装后立即显示您的磁盘恢复密钥。如果您丢失了恢复密钥，请尽"
+"快替换它。否则，您可能会失去对数据的访问权限。您无法找回现有的恢复密钥，但可"
+"以获取一个新的。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:78
+msgid ""
+"To get the recovery key, you must be logged into your Ubuntu user account."
+msgstr "要获取恢复密钥，您必须登录到您的 Ubuntu 用户账户。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:81
+msgid ""
+"If you can't log in, you have no way to get a new recovery key. In that "
+"case, follow {ref}`tpm-fde-no-recovery-key`."
+msgstr ""
+"如果您无法登录，就无法获取新的恢复密钥。在这种情况下，请按照 {ref}`tpm-fde-"
+"no-recovery-key` 操作。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:84
+msgid ""
+"You need to be an administrator on your system to replace the recovery key."
+msgstr "您需要是系统管理员才能替换恢复密钥。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:91
+msgid "Go to the {menuselection}`Security Center --> Disk Encryption`."
+msgstr "转到 {menuselection}`安全中心 --> 磁盘加密`。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:92
+msgid "Select {guilabel}`Replace recovery key…`."
+msgstr "选择 {guilabel}`替换恢复密钥…`。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:93
+msgid ""
+"The Security Center displays your new recovery key. The previous recovery "
+"key stops working as soon as you select {guilabel}`Replace`."
+msgstr ""
+"安全中心会显示您的新恢复密钥。一旦您选择 {guilabel}`替换`，先前的恢复密钥就会"
+"立即失效。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:94
+msgid ""
+"Store your new recovery key somewhere safe, such as in a password manager."
+msgstr "将新恢复密钥存放在安全的地方，例如密码管理器中。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:109
+msgid "List the recovery keys on your system:"
+msgstr "列出系统上的恢复密钥："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:-1
+msgid ""
+"Recovery Keys:\n"
+"* default-recovery"
+msgstr ""
+"Recovery Keys:\n"
+"* default-recovery"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:122
+msgid ""
+"Usually, only one recovery key is active, and it's called `default-"
+"recovery`. In an enterprise environment or a custom setup, you might find a "
+"secondary recovery key."
+msgstr ""
+"通常只有一个恢复密钥处于活动状态，名为 `default-recovery`。在企业环境或自定义"
+"设置中，您可能会发现一个辅助恢复密钥。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:124
+msgid "Replace the recovery key:"
+msgstr "替换恢复密钥："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:134
+msgid "Replace `default-recovery` with the name of your recovery key."
+msgstr "将 `default-recovery` 替换为您的恢复密钥名称。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:136
+msgid "The command displays your new recovery key."
+msgstr "该命令会显示您的新恢复密钥。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:138
+msgid "Store it somewhere safe, such as in a password manager."
+msgstr "将其存放在安全的地方，例如密码管理器中。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:142
+msgid "Manage recovery keys for an organization"
+msgstr "为组织管理恢复密钥"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:144
+msgid ""
+"You can centrally manage the recovery keys for multiple systems encrypted "
+"with TPM/FDE. This is useful if you're the system administrator at an "
+"organization where you need centralized control over all encrypted systems "
+"(\"escrow\"). In this setup, TPM/FDE adds a secondary recovery key on each "
+"system. This secondary key is subject to central management."
+msgstr ""
+"您可以集中管理多台使用 TPM/FDE 加密的系统的恢复密钥。如果您是组织的系统管理"
+"员，需要对所有加密系统进行集中控制（“托管”），这会很有用。在此设置中，TPM/"
+"FDE 会在每台系统上添加一个辅助恢复密钥。该辅助密钥受集中管理。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:147
+msgid ""
+"If the local user of the managed system has root privileges, they can modify "
+"both recovery keys on their system using the `snap-tpmctl` tool. The "
+"Security Center only gives access to the primary, local recovery key."
+msgstr ""
+"如果受管系统的本地用户拥有 root 权限，他们可以使用 `snap-tpmctl` 工具修改其系"
+"统上的两个恢复密钥。安全中心仅提供对主要的本地恢复密钥的访问。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:150
+msgid ""
+"Recovery key management is integrated into the **Landscape** systems "
+"administration tool. For details, refer to the [Landscape documentation]"
+"(https://documentation.ubuntu.com/landscape/)."
+msgstr ""
+"恢复密钥管理已集成到 **Landscape** 系统管理工具中。详情请参阅 [Landscape 文"
+"档](https://documentation.ubuntu.com/landscape/)。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:152
+msgid ""
+"Alternatively, you can build a custom central management solution based on "
+"the interfaces provided by the `snap-tpmctl` tool:"
+msgstr ""
+"或者，您也可以基于 `snap-tpmctl` 工具提供的接口构建自定义的集中管理解决方案："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:0
+msgid "Relevant commands"
+msgstr "相关命令"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:155
+msgid "List all recovery keys:"
+msgstr "列出所有恢复密钥："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:165
+msgid "Add a secondary recovery key:"
+msgstr "添加辅助恢复密钥："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:175
+msgid "Replace `custom-key` with a name for your recovery key."
+msgstr "将 `custom-key` 替换为您的恢复密钥的名称。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:177
+msgid "Replace a recovery key:"
+msgstr "替换恢复密钥："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:187
+msgid "Replace `my-key-name` with the name of your selected recovery key."
+msgstr "将 `my-key-name` 替换为您所选恢复密钥的名称。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:189
+msgid "For other options, refer to the `snap-tpmctl help` command."
+msgstr "有关其他选项，请参阅 `snap-tpmctl help` 命令。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:194
+msgid "What to do if you don’t have a recovery key"
+msgstr "如果没有恢复密钥该怎么办"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:196
+msgid ""
+"Your computer might be asking for a recovery key but you don’t have one."
+msgstr "您的计算机可能要求提供恢复密钥，但您却没有。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:198
+msgid ""
+"If you're logged into your Ubuntu user account, you can retrieve or reset "
+"your recovery key. See {ref}`tpm-fde-get-a-new-recovery-key`."
+msgstr ""
+"如果您已登录到您的 Ubuntu 用户账户，可以找回或重置恢复密钥。请参阅 {ref}`tpm-"
+"fde-get-a-new-recovery-key`。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:200
+msgid ""
+"If your computer is asking for your recovery key during startup, try undoing "
+"any {ref}`recent changes <tpm-fde-when-ubuntu-asks-for-your-recovery-key>` "
+"to your computer. For example:"
+msgstr ""
+"如果您的计算机在启动时要求提供恢复密钥，请尝试撤销对计算机所做的任何{ref}`近"
+"期更改 <tpm-fde-when-ubuntu-asks-for-your-recovery-key>`。例如："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:202
+msgid "Remove any new hardware components."
+msgstr "移除任何新增的硬件组件。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:203
+msgid "Undo any changes to boot settings."
+msgstr "撤销对启动设置所做的任何更改。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:204
+msgid "Reboot your computer."
+msgstr "重新启动您的计算机。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:205
+msgid "Try to log in again."
+msgstr "再次尝试登录。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:207
+msgid ""
+"You can also check if the recovery key was automatically stored in the cloud:"
+msgstr "您还可以检查恢复密钥是否已自动存储在云端："
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:209
+msgid ""
+"If your system is managed via Landscape, contact your Landscape "
+"administrator for your recovery key."
+msgstr ""
+"如果您的系统通过 Landscape 管理，请联系您的 Landscape 管理员以获取恢复密钥。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:210
+msgid ""
+"Recovery keys for the Windows BitLocker encryption may be stored on your "
+"Microsoft Account or your organization account. See [Find your BitLocker "
+"recovery key](https://support.microsoft.com/en-us/windows/find-your-"
+"bitlocker-recovery-key-6b71ad27-0b89-ea08-f143-056f5ab347d6) in the "
+"Microsoft Windows documentation."
+msgstr ""
+"Windows BitLocker 加密的恢复密钥可能存储在您的 Microsoft 账户或组织账户中。请"
+"参阅 Microsoft Windows 文档中的[查找 BitLocker 恢复密钥](https://"
+"support.microsoft.com/en-us/windows/find-your-bitlocker-recovery-"
+"key-6b71ad27-0b89-ea08-f143-056f5ab347d6)。"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:212
+msgid "Additional resources"
+msgstr "其他资源"
+
+#: ../../../how-to/configure-hardware-backed-disk-encryption.md:214
+msgid "{ref}`recover-data-from-hardware-backed-disk-encryption`"
+msgstr "{ref}`recover-data-from-hardware-backed-disk-encryption`"

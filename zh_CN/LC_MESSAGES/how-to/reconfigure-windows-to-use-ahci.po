@@ -1,0 +1,592 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026
+# This file is distributed under the same license as the Ubuntu Desktop package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ubuntu Desktop main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:0
+msgid ""
+"Switch Windows from Intel RST to AHCI so Ubuntu can install alongside it, "
+"and repair Windows boot problems afterward."
+msgstr ""
+"将 Windows 从 Intel RST 切换为 AHCI，以便 Ubuntu 可以与它一起安装，并在之后修"
+"复 Windows 启动问题。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:8
+msgid "Topics: Installation Windows"
+msgstr "主题：安装 Windows"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:12
+msgid "Reconfigure Windows to use AHCI"
+msgstr "重新配置 Windows 以使用 AHCI"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:14
+msgid ""
+"If the Ubuntu installer detects RST, and Windows is installed on your "
+"system, these steps enable Ubuntu to install side by side with Windows, "
+"without any loss of data and functionality."
+msgstr ""
+"如果 Ubuntu 安装程序检测到 RST，并且您的系统上安装了 Windows，这些步骤可让 "
+"Ubuntu 在不丢失任何数据和功能的情况下与 Windows 并行安装。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:16
+msgid ""
+"To learn more about RST and its behavior with Ubuntu, see {ref}`intel-rst-"
+"during-ubuntu-installation`."
+msgstr ""
+"要详细了解 RST 及其在 Ubuntu 中的行为，请参阅 {ref}`intel-rst-during-ubuntu-"
+"installation`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:19
+msgid "Back up your data"
+msgstr "备份您的数据"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:21
+msgid ""
+"Any hard drive structure or configuration change, or installation of new "
+"operating systems on a hard drive that already contains data might "
+"potentially lead to a data loss."
+msgstr ""
+"任何硬盘结构或配置更改，或在已包含数据的硬盘上安装新的操作系统，都可能导致数"
+"据丢失。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:23
+msgid ""
+"Make sure that your personal data is safe. Even simply copying the important "
+"files to an external drive minimizes the risk of data loss."
+msgstr ""
+"请确保您的个人数据安全。即使只是将重要文件复制到外部驱动器，也能将数据丢失的"
+"风险降到最低。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:26
+msgid "Find the current controller mode"
+msgstr "查找当前的控制器模式"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:28
+msgid "Open the Device Manager."
+msgstr "打开设备管理器。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:30
+msgid ""
+"Under {guilabel}`IDE ATA/ATAPI controllers`, verify which controller mode is "
+"in use in Windows."
+msgstr ""
+"在 {guilabel}`IDE ATA/ATAPI 控制器` 下，确认 Windows 中使用的是哪种控制器模"
+"式。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:32
+msgid ""
+"If the controller mode is set to anything other than {guilabel}`Standard "
+"SATA AHCI Controller`, you need to make a change that allows Windows to boot "
+"safely in AHCI mode. This can be done using the Registry Editor."
+msgstr ""
+"如果控制器模式设置为 {guilabel}`标准 SATA AHCI 控制器` 以外的任何值，您需要进"
+"行一项更改，使 Windows 能够以 AHCI 模式安全启动。这可以使用注册表编辑器完成。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:35
+msgid "Change the controller mode"
+msgstr "更改控制器模式"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:37
+msgid ""
+"Use the following steps to switch your Windows storage controller to AHCI."
+msgstr "使用以下步骤将 Windows 存储控制器切换为 AHCI。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:39
+msgid "Change registry keys"
+msgstr "更改注册表项"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:41
+msgid "Start Registry Editor, and navigate to the following path:"
+msgstr "启动注册表编辑器，并导航到以下路径："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:43
+msgid "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\iaStorV\\\n"
+msgstr "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\iaStorV\\\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:47
+msgid "![Regedit](/images/windows-ahci/Regedit.png)"
+msgstr "![注册表编辑器](/images/windows-ahci/Regedit.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:47
+msgid "Regedit"
+msgstr "注册表编辑器"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:49
+msgid ""
+"In the right column, double-click the `Start` key, and change its value to "
+"`0`."
+msgstr "在右栏中，双击 `Start` 项，并将其值更改为 `0`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:51
+msgid ""
+"Double-click the `iaStorV` entry in the left column to expand it and select "
+"the `StartOverride` entry."
+msgstr "双击左栏中的 `iaStorV` 条目以展开它，然后选择 `StartOverride` 条目。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:53
+msgid "In the right column, change the value of the key `0` to `0`."
+msgstr "在右栏中，将项 `0` 的值更改为 `0`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:55
+msgid "![Regedit override](/images/windows-ahci/Regedit-override-dword.png)"
+msgstr "![注册表编辑器覆盖值](/images/windows-ahci/Regedit-override-dword.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:55
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:97
+msgid "Regedit override"
+msgstr "注册表编辑器覆盖值"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:57
+msgid ""
+"Repeat these changes for the following path in the Registry Editor, if the "
+"path exists on your system:"
+msgstr "如果注册表编辑器中存在以下路径，请对该路径重复这些更改："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:59
+msgid "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\storahci\\\n"
+msgstr "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\storahci\\\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:63
+msgid "Disable additional storage features"
+msgstr "禁用其他存储功能"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:65
+msgid ""
+"If your system uses BitLocker, disable it. See {ref}`turn-off-bitlocker-in-"
+"windows`."
+msgstr ""
+"如果您的系统使用 BitLocker，请将其禁用。请参阅 {ref}`turn-off-bitlocker-in-"
+"windows`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:67
+msgid ""
+"If your system uses Intel Optane Memory, disable it. See [How to Disable "
+"System Acceleration with Intel® Optane™ Memory](https://www.intel.com/"
+"content/www/us/en/support/articles/000024626/memory-and-storage/intel-optane-"
+"memory.html)."
+msgstr ""
+"如果您的系统使用 Intel Optane 内存，请将其禁用。请参阅[如何使用 Intel® "
+"Optane™ 内存禁用系统加速](https://www.intel.com/content/www/us/en/support/"
+"articles/000024626/memory-and-storage/intel-optane-memory.html)。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:69
+msgid "Switch to safe boot mode"
+msgstr "切换到安全模式"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:71
+msgid ""
+"Open the System Configuration app. You can find it by entering `msconfig` in "
+"the Windows search menu."
+msgstr ""
+"打开“系统配置”应用。您可以在 Windows 搜索菜单中输入 `msconfig` 来找到它。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:73
+msgid ""
+"On the {guilabel}`Boot` tab, enable {guilabel}`Safe boot` in the {guilabel}"
+"`Boot options` frame. Confirm by clicking {guilabel}`OK`."
+msgstr ""
+"在 {guilabel}`引导` 标签页的 {guilabel}`引导选项` 框中，启用 {guilabel}`安全"
+"引导`。点击 {guilabel}`确定` 确认。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:75
+msgid "Change firmware settings"
+msgstr "更改固件设置"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:77
+msgid "Reboot the system and start your computer’s firmware (BIOS or UEFI)."
+msgstr "重新启动系统并进入计算机的固件（BIOS 或 UEFI）。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:79
+msgid ""
+"Usually, you can access the firmware by pressing the {kbd}`F2` or {kbd}`Del` "
+"key during the early boot sequence."
+msgstr "通常，您可以在启动早期阶段按 {kbd}`F2` 或 {kbd}`Del` 键来访问固件。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:81
+msgid "In the firmware menu, change the disk controller type to AHCI."
+msgstr "在固件菜单中，将磁盘控制器类型更改为 AHCI。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:83
+msgid ""
+"The exact terminology and steps to manage the controller type in the "
+"firmware depend on the implementation by the platform vendor."
+msgstr "在固件中管理控制器类型的确切术语和步骤取决于平台供应商的实现。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:85
+msgid "Finish and verify the changes"
+msgstr "完成并验证更改"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:87
+msgid "Exit the firmware and let the system boot."
+msgstr "退出固件并让系统启动。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:89
+msgid ""
+"Windows enters safe mode and sets up the hardware using the temporarily "
+"enabled drivers."
+msgstr "Windows 会进入安全模式，并使用临时启用的驱动程序设置硬件。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:91
+msgid ""
+"After Windows starts, open the System Configuration app again and disable "
+"{guilabel}`Safe boot`."
+msgstr "Windows 启动后，再次打开“系统配置”应用并禁用 {guilabel}`安全引导`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:93
+msgid "Check the controller mode in the Device Manager."
+msgstr "检查设备管理器中的控制器模式。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:95
+msgid "It should read: {guilabel}`Standard SATA AHCI Controller`."
+msgstr "它应显示为：{guilabel}`标准 SATA AHCI 控制器`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:97
+msgid "![Regedit override](/images/windows-ahci/Regedit-override.png)"
+msgstr "![注册表编辑器覆盖值](/images/windows-ahci/Regedit-override.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:99
+msgid "Reboot. Windows starts normally."
+msgstr "重新启动。Windows 正常启动。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:101
+msgid "Troubleshooting boot problems"
+msgstr "排查启动问题"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:103
+msgid ""
+"After making the necessary changes to enable Ubuntu to install side by side "
+"with Windows, Windows might no longer boot. For instance, this might happen "
+"if you made the firmware change without making the registry changes in "
+"Windows. In this case, you need to recover your Windows installation."
+msgstr ""
+"在完成必要的更改以使 Ubuntu 能够与 Windows 并行安装后，Windows 可能无法再启"
+"动。例如，如果您更改了固件设置但没有在 Windows 中进行注册表更改，就可能发生这"
+"种情况。在这种情况下，您需要恢复 Windows 安装。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:105
+msgid ""
+"![The INACCESSIBLE BOOT DEVICE error screen](/images/windows-ahci/"
+"INACCESSIBLE-BOOT-DEVICE.png)"
+msgstr ""
+"![INACCESSIBLE BOOT DEVICE 错误屏幕](/images/windows-ahci/INACCESSIBLE-BOOT-"
+"DEVICE.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:105
+msgid "The INACCESSIBLE BOOT DEVICE error screen"
+msgstr "INACCESSIBLE BOOT DEVICE 错误屏幕"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:107
+msgid ""
+"You will most likely see a blue screen with a Stop code: `INACCESSIBLE BOOT "
+"DEVICE`."
+msgstr "您很可能会看到一个蓝屏，其停止代码为 `INACCESSIBLE BOOT DEVICE`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:109
+msgid ""
+"Windows attempts to restart and automatically diagnose and repair the boot-"
+"related problems, but it will probably fail to complete the task itself. You "
+"need to manually launch the command prompt from the recovery screen and fix "
+"the issue."
+msgstr ""
+"Windows 会尝试重新启动并自动诊断和修复与启动相关的问题，但它很可能无法自行完"
+"成该任务。您需要从恢复屏幕手动启动命令提示符并修复该问题。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:111
+msgid "Open the command prompt"
+msgstr "打开命令提示符"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:113
+msgid ""
+"On the screen that gives you the result of the Automatic Repair, click "
+"{guilabel}`Advanced options`."
+msgstr "在显示自动修复结果的屏幕上，点击 {guilabel}`高级选项`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:115
+msgid ""
+"![The Automatic Repair screen](/images/windows-ahci/Automatic-repair.png)"
+msgstr "![自动修复屏幕](/images/windows-ahci/Automatic-repair.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:115
+msgid "The Automatic Repair screen"
+msgstr "自动修复屏幕"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:117
+msgid ""
+"From the {guilabel}`Choose an option` screen, go to {menuselection}"
+"`Troubleshoot --> Advanced options --> Command Prompt`."
+msgstr ""
+"在 {guilabel}`选择一个选项` 屏幕上，转到 {menuselection}`疑难解答 --> 高级选"
+"项 --> 命令提示符`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:119
+msgid ""
+"![Automatic repair did not work](/images/windows-ahci/Automatic-repair-did-"
+"not-work.png)"
+msgstr ""
+"![自动修复未奏效](/images/windows-ahci/Automatic-repair-did-not-work.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:119
+msgid "Automatic repair did not work"
+msgstr "自动修复未奏效"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:121
+msgid "Diagnose the problem"
+msgstr "诊断问题"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:123
+msgid ""
+"The Windows command prompt opens. Here, you can run commands to diagnose and "
+"repair problems, including boot-related issues."
+msgstr ""
+"Windows 命令提示符会打开。在这里，您可以运行命令来诊断和修复问题，包括与启动"
+"相关的问题。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:125
+msgid "![The command prompt](/images/windows-ahci/Windows-command-prompt.png)"
+msgstr "![命令提示符](/images/windows-ahci/Windows-command-prompt.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:125
+msgid "The command prompt"
+msgstr "命令提示符"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:127
+msgid ""
+"From the command prompt, run the disk partition tool to see and understand "
+"the disk layout:"
+msgstr "在命令提示符中，运行磁盘分区工具以查看并了解磁盘布局："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:129
+msgid "diskpart\n"
+msgstr "diskpart\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:133
+msgid "Display the list of volumes:"
+msgstr "显示卷列表："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:135
+msgid "list volume\n"
+msgstr "list volume\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:139
+msgid ""
+"Make sure the volume that contains Windows is correctly assigned the letter "
+"`C:`."
+msgstr "确保包含 Windows 的卷已正确分配盘符 `C:`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:141
+msgid ""
+"If the Windows volume isn't `C:`, you need to change this using the "
+"following commands:"
+msgstr "如果 Windows 卷不是 `C:`，您需要使用以下命令进行更改："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:143
+msgid "select volume [number]\n"
+msgstr "select volume [number]\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:147
+msgid "assign letter=[letter]\n"
+msgstr "assign letter=[letter]\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:151
+msgid ""
+"For example, a \"wrong\" volume might be assigned the letter `C:`. Select it "
+"first, assign it a different letter (e.g. `F:` or `H:`), select the volume "
+"that contains Windows, and then assign it the letter `C:`."
+msgstr ""
+"例如，一个“错误的”卷可能被分配了盘符 `C:`。请先选中它，为它分配一个不同的盘符"
+"（例如 `F:` 或 `H:`），选中包含 Windows 的卷，然后为其分配盘符 `C:`。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:153
+msgid ""
+"![Disk partitioning example](/images/windows-ahci/windows-10-diskpart.png)"
+msgstr "![磁盘分区示例](/images/windows-ahci/windows-10-diskpart.png)"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:153
+msgid "Disk partitioning example"
+msgstr "磁盘分区示例"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:155
+msgid "Exit the `diskpart` utility:"
+msgstr "退出 `diskpart` 实用工具："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:157
+msgid "exit\n"
+msgstr "exit\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:161
+msgid "Repair the problem"
+msgstr "修复问题"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:163
+msgid "Run the `bcdedit repair` command:"
+msgstr "运行 `bcdedit repair` 命令："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:165
+msgid "bcdedit /deletevalue {default} safeboot\n"
+msgstr "bcdedit /deletevalue {default} safeboot\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:169
+msgid "If the previous command does not work, try alternative commands:"
+msgstr "如果上一条命令无效，请尝试以下替代命令："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:171
+msgid "bcdedit /deletevalue {current} safeboot\n"
+msgstr "bcdedit /deletevalue {current} safeboot\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:175
+msgid "bcdedit /deletevalue safeboot\n"
+msgstr "bcdedit /deletevalue safeboot\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:179
+msgid ""
+"If the previous command completes successfully, exit the command prompt, the "
+"Windows recovery console will restart, and Windows should load normally, "
+"with the controller mode set to AHCI."
+msgstr ""
+"如果上一条命令成功完成，请退出命令提示符，Windows 恢复控制台将重新启动，"
+"Windows 应以 AHCI 控制器模式正常加载。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:181
+msgid ""
+"If Windows does not start correctly, you can then manually recreate the boot "
+"loader file."
+msgstr "如果 Windows 无法正常启动，您可以随后手动重新创建引导加载程序文件。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:183
+msgid "Recreating the boot loader file"
+msgstr "重新创建引导加载程序文件"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:185
+msgid ""
+"To this end, you need to access either the System partition or the EFI "
+"partition on your computer. The Windows disk layout typically includes one "
+"of these two configurations:"
+msgstr ""
+"为此，您需要访问计算机上的系统分区或 EFI 分区。Windows 磁盘布局通常包括以下两"
+"种配置之一："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:187
+msgid ""
+"A volume that contains Windows (`C:`) and a small hidden partition, usually "
+"100MB in size called System partition, formatted as NTFS. It contains the "
+"files needed to start (boot) Windows, as well as recovery tools to help you "
+"diagnose and repair your system when it does not start correctly."
+msgstr ""
+"一个包含 Windows（`C:`）的卷和一个通常为 100MB 的小型隐藏分区（称为系统分区，"
+"格式为 NTFS）。该分区包含启动 Windows 所需的文件，以及帮助您在系统无法正常启"
+"动时诊断和修复系统的恢复工具。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:189
+msgid ""
+"On UEFI-based computers, a volume that contains Windows (`C:`) and a boot "
+"partition (also called EFI), typically 256-512MB in size, formatted as "
+"FAT32. This partition contains the files needed to start (boot) Windows."
+msgstr ""
+"在基于 UEFI 的计算机上，是一个包含 Windows（`C:`）的卷和一个启动分区（也称为 "
+"EFI），通常为 256-512MB，格式为 FAT32。该分区包含启动 Windows 所需的文件。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:191
+msgid "You need to access the partition to make the necessary changes."
+msgstr "您需要访问该分区以进行必要的更改。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:193
+msgid ""
+"If you have already run the `diskpart` utility, you do not need to do "
+"anything at this point, you only need to check the letter that is assigned "
+"to this partition (e.g. letter `F:`)."
+msgstr ""
+"如果您已经运行过 `diskpart` 实用工具，此时无需再做任何操作，只需检查分配给该"
+"分区的盘符（例如盘符 `F:`）。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:195
+msgid ""
+"Assuming letter `F:` for the boot partition, use the following commands:"
+msgstr "假设启动分区的盘符为 `F:`，请使用以下命令："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:197
+msgid "Switch to the boot partition:"
+msgstr "切换到启动分区："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:199
+msgid "F:\n"
+msgstr "F:\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:203
+msgid "cd boot\n"
+msgstr "cd boot\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:207
+msgid "Move the existing boot file aside:"
+msgstr "将现有的引导文件移到一旁："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:209
+msgid "ren BCD BCD.bak\n"
+msgstr "ren BCD BCD.bak\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:213
+msgid "Create a new one:"
+msgstr "创建一个新的："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:215
+msgid "bcdboot c:\\windows /l en-us /s f: /f ALL\n"
+msgstr "bcdboot c:\\windows /l en-us /s f: /f ALL\n"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:219
+msgid ""
+"The `bcdboot` command initializes the system partition by using BCD files "
+"from the `C:\\Windows` folder."
+msgstr ""
+"`bcdboot` 命令通过使用 `C:\\Windows` 文件夹中的 BCD 文件来初始化系统分区。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:221
+msgid "The options used in the command:"
+msgstr "命令中使用的选项："
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:223
+msgid "`/l en-us`"
+msgstr "`/l en-us`"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:224
+msgid "Use the `en-us` locale."
+msgstr "使用 `en-us` 区域设置。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:226
+msgid "`/s f:`"
+msgstr "`/s f:`"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:227
+msgid "Target the system partition assigned letter `F:`."
+msgstr "以分配了盘符 `F:` 的系统分区为目标。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:229
+msgid "`/f ALL`"
+msgstr "`/f ALL`"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:230
+msgid "Create boot files both for UEFI and BIOS."
+msgstr "同时创建 UEFI 和 BIOS 的引导文件。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:232
+msgid ""
+"Once the previous command completes, reboot. Windows should start normally."
+msgstr "上一条命令完成后，重新启动。Windows 应正常启动。"
+
+#: ../../../how-to/reconfigure-windows-to-use-ahci.md:234
+msgid ""
+"You can now re-launch the Ubuntu installer and finish the side-by-side setup "
+"of the two operating systems."
+msgstr "您现在可以重新启动 Ubuntu 安装程序，并完成两个操作系统的并行安装设置。"

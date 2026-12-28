@@ -1,0 +1,1182 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026
+# This file is distributed under the same license as the Ubuntu Desktop package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ubuntu Desktop main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 21:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:0
+msgid ""
+"Configure smart card login on Ubuntu Desktop with SSSD, GDM and GNOME "
+"Settings Daemon, map certificates to users and troubleshoot."
+msgstr ""
+"使用 SSSD、GDM 和 GNOME 设置守护进程在 Ubuntu Desktop 上配置智能卡登录，将证"
+"书映射到用户并进行故障排查。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:7
+msgid "Topics: Security"
+msgstr "主题：安全"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:11
+msgid "Log in using a smart card"
+msgstr "使用智能卡登录"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:13
+msgid ""
+"<!--\n"
+"Author: Marco Trevisan <marco.trevisan@canonical.com>\n"
+"-->\n"
+msgstr ""
+"<!--\n"
+"Author: Marco Trevisan <marco.trevisan@canonical.com>\n"
+"-->\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:17
+msgid ""
+"Learn how to configure smart card authentication in Ubuntu desktop using "
+"SSSD as security service daemon"
+msgstr ""
+"了解如何使用 SSSD 作为安全服务守护进程，在 Ubuntu 桌面中配置智能卡身份验证"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:19
+msgid "Overview"
+msgstr "概述"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:22
+msgid ""
+"If you have a smart card, you can configure the Ubuntu desktop to accept "
+"your  smart card instead of a password for user authentication. You can then "
+"log in with your smart card."
+msgstr ""
+"如果您有智能卡，可以配置 Ubuntu 桌面接受智能卡而非密码进行用户身份验证。之后"
+"您就可以使用智能卡登录。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:24
+msgid ""
+"You'll learn how to configure smart card authentication in the SSSD "
+"authentication daemon, the GDM login screen, the GNOME Settings Daemon and "
+"components that are common to headless setups."
+msgstr ""
+"您将学习如何在 SSSD 身份验证守护进程、GDM 登录界面、GNOME 设置守护进程以及无"
+"头环境常用的组件中配置智能卡身份验证。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:26
+msgid "If you want to use your smart card in a different way:"
+msgstr "如果您想以其他方式使用智能卡："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:28
+msgid ""
+"To enable smart cards on a **server**, see {external:ref}`smart-card-"
+"authentication` in the Ubuntu Server documentation."
+msgstr ""
+"要在**服务器**上启用智能卡，请参阅 Ubuntu Server 文档中的 {external:ref}"
+"`smart-card-authentication`。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:29
+msgid ""
+"To sign content in the **web browser** with your smart card, see {ref}"
+"`enable-smart-cards-in-snapped-browsers`."
+msgstr ""
+"要使用智能卡在**网络浏览器**中签署内容，请参阅 {ref}`enable-smart-cards-in-"
+"snapped-browsers`。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:31
+msgid "What you'll learn"
+msgstr "您将学到什么"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:33
+msgid ""
+"How to get smart card certificates and how they are used for authentication"
+msgstr "如何获取智能卡证书，以及它们如何用于身份验证"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:34
+msgid "How to enable GDM smart card authentication for local users"
+msgstr "如何为本地用户启用 GDM 智能卡身份验证"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:35
+msgid "How to debug configuration issues"
+msgstr "如何调试配置问题"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:37
+msgid "What you'll need"
+msgstr "您需要准备的内容"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:39
+msgid "Ubuntu 20.04 or newer"
+msgstr "Ubuntu 20.04 或更高版本"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:40
+msgid ""
+"A smart card and a smart card reader (sometimes the reader is embedded in "
+"the card itself as for YubiKey)"
+msgstr ""
+"一张智能卡和一个智能卡读卡器（有时读卡器就内置于卡片本身，例如 YubiKey）"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:41
+msgid ""
+"Smart card module supported by [`p11-kit`](https://p11-glue.github.io/p11-"
+"glue/p11-kit.html), in this guide we use cards supported by [OpenSC](https://"
+"github.com/OpenSC/OpenSC/wiki)."
+msgstr ""
+"由 [`p11-kit`](https://p11-glue.github.io/p11-glue/p11-kit.html) 支持的智能卡"
+"模块。在本指南中，我们使用由 [OpenSC](https://github.com/OpenSC/OpenSC/wiki) "
+"支持的卡片。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:42
+msgid ""
+"The smart card certificate's certificate authority certificate in PEM format"
+msgstr "PEM 格式的智能卡证书的证书颁发机构证书"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:43
+msgid ""
+"The `libpam-sss` package installed (it is already the case in versions newer "
+"than Ubuntu 20.04)."
+msgstr "已安装 `libpam-sss` 软件包（在高于 Ubuntu 20.04 的版本中已默认如此）。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:45
+msgid "Prerequisites"
+msgstr "前提条件"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:47
+msgid ""
+"The smart card in use is expected to contain one or more X.509 certificates "
+"and the corresponding private keys to be used for authentication."
+msgstr "所用的智能卡应包含一个或多个 X.509 证书，以及用于身份验证的相应私钥。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:49
+msgid ""
+"Smart card-based authentication is based on the principle that such "
+"certificate is associated to an user and unlocking the card gives the user "
+"access to the system."
+msgstr ""
+"基于智能卡的身份验证基于这样一个原则：此类证书与某个用户相关联，解锁卡片即授"
+"予该用户访问系统的权限。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:51
+msgid ""
+"This guide assumes having a smart card reader supported by [OpenSC](https://"
+"github.com/OpenSC/OpenSC/wiki), but setup for other libraries supported by "
+"[`p11-kit`](https://p11-glue.github.io/p11-glue/p11-kit.html) should not "
+"differ substantially."
+msgstr ""
+"本指南假设您有一个受 [OpenSC](https://github.com/OpenSC/OpenSC/wiki) 支持的智"
+"能卡读卡器，但针对 [`p11-kit`](https://p11-glue.github.io/p11-glue/p11-"
+"kit.html) 支持的其他库的设置也不应有太大差异。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:53
+msgid ""
+"The SSSD PAM module, needed for authentication, already installed after "
+"20.04:"
+msgstr "身份验证所需的 SSSD PAM 模块，在 20.04 之后已默认安装："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:63
+msgid ""
+"The smart card module: replace this with the PKCS#11 driver supporting your "
+"device:"
+msgstr "智能卡模块：请将其替换为支持您设备的 PKCS#11 驱动程序："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:73
+msgid ""
+"This is needed to expose the smart card reader, already installed after "
+"20.04:"
+msgstr "这是暴露智能卡读卡器所必需的，在 20.04 之后已默认安装："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:83
+msgid "Smart card PKCS#11 modules"
+msgstr "智能卡 PKCS#11 模块"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:85
+msgid ""
+"While `opensc-pkcs11` supports a wide number of smart cards, some of them "
+"may require specific PKCS#11 modules that should be provided by the card "
+"manufacturer, and you must refer to your vendor to install the proper one."
+msgstr ""
+"虽然 `opensc-pkcs11` 支持大量智能卡，但其中一些可能需要由卡片制造商提供的特"
+"定 PKCS#11 模块，您必须联系供应商以安装合适的模块。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:87
+msgid ""
+"All the modules supported by [`p11-kit`](https://p11-glue.github.io/p11-glue/"
+"p11-kit.html) can be used."
+msgstr ""
+"可以使用 [`p11-kit`](https://p11-glue.github.io/p11-glue/p11-kit.html) 支持的"
+"所有模块。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:89
+msgid ""
+"In case that custom PKCS#11 modules are used, you need to ensure that `p11-"
+"kit` is properly [configured](https://p11-glue.github.io/p11-glue/p11-kit/"
+"manual/config.html) so that it can find them."
+msgstr ""
+"如果使用自定义 PKCS#11 模块，您需要确保 `p11-kit` 已正确[配置](https://p11-"
+"glue.github.io/p11-glue/p11-kit/manual/config.html)，以便能够找到它们。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:91
+msgid ""
+"In any case, `p11-kit` command will provide information regarding all the "
+"configured modules (with relative tokens if they're inserted and readable) "
+"that can be used for authentication:"
+msgstr ""
+"无论如何，`p11-kit` 命令都会提供有关所有已配置模块（以及插入且可读时的相关令"
+"牌）的信息，这些模块可用于身份验证："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:-1
+msgid ""
+"p11-kit-trust: p11-kit-trust.so\n"
+"    library-description: PKCS#11 Kit Trust Module\n"
+"    library-manufacturer: PKCS#11 Kit\n"
+"    library-version: 0.23\n"
+"    token: System Trust\n"
+"        manufacturer: PKCS#11 Kit\n"
+"        model: p11-kit-trust\n"
+"        serial-number: 1\n"
+"        hardware-version: 0.23\n"
+"        flags:\n"
+"               write-protected\n"
+"               token-initialized\n"
+"opensc-pkcs11: opensc-pkcs11.so\n"
+"    library-description: OpenSC smartcard framework\n"
+"    library-manufacturer: OpenSC Project\n"
+"    library-version: 0.20\n"
+"    token: MARCO TREVISAN (PIN CNS0)\n"
+"        manufacturer: IC: STMicroelectronics; mask:...\n"
+"        model: PKCS#15 emulated\n"
+"        serial-number: 6090010669298009\n"
+"        flags:\n"
+"               login-required\n"
+"               user-pin-initialized\n"
+"               token-initialized\n"
+"               user-pin-locked"
+msgstr ""
+"p11-kit-trust: p11-kit-trust.so\n"
+"    library-description: PKCS#11 Kit Trust Module\n"
+"    library-manufacturer: PKCS#11 Kit\n"
+"    library-version: 0.23\n"
+"    token: System Trust\n"
+"        manufacturer: PKCS#11 Kit\n"
+"        model: p11-kit-trust\n"
+"        serial-number: 1\n"
+"        hardware-version: 0.23\n"
+"        flags:\n"
+"               write-protected\n"
+"               token-initialized\n"
+"opensc-pkcs11: opensc-pkcs11.so\n"
+"    library-description: OpenSC smartcard framework\n"
+"    library-manufacturer: OpenSC Project\n"
+"    library-version: 0.20\n"
+"    token: MARCO TREVISAN (PIN CNS0)\n"
+"        manufacturer: IC: STMicroelectronics; mask:...\n"
+"        model: PKCS#15 emulated\n"
+"        serial-number: 6090010669298009\n"
+"        flags:\n"
+"               login-required\n"
+"               user-pin-initialized\n"
+"               token-initialized\n"
+"               user-pin-locked"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:127
+msgid "Extracting smart card X.509 Certificate"
+msgstr "提取智能卡 X.509 证书"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:129
+msgid ""
+"While the card certificate itself is not required, it's useful to save it in "
+"a `card-cert.pem` file to be used for debugging during this guide."
+msgstr ""
+"虽然卡片证书本身并非必需，但将其保存到 `card-cert.pem` 文件中，便于在本指南过"
+"程中进行调试。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:131
+msgid ""
+"The procedures to extract a certificate are explained in the [Ubuntu Server "
+"smart card authentication guide](https://documentation.ubuntu.com/server/how-"
+"to/security/smart-card-authentication/index.html#x-509-smart-card-"
+"certificates) and we won't duplicate it here, but we'll just assume that the "
+"card certificate is saved in a file called `card-cert.pem` from now on."
+msgstr ""
+"提取证书的步骤在 [Ubuntu Server 智能卡身份验证指南](https://"
+"documentation.ubuntu.com/server/how-to/security/smart-card-authentication/"
+"index.html#x-509-smart-card-certificates)中已有说明，我们不会在此重复，从现在"
+"起，我们只假定卡片证书已保存到名为 `card-cert.pem` 的文件中。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:133
+msgid "Once the authentication is working this file can be safely removed."
+msgstr "身份验证正常工作后，可以安全地删除此文件。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:135
+msgid "Certificate Authority verification"
+msgstr "证书颁发机构验证"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:137
+msgid ""
+"The card certificate must be allowed by a Certificate Authority, and the CA "
+"certificate file should be available in PEM format (we assume is called `CA-"
+"Auth-cert.pem` here)."
+msgstr ""
+"卡片证书必须获得某个证书颁发机构的认可，并且该 CA 证书文件应以 PEM 格式提供"
+"（此处我们假定其名为 `CA-Auth-cert.pem`）。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:139
+msgid "You can check this:"
+msgstr "您可以这样检查："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:141
+msgid "List certificates:"
+msgstr "列出证书："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:-1
+msgid ""
+"Using reader with a card: Alcor Micro AU9560 00 00\n"
+"X.509 Certificate [CNS1]\n"
+"\tObject Flags   : [0x00]\n"
+"\tAuthority      : no\n"
+"\tPath           : 3f00140090012002\n"
+"\tID             : 02\n"
+"\tEncoded serial : 02 10 0357B1EC0EB725BA67BD2D838DDF93D5"
+msgstr ""
+"Using reader with a card: Alcor Micro AU9560 00 00\n"
+"X.509 Certificate [CNS1]\n"
+"\tObject Flags   : [0x00]\n"
+"\tAuthority      : no\n"
+"\tPath           : 3f00140090012002\n"
+"\tID             : 02\n"
+"\tEncoded serial : 02 10 0357B1EC0EB725BA67BD2D838DDF93D5"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:167
+msgid "See the certificate contents:"
+msgstr "查看证书内容："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:177
+msgid "Verify it is valid for the given CA:"
+msgstr "验证它对给定的 CA 是否有效："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:187
+msgid "Configure SSSD"
+msgstr "配置 SSSD"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:189
+msgid "Disclaimer"
+msgstr "免责声明"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:191
+msgid ""
+"SSSD is the default authentication daemon in Ubuntu it and supports various "
+"identity managers. Configuring them (such as FreeIPA, LDAP, Kerberos and "
+"others) is out the scope of this guide, but you can refer to {manpage}"
+"`sssd.conf(5)` and [SSSD official documentation](https://sssd.io/docs/"
+"introduction.html) for further reference on the topic."
+msgstr ""
+"SSSD 是 Ubuntu 中的默认身份验证守护进程，支持多种身份管理服务。配置它们（例"
+"如 FreeIPA、LDAP、Kerberos 等）不在本指南的范围内，但您可以参考 {manpage}"
+"`sssd.conf(5)` 和 [SSSD 官方文档](https://sssd.io/docs/introduction.html)以进"
+"一步了解该主题。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:193
+msgid ""
+"For the purpose of this guide, we're going to show how SSSD should be "
+"configured for local user access, that is still something useful to enhance "
+"the security of a desktop computer, so that the user login is protected by a "
+"stronger authentication mechanism."
+msgstr ""
+"就本指南而言，我们将展示如何为本地用户访问配置 SSSD，这仍然有助于增强台式计算"
+"机的安全性，使用户登录受到更强身份验证机制的保护。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:195
+msgid ""
+"In the next steps we'll mention to change `sssd.conf` file by that we intend "
+"that the file in `/etc/sssd/sssd.conf` must be changed, note that these are "
+"just examples and this can be done using:"
+msgstr ""
+"在接下来的步骤中，当我们提到更改 `sssd.conf` 文件时，我们指的是必须更改 `/"
+"etc/sssd/sssd.conf` 中的文件。请注意，这些只是示例，可以使用以下方式完成："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:206
+msgid ""
+"The `sssd.conf` file **must** be owned by `root` and have permissions set to "
+"`600`."
+msgstr "`sssd.conf` 文件**必须**归 `root` 所有，且权限设置为 `600`。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:208
+msgid "If this is not the case, the file won't be loaded by SSSD."
+msgstr "如果不是这样，SSSD 将不会加载该文件。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:212
+msgid "SSSD **must** be restarted after each configuration change."
+msgstr "每次更改配置后，都**必须**重启 SSSD。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:214
+msgid "This can be done with `systemctl restart sssd`."
+msgstr "可以使用 `systemctl restart sssd` 完成。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:216
+msgid ""
+"It's possible to check if configuration is correct, temporary launching the "
+"daemon with `sudo sssd -d9 -i`."
+msgstr "可以通过临时以 `sudo sssd -d9 -i` 启动守护进程来检查配置是否正确。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:219
+msgid "Include the CA certificates in the SSSD CA database"
+msgstr "将 CA 证书纳入 SSSD CA 数据库"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:221
+msgid ""
+"Since SSSD using OpenSSL under the hood, we need to add the certificate to "
+"the SSSD well known certificate path (if not changed via "
+"`sssd.certificate_verification` option) as PEM format, so copying the CA "
+"certificates (can be a chain of certificates) to `/etc/sssd/pki/"
+"sssd_auth_ca_db.pem` should be enough:"
+msgstr ""
+"由于 SSSD 底层使用 OpenSSL，我们需要以 PEM 格式将证书添加到 SSSD 的已知证书路"
+"径中（如果未通过 `sssd.certificate_verification` 选项更改），因此将 CA 证书"
+"（可以是一个证书链）复制到 `/etc/sssd/pki/sssd_auth_ca_db.pem` 即可："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:239
+msgid "CA Certificate verification options"
+msgstr "CA 证书验证选项"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:241
+msgid ""
+"The smart card certificate verification against its Certificate Authority "
+"certificate can be tuned using various `sssd.conf` options."
+msgstr ""
+"可以使用各种 `sssd.conf` 选项调整智能卡证书针对其证书颁发机构证书的验证方式。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:243
+msgid "For example:"
+msgstr "例如："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:245
+msgid ""
+"[sssd]\n"
+"# To validate a certificate against an incomplete CA chain\n"
+"certificate_verification = partial_chain\n"
+"\n"
+"[pam]\n"
+"# To define a custom ca-certificates path\n"
+"pam_cert_db_path = /etc/ssl/certs/ca-certificates.crt\n"
+msgstr ""
+"[sssd]\n"
+"# To validate a certificate against an incomplete CA chain\n"
+"certificate_verification = partial_chain\n"
+"\n"
+"[pam]\n"
+"# To define a custom ca-certificates path\n"
+"pam_cert_db_path = /etc/ssl/certs/ca-certificates.crt\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:255
+#: ../../../how-to/log-in-using-a-smart-card.md:356
+#: ../../../how-to/log-in-using-a-smart-card.md:565
+msgid "Troubleshooting"
+msgstr "故障排查"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:257
+msgid ""
+"Card certificate verification can be simulated using SSSD tools directly, by "
+"using the command SSSD's `p11_child`:"
+msgstr ""
+"可以直接使用 SSSD 工具，通过 SSSD 的 `p11_child` 命令来模拟卡片证书验证："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:259
+msgid "In Ubuntu 20.04:"
+msgstr "在 Ubuntu 20.04 中："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:269
+msgid "In Ubuntu 22.04 and later versions:"
+msgstr "在 Ubuntu 22.04 及更高版本中："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:279
+msgid ""
+"If the certificate verification succeeds, the tool should output the card "
+"certificate name, its ID and the certificate itself in base64 format (other "
+"than debug data):"
+msgstr ""
+"如果证书验证成功，该工具应输出卡片证书名称、其 ID 以及 base64 格式的证书本身"
+"（调试数据除外）："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:-1
+msgid ""
+"(Mon Sep 11 16:33:32:129558 2023) [p11_child[1965]] [do_card] (0x4000): "
+"Found certificate has key id [02].\n"
+"MARCO TREVISAN (PIN CNS1)\n"
+"/usr/lib/x86_64-linux-gnu/pkcs11/opensc-pkcs11.so\n"
+"02\n"
+"CNS1\n"
+"MIIHXDCCBUSgAwIBAgIQA1ex7...."
+msgstr ""
+"(Mon Sep 11 16:33:32:129558 2023) [p11_child[1965]] [do_card] (0x4000): "
+"Found certificate has key id [02].\n"
+"MARCO TREVISAN (PIN CNS1)\n"
+"/usr/lib/x86_64-linux-gnu/pkcs11/opensc-pkcs11.so\n"
+"02\n"
+"CNS1\n"
+"MIIHXDCCBUSgAwIBAgIQA1ex7...."
+
+#: ../../../how-to/log-in-using-a-smart-card.md:291
+msgid ""
+"For checking if the smart card works, without doing any verification check "
+"(and so for debugging purposes the option) `--verify=no_ocsp` can also be "
+"used, while `--verify=partial_chain` can be used to do incomplete CA "
+"verification."
+msgstr ""
+"要检查智能卡是否正常工作而又不进行任何验证检查（因此此选项也用于调试），可以"
+"使用 `--verify=no_ocsp`；而 `--verify=partial_chain` 可用于执行不完整的 CA 验"
+"证。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:293
+msgid "Enable PAM service"
+msgstr "启用 PAM 服务"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:295
+msgid ""
+"SSSD is a coordinator of various services, in order to support PAM we need "
+"to explicitly enable it in `sssd.conf`:"
+msgstr ""
+"SSSD 是多种服务的协调者，为了支持 PAM，我们需要在 `sssd.conf` 中显式启用它："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:297
+msgid ""
+"[sssd]\n"
+"services = pam # This line can contain a list of other services\n"
+"\n"
+"[pam]\n"
+"pam_cert_auth = True\n"
+msgstr ""
+"[sssd]\n"
+"services = pam # This line can contain a list of other services\n"
+"\n"
+"[pam]\n"
+"pam_cert_auth = True\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:305
+msgid "Certificates Mapping"
+msgstr "证书映射"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:307
+msgid ""
+"As explained, in order to make an user safely access to the system via a "
+"smart card, we need to associate one of the X.509 certificates that is "
+"present in the card to a system user."
+msgstr ""
+"如前所述，为了让用户通过智能卡安全地访问系统，我们需要将卡片中存在的某个 "
+"X.509 证书与某个系统用户关联起来。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:309
+msgid ""
+"The way of doing this changes slightly depending on the authentication "
+"provider in use, but as said, we're going to show the case for local users, "
+"that should not differ much from what can be done in more complex setups."
+msgstr ""
+"具体做法会因所使用的身份验证提供程序而略有不同，但如前所述，我们将展示本地用"
+"户的情况，这应与更复杂设置中的做法没有太大差异。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:311
+msgid ""
+"Mapping for more complex configurations can be done following the official "
+"[SSSD documentation](https://sssd.io/design-pages/"
+"matching_and_mapping_certificates.html) depending on [providers](https://"
+"sssd.io/design-pages/certmaps_for_LDAP_AD_file.html)."
+msgstr ""
+"更复杂配置的映射可以按照官方 [SSSD 文档](https://sssd.io/design-pages/"
+"matching_and_mapping_certificates.html)根据[提供程序](https://sssd.io/design-"
+"pages/certmaps_for_LDAP_AD_file.html)来完成。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:313
+msgid "For local users"
+msgstr "对于本地用户"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:316
+msgid "This is just **an example**."
+msgstr "这仅**是一个示例**。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:318
+msgid "Configuration shown here must be adapted to match specific cases."
+msgstr "此处展示的配置必须根据具体情况进行调整。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:321
+msgid ""
+"When using only local users, SSSD can be configured to define a `local` "
+"domain that maps all the local users."
+msgstr ""
+"当仅使用本地用户时，可以将 SSSD 配置为定义一个映射所有本地用户的 `local` 域。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:323
+msgid ""
+"Certificates can be associated to users using the card certificate subject, "
+"so in our example:"
+msgstr ""
+"可以使用卡片证书的使用者（subject）将证书与用户关联，因此在我们的示例中："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:-1
+msgid ""
+"subject=C=IT,O=Some Organization,OU=REGIONE "
+"TOSCANA,SN=TREVISAN,GN=MARCO,CN=TRVMRC[...data-removed...]/"
+"6090033068507002.UyMnHxfF3gkAeBYHhxa6V1Edazs="
+msgstr ""
+"subject=C=IT,O=Some Organization,OU=REGIONE "
+"TOSCANA,SN=TREVISAN,GN=MARCO,CN=TRVMRC[...data-removed...]/"
+"6090033068507002.UyMnHxfF3gkAeBYHhxa6V1Edazs="
+
+#: ../../../how-to/log-in-using-a-smart-card.md:335
+msgid "The `sssd.conf` configuration for the user `foo` would be:"
+msgstr "用户 `foo` 的 `sssd.conf` 配置如下："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:337
+msgid ""
+"[sssd]\n"
+"services = pam\n"
+"domains = local\n"
+"\n"
+"[certmap/local/foo]\n"
+"matchrule = <SUBJECT>.*CN=TRVMRC[A-Z0-9]+/"
+"6090033068507002\\.UyMnHxfF3gkAeBYHhxa6V1Edazs=.*\n"
+"\n"
+"[domain/local]\n"
+"id_provider = proxy\n"
+"proxy_lib_name = files\n"
+"local_auth_policy = only\n"
+"\n"
+"[pam]\n"
+"pam_cert_auth = True\n"
+msgstr ""
+"[sssd]\n"
+"services = pam\n"
+"domains = local\n"
+"\n"
+"[certmap/local/foo]\n"
+"matchrule = <SUBJECT>.*CN=TRVMRC[A-Z0-9]+/"
+"6090033068507002\\.UyMnHxfF3gkAeBYHhxa6V1Edazs=.*\n"
+"\n"
+"[domain/local]\n"
+"id_provider = proxy\n"
+"proxy_lib_name = files\n"
+"local_auth_policy = only\n"
+"\n"
+"[pam]\n"
+"pam_cert_auth = True\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:354
+msgid ""
+"Note that the section where the `matchrule` regex is, should be in the form "
+"`[certmap/$PROVIDER/$USER_ID]`."
+msgstr ""
+"请注意，包含 `matchrule` 正则表达式的部分应采用 `[certmap/$PROVIDER/"
+"$USER_ID]` 的形式。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:358
+msgid ""
+"User mapping can be tested working in versions newer than Ubuntu 20.04 with:"
+msgstr "在高于 Ubuntu 20.04 的版本中，可以这样测试用户映射是否正常工作："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:372
+msgid "That should return the object path containing the expected user ID:"
+msgstr "这应返回包含预期用户 ID 的对象路径："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:-1
+msgid ""
+"method return time=1605127192.698667 sender=:1.1628 -> destination=:1.1629 "
+"serial=6 reply_serial=2\n"
+"   array [\n"
+"      object path \"/org/freedesktop/sssd/infopipe/Users/implicit_5ffiles/"
+"1000\"\n"
+"   ]"
+msgstr ""
+"method return time=1605127192.698667 sender=:1.1628 -> destination=:1.1629 "
+"serial=6 reply_serial=2\n"
+"   array [\n"
+"      object path \"/org/freedesktop/sssd/infopipe/Users/implicit_5ffiles/"
+"1000\"\n"
+"   ]"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:382
+msgid "Example of SSSD configuration"
+msgstr "SSSD 配置示例"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:384
+msgid ""
+"The SSSD configuration for accessing to the system is out of the scope of "
+"this document, however for smart card login it should contain at least such "
+"values:"
+msgstr ""
+"用于访问系统的 SSSD 配置不在本文档范围内，但用于智能卡登录时，它至少应包含以"
+"下值："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:386
+msgid ""
+"[sssd]\n"
+"# Comma separated list of domains\n"
+";domains = your-domain1, your-domain2\n"
+"\n"
+"# comma-separated list of SSSD services\n"
+"# pam might be implicitly loaded already, so the line is optional\n"
+"services = pam\n"
+"\n"
+"# You can enable debug of the SSSD daemon\n"
+"# Logs will be in /var/log/sssd/sssd.log\n"
+";debug_level = 10\n"
+"\n"
+"# A mapping between the Smart Card certificate and users\n"
+";[certmap/your-domain1/<username1>]\n"
+";matchrule = <SUBJECT>.*CN=<REGEX MATCHING CARD1 CN>.*\n"
+"\n"
+";[certmap/your-domain2/<username2>]\n"
+";matchrule = <SUBJECT>.*CN=<REGEX MATCHING CARD2 CN>.*\n"
+"\n"
+"[pam]\n"
+"pam_cert_auth = True\n"
+"\n"
+"# The Certificate DB to be used:\n"
+"# - Needs to be an openSSL CA certificates list\n"
+";pam_cert_db_path = /etc/ssl/certs/ca-certificates.crt\n"
+"\n"
+"# You can enable debug infos for the PAM module\n"
+"# Logs will be in /var/log/sssd/sssd_pam.log\n"
+"# p11 child logs are in /var/log/sssd/p11_child.log\n"
+"# standard auth logs are in /var/log/auth.log\n"
+";pam_verbosity = 10\n"
+";debug_level = 10\n"
+msgstr ""
+"[sssd]\n"
+"# Comma separated list of domains\n"
+";domains = your-domain1, your-domain2\n"
+"\n"
+"# comma-separated list of SSSD services\n"
+"# pam might be implicitly loaded already, so the line is optional\n"
+"services = pam\n"
+"\n"
+"# You can enable debug of the SSSD daemon\n"
+"# Logs will be in /var/log/sssd/sssd.log\n"
+";debug_level = 10\n"
+"\n"
+"# A mapping between the Smart Card certificate and users\n"
+";[certmap/your-domain1/<username1>]\n"
+";matchrule = <SUBJECT>.*CN=<REGEX MATCHING CARD1 CN>.*\n"
+"\n"
+";[certmap/your-domain2/<username2>]\n"
+";matchrule = <SUBJECT>.*CN=<REGEX MATCHING CARD2 CN>.*\n"
+"\n"
+"[pam]\n"
+"pam_cert_auth = True\n"
+"\n"
+"# The Certificate DB to be used:\n"
+"# - Needs to be an openSSL CA certificates list\n"
+";pam_cert_db_path = /etc/ssl/certs/ca-certificates.crt\n"
+"\n"
+"# You can enable debug infos for the PAM module\n"
+"# Logs will be in /var/log/sssd/sssd_pam.log\n"
+"# p11 child logs are in /var/log/sssd/p11_child.log\n"
+"# standard auth logs are in /var/log/auth.log\n"
+";pam_verbosity = 10\n"
+";debug_level = 10\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:421
+msgid ""
+"In general what's in the configuration file will affect the way SSSD will "
+"call the `p11_child` tool (that is the one in charge for the actual "
+"authentication). Check {manpage}`sssd.conf(5)` for details."
+msgstr ""
+"一般来说，配置文件中的内容会影响 SSSD 调用 `p11_child` 工具（即负责实际身份验"
+"证的工具）的方式。详情请参阅 {manpage}`sssd.conf(5)`。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:424
+msgid ""
+"Every time the configuration is changed SSSD should be restarted (`systemctl "
+"restart sssd`)."
+msgstr "每次更改配置后都应重启 SSSD（`systemctl restart sssd`）。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:426
+msgid "Configure GDM"
+msgstr "配置 GDM"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:428
+msgid ""
+"GDM is the default desktop manager in GNOME and Ubuntu. You can configure "
+"whether GDM requires password authentication or smart card authentication, "
+"or if it lets you choose the authentication method at login."
+msgstr ""
+"GDM 是 GNOME 和 Ubuntu 中的默认桌面管理器。您可以配置 GDM 是要求密码身份验证"
+"还是智能卡身份验证，或者是否让您在登录时选择身份验证方法。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:430
+msgid "The configuration is saved in the `/etc/pam.d/gdm-smartcard` PAM file."
+msgstr "该配置保存在 `/etc/pam.d/gdm-smartcard` PAM 文件中。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:433
+msgid ""
+"Starting with Ubuntu 26.10, the login screen features a menu button where "
+"you can select between all the enabled authentication methods."
+msgstr ""
+"从 Ubuntu 26.10 开始，登录界面提供了一个菜单按钮，您可以在所有已启用的身份验"
+"证方法之间进行选择。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:436
+msgid "Require smart card authentication"
+msgstr "要求智能卡身份验证"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:438
+msgid "With this PAM configuration, users need a smart card to log in."
+msgstr "使用此 PAM 配置，用户需要智能卡才能登录。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:440
+msgid "This is the default configuration, but we document it for completeness:"
+msgstr "这是默认配置，但我们将其记录下来以保持完整："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:450
+msgid "Enable smart card access with password fallback"
+msgstr "启用智能卡访问并回退到密码"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:452
+msgid ""
+"Using this PAM configuration smart card access will tried first, if no smart "
+"card is available or the smart card verification fails, the password "
+"authentication will be used instead:"
+msgstr ""
+"使用此 PAM 配置时，将首先尝试智能卡访问；如果没有可用的智能卡或智能卡验证失"
+"败，则改用密码身份验证："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:469
+msgid "Disable password access in GDM settings"
+msgstr "在 GDM 设置中禁用密码访问"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:471
+msgid ""
+"This can be done to prevent the `gdm-password` PAM configuration to be "
+"loaded. It's not normally required as we already have profiles to avoid "
+"this, but it could be useful in some scenarios:"
+msgstr ""
+"这样做可以防止加载 `gdm-password` PAM 配置。通常并不需要，因为我们已经有了避"
+"免这种情况的配置文件，但在某些场景下可能有用："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:481
+msgid "Disable smart card access in GDM settings"
+msgstr "在 GDM 设置中禁用智能卡访问"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:483
+msgid ""
+"Smart card authentication is always used when a token is inserted in the "
+"reader. There are cases where this is not the wanted behavior, so it can be "
+"disabled."
+msgstr ""
+"当读卡器中插入了令牌时，始终会使用智能卡身份验证。有些情况下这并不是期望的行"
+"为，因此可以将其禁用。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:486
+msgid ""
+"Starting with Ubuntu 26.10, you can select a different authentication method "
+"using a menu on the login screen even when a smart cards is inserted."
+msgstr ""
+"从 Ubuntu 26.10 开始，即使插入了智能卡，您也可以在登录界面通过菜单选择其他身"
+"份验证方法。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:497
+msgid "Lock GDM settings for users"
+msgstr "为用户锁定 GDM 设置"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:499
+msgid ""
+"You can prevent users from changing the authentication settings. This is "
+"done by locking certain GSettings values."
+msgstr ""
+"您可以阻止用户更改身份验证设置。这可以通过锁定某些 GSettings 值来实现。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:501
+msgid ""
+"For example, you can configure that smart cards are required for login but "
+"they're disabled for unlock. Or, you can prevent users from disabling smart "
+"card authentication for unlocking."
+msgstr ""
+"例如，您可以配置为登录需要智能卡，但解锁时禁用智能卡。或者，您可以阻止用户为"
+"解锁禁用智能卡身份验证。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:503
+msgid ""
+"Without applying this lock, users could set up their own configuration that "
+"overrides the system-wide authentication settings."
+msgstr ""
+"如果不应用此锁定，用户就有可能设置自己的配置，从而覆盖系统范围的身份验证设"
+"置。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:505
+msgid ""
+"In the following example, smart card login is enabled, password login is "
+"disabled, and these settings are locked:"
+msgstr "在以下示例中，启用了智能卡登录，禁用了密码登录，并锁定了这些设置："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:507
+msgid ""
+"If the `/etc/dconf/profile/user` file doesn't exist yet, create it with the "
+"following content:"
+msgstr "如果 `/etc/dconf/profile/user` 文件尚不存在，请使用以下内容创建它："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:509
+msgid "`/etc/dconf/profile/user`"
+msgstr "`/etc/dconf/profile/user`"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:509
+msgid ""
+"user-db:user\n"
+"system-db:local"
+msgstr ""
+"user-db:user\n"
+"system-db:local"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:516
+#: ../../../how-to/log-in-using-a-smart-card.md:703
+msgid "Create the `locks` directory:"
+msgstr "创建 `locks` 目录："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:526
+msgid ""
+"To disable password authentication, create the `/etc/dconf/db/local.d/00_gdm-"
+"password-disable` file with the following content:"
+msgstr ""
+"要禁用密码身份验证，请使用以下内容创建 `/etc/dconf/db/local.d/00_gdm-"
+"password-disable` 文件："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:528
+msgid "`/etc/dconf/db/local.d/00_gdm-password-disable`"
+msgstr "`/etc/dconf/db/local.d/00_gdm-password-disable`"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:528
+msgid ""
+"[org/gnome/login-screen]\n"
+"enable-password-authentication=false"
+msgstr ""
+"[org/gnome/login-screen]\n"
+"enable-password-authentication=false"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:535
+msgid ""
+"To enable smart card authentication, create the `/etc/dconf/db/local.d/"
+"00_gdm-smartcard-enable` file with the following content:"
+msgstr ""
+"要启用智能卡身份验证，请使用以下内容创建 `/etc/dconf/db/local.d/00_gdm-"
+"smartcard-enable` 文件："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:537
+msgid "`/etc/dconf/db/local.d/00_gdm-smartcard-enable`"
+msgstr "`/etc/dconf/db/local.d/00_gdm-smartcard-enable`"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:537
+msgid ""
+"[org/gnome/login-screen]\n"
+"enable-smartcard-authentication=true"
+msgstr ""
+"[org/gnome/login-screen]\n"
+"enable-smartcard-authentication=true"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:544
+msgid ""
+"To lock the settings for users, create the `/etc/dconf/db/local.d/locks/"
+"00_gdm-smartcard-locks` file with the following content:"
+msgstr ""
+"要为所有用户锁定这些设置，请使用以下内容创建 `/etc/dconf/db/local.d/locks/"
+"00_gdm-smartcard-locks` 文件："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:546
+msgid "`/etc/dconf/db/local.d/locks/00_gdm-smartcard-locks`"
+msgstr "`/etc/dconf/db/local.d/locks/00_gdm-smartcard-locks`"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:546
+msgid ""
+"/org/gnome/login-screen/enable-password-authentication\n"
+"/org/gnome/login-screen/enable-smartcard-authentication"
+msgstr ""
+"/org/gnome/login-screen/enable-password-authentication\n"
+"/org/gnome/login-screen/enable-smartcard-authentication"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:553
+msgid "Update the system database:"
+msgstr "更新系统数据库："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:563
+msgid ""
+"For more information on the GNOME `dconf` locking system, refer to {manpage}"
+"`dconf(7)` or the [GNOME documentation](https://help.gnome.org/admin/system-"
+"admin-guide/stable/dconf-lockdown.html.en)."
+msgstr ""
+"有关 GNOME `dconf` 锁定系统的更多信息，请参阅 {manpage}`dconf(7)` 或 [GNOME "
+"文档](https://help.gnome.org/admin/system-admin-guide/stable/dconf-"
+"lockdown.html.en)。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:567
+msgid ""
+"Given the amount of components in play, getting a working configuration may "
+"be tricky, so while lower levels of the stack can be tested independently "
+"it's also possible to simulate what GDM does using `pamtester`."
+msgstr ""
+"鉴于涉及的组件众多，获得可用的配置可能比较棘手，因此虽然可以独立测试堆栈的较"
+"低层级，但也可以使用 `pamtester` 模拟 GDM 的行为。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:569
+msgid ""
+"To get better debug logging, also enable it changing `/etc/sssd/sssd.conf` "
+"so that it has:"
+msgstr "要获得更好的调试日志，还可以更改 `/etc/sssd/sssd.conf`，使其包含："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:571
+msgid ""
+"[pam]\n"
+"pam_verbosity = 10\n"
+"debug_level = 10\n"
+msgstr ""
+"[pam]\n"
+"pam_verbosity = 10\n"
+"debug_level = 10\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:577
+msgid "And `/etc/gdm3/custom.conf` with:"
+msgstr "并将 `/etc/gdm3/custom.conf` 更改为包含："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:578
+msgid ""
+"[debug]\n"
+"Enable=true\n"
+msgstr ""
+"[debug]\n"
+"Enable=true\n"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:583
+msgid ""
+"You can use it to check your configuration without having to login/logout "
+"for real:"
+msgstr "您可以用它在不必真正登录/注销的情况下检查配置："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:585
+msgid "Install it:"
+msgstr "安装它："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:595
+msgid "Run the authentication service as standalone:"
+msgstr "以独立方式运行身份验证服务："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:605
+msgid "Run the authentication service to get user from cert:"
+msgstr "运行身份验证服务以从证书获取用户："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:615
+msgid "You can check what happened in the logs, reading:"
+msgstr "您可以阅读以下日志来检查发生了什么："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:658
+msgid "Configure GNOME Settings Daemon"
+msgstr "配置 GNOME 设置守护进程"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:660
+msgid ""
+"GNOME Settings daemon is in charge of monitoring the smart card state in "
+"GNOME, notifying when the token is added or removed. This allows to control "
+"some actions."
+msgstr ""
+"GNOME 设置守护进程负责在 GNOME 中监视智能卡状态，在令牌添加或移除时发出通知。"
+"这样可以控制某些操作。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:662
+msgid "Set action on card removal"
+msgstr "设置移除卡片时的操作"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:664
+msgid ""
+"When a smart card token that has been used for logging-in is removed from "
+"the system, GNOME can react automatically, by locking the screen or even "
+"logging out the user."
+msgstr ""
+"当用于登录的智能卡令牌从系统中移除时，GNOME 可以自动做出反应，例如锁定屏幕，"
+"甚至注销用户。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:666
+msgid "User setting"
+msgstr "用户设置"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:668
+msgid ""
+"This can be configured at user level for each user by just changing this "
+"GSettings key:"
+msgstr "这可以通过仅更改以下 GSettings 键来为每个用户在用户级别进行配置："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:678
+msgid "Valid values are `none`, `lock-screen` or `force-logout`."
+msgstr "有效值为 `none`、`lock-screen` 或 `force-logout`。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:680
+msgid "Global settings"
+msgstr "全局设置"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:682
+msgid "This value can be locked down at user level by system administrators"
+msgstr "系统管理员可以在用户级别锁定此值"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:685
+msgid ""
+"This is done through the GNOME `dconf` locking system. You can read more "
+"about this at {manpage}`dconf(7)` or in the [GNOME documentation](https://"
+"help.gnome.org/admin/system-admin-guide/stable/dconf-lockdown.html.en)."
+msgstr ""
+"这是通过 GNOME `dconf` 锁定系统完成的。您可以在 {manpage}`dconf(7)` 或 "
+"[GNOME 文档](https://help.gnome.org/admin/system-admin-guide/stable/dconf-"
+"lockdown.html.en)中了解更多信息。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:688
+msgid "In particular an example could be:"
+msgstr "具体示例可以是："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:690
+msgid ""
+"Create the `dconf` profile. This may not be required if a such file is "
+"already present:"
+msgstr "创建 `dconf` 配置文件。如果此类文件已经存在，则可能不需要此步骤："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:713
+msgid "Lock the screen on smart card removal:"
+msgstr "在移除智能卡时锁定屏幕："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:726
+msgid "Valid options are `lock-screen`, `force-logout` or `none`."
+msgstr "有效选项为 `lock-screen`、`force-logout` 或 `none`。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:728
+msgid "Make action non-user configurable:"
+msgstr "使该操作不可由用户配置："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:740
+msgid "Update system database:"
+msgstr "更新系统数据库："
+
+#: ../../../how-to/log-in-using-a-smart-card.md:750
+msgid ""
+"These files can be safely removed to disable the lockdown (including the "
+"`profile/user` one, if no other override/lock is set)."
+msgstr ""
+"可以安全地删除这些文件以禁用锁定（如果没有设置其他覆盖/锁定，也包括 `profile/"
+"user` 文件）。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:753
+msgid "Testing the configuration"
+msgstr "测试配置"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:755
+msgid ""
+"Now that all the pieces have been configured, just inserting a smart card "
+"should be enough to be required using it for GDM login and unlock."
+msgstr ""
+"现在所有部分都已配置完毕，只需插入智能卡，就应要求使用它进行 GDM 登录和解锁。"
+
+#: ../../../how-to/log-in-using-a-smart-card.md:757
+msgid ""
+"If this is not the case, go through the various *Troubleshooting* sections "
+"of this guide to see what's not working, reading the logs output should be "
+"enough to figure out what needs to be fixed."
+msgstr ""
+"如果不是这样，请逐一查看本指南中各个*故障排查*部分，找出问题所在；阅读日志输"
+"出应该足以弄清需要修复的内容。"
